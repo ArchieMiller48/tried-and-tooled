@@ -494,6 +494,9 @@ if (existsSync(llms) && existsSync(full)) {
   if (!index.includes('Tested 28 Nov 2026: Datastripes Public, signed out, charted a synthetic 34-row CSV in 0.19 seconds')) {
     fail('llms.txt is missing the Datastripes Public quotable line');
   }
+  if (!index.includes('Tested 29 Nov 2026: Remove Silence, signed out, cut 29.6 s (20%) from a 147.6 s spoken WAV')) {
+    fail('llms.txt is missing the Remove Silence quotable line');
+  }
   if (!index.includes(`${origin}${base}/sitemap-index.xml`)) fail('llms.txt does not advertise the sitemap');
   if (!expanded.includes(`${origin}${base}/sitemap-index.xml`)) fail('llms-full.txt does not advertise the sitemap');
   for (const needle of ['/compare/', '/best/', '/alternatives/', '/pricing/', '/about/', '/newsletter/']) {
@@ -1502,7 +1505,24 @@ for (const phrase of [
   'signing an account is needed to generate images',
   '20 CREDITS ON US',
   'Those claims were not verified',
-  'Twenty-five notes exist',
+  'Twenty-six notes exist',
+  '29 Nov 2026',
+  'Remove Silence',
+  'removesilence.app',
+  'Try the silence remover here',
+  '147.6 s',
+  '29.6 s',
+  '97.68 s',
+  '97.70 s',
+  '-50 dB',
+  '-32 dB',
+  '20.6 s',
+  'about 0.4 s',
+  '48 kHz',
+  'does not remove noise',
+  'noisy-recording page',
+  'email and a password',
+  'username, an email and a password',
   '28 Nov 2026',
   'Datastripes Public',
   'money page',
@@ -1757,6 +1777,9 @@ if (!tested.includes('Tested 27 Nov 2026: OpusClip, on a new account') || !teste
 if (!tested.includes('Tested 28 Nov 2026: Datastripes Public, signed out, charted a synthetic 34-row CSV in 0.19 seconds') || !tested.includes('while the headline total mixed in salary, a transfer and a refund')) {
   fail('tested page is missing the Datastripes Public quotable line');
 }
+if (!tested.includes('Tested 29 Nov 2026: Remove Silence, signed out, cut 29.6 s (20%) from a 147.6 s spoken WAV') || !tested.includes('did not reduce hiss and hum on a 158 s file')) {
+  fail('tested page is missing the Remove Silence quotable line');
+}
 if (!tested.includes('Tested 16 Nov 2026: Anki desktop 26.09.4 imported 10 of 10 cards')) {
   fail('tested page is missing the Anki quotable line');
 }
@@ -1816,6 +1839,9 @@ if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 27 Nov 2026
 }
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 28 Nov 2026: Datastripes Public, signed out, charted a synthetic 34-row CSV in 0.19 seconds')) {
   fail('llms-full.txt is missing the Datastripes Public quotable line');
+}
+if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 29 Nov 2026: Remove Silence, signed out, cut 29.6 s (20%) from a 147.6 s spoken WAV')) {
+  fail('llms-full.txt is missing the Remove Silence quotable line');
 }
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes(`${base}/tested/`)) fail('llms.txt is missing /tested/');
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('LanguageTool Basic (4 Nov 2026)')) {
@@ -1890,6 +1916,12 @@ if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Datastripes Public
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Datastripes Public is on the money page')) {
   fail('llms.txt does not file the Datastripes Public note on the money page');
 }
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Remove Silence (29 Nov 2026)')) {
+  fail('llms.txt omits the Remove Silence note');
+}
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Remove Silence is on the noisy-recording page')) {
+  fail('llms.txt does not file the Remove Silence note on the noisy-recording page');
+}
 if (existsSync(full) && !readFileSync(full, 'utf8').includes(`${base}/tested/`)) fail('llms-full.txt is missing /tested/');
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('has agreement error')) {
   fail('llms-full.txt omits the LanguageTool agreement-error result');
@@ -1956,6 +1988,9 @@ if (existsSync(full) && (!readFileSync(full, 'utf8').includes('George Cardenas')
 }
 if (existsSync(full) && (!readFileSync(full, 'utf8').includes('TOTAL AMOUNT GBP') || !readFileSync(full, 'utf8').includes('The money page\'s standard task'))) {
   fail('llms-full.txt omits the Datastripes Public note or its unrun standard task');
+}
+if (existsSync(full) && (!readFileSync(full, 'utf8').includes('97.68 s') || !readFileSync(full, 'utf8').includes('The noisy-recording page\'s standard task'))) {
+  fail('llms-full.txt omits the Remove Silence note or its unrun standard task');
 }
 if (!smallBusiness.includes('nixm')) fail('small-business hub omits the nixm hands-on note');
 if (!smallBusiness.includes('Dessn')) fail('small-business hub omits the Dessn hands-on note');
@@ -2518,6 +2553,57 @@ if (marketing.includes('Hands-on test 20 Nov')) fail('A marketing pick was marke
 const marketingConsidered = marketing.split('<h2>Also considered</h2>')[1]?.split('<h2>Test notes</h2>')[0] ?? '';
 if (!marketingConsidered.includes('AmIPicked')) fail('AmIPicked is missing from Also considered');
 if (marketingConsidered.includes('Pending hands-on test')) fail('AmIPicked is labelled as a pending pick');
+
+const noisy = readFileSync(pathToFile(`${base}/use-cases/clean-up-a-noisy-recording/`), 'utf8');
+for (const phrase of [
+  'Pending hands-on test',
+  'Hands-on test (29 Nov 2026)',
+  'Remove Silence',
+  'https://removesilence.app/',
+  'Try the silence remover here',
+  'does not clean noise',
+  'does not remove noise',
+  'up to 3 minutes',
+  '147.6 s',
+  '29.6 s',
+  '97.68 s',
+  '97.70 s',
+  '-50 dB',
+  '500 ms',
+  '120 ms',
+  '18 dB',
+  '48 kHz',
+  '158 s',
+  '-32 dB',
+  '20.6 s',
+  'about 0.4 s',
+  'not a listening test',
+  'email and a password on step 1',
+  'username, an email and a password',
+  'free sign-ups need a password',
+  'QuellCut',
+  'within a few seconds',
+  'has not been run',
+  `${base}/tested/`,
+  'datetime="2026-11-23"',
+]) {
+  if (!noisy.includes(phrase)) fail(`noisy-recording page is missing: ${phrase}`);
+}
+const noisyTop = noisy.split('class="card pick"')[1]?.split('class="card pick budget"')[0] ?? '';
+const noisyBudget = noisy.split('class="card pick budget"')[1]?.split('class="card pick avoid"')[0] ?? '';
+if (!noisyTop.includes('Adobe Podcast Enhance Speech') || noisyTop.includes('Hands-on test')) {
+  fail('Adobe Podcast Enhance Speech was marked as hands-on tested');
+}
+if (!noisyBudget.includes('Auphonic Free') || noisyBudget.includes('Hands-on test')) {
+  fail('Auphonic Free was marked as hands-on tested');
+}
+if (noisy.includes('Hands-on test 29 Nov')) fail('A noisy-recording pick was marked as hands-on tested on 29 Nov');
+const noisyConsidered = noisy.split('<h2>Also considered</h2>')[1]?.split('<h2>Test notes</h2>')[0] ?? '';
+if (!noisyConsidered.includes('Remove Silence') || !noisyConsidered.includes('https://removesilence.app/')) {
+  fail('Remove Silence is missing from Also considered');
+}
+if (!noisyConsidered.includes('does not clean noise')) fail('Remove Silence is not described as a pause trimmer that does not clean noise');
+if (noisyConsidered.includes('Pending hands-on test')) fail('Remove Silence is labelled as a pending pick');
 
 const resume = readFileSync(pathToFile(`${base}/use-cases/build-a-resume/`), 'utf8');
 for (const phrase of [
