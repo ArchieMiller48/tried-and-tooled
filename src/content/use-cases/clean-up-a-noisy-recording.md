@@ -39,11 +39,18 @@ stack:
   - step: "The send"
     tool: "The file without a jingle"
     role: "Publish the Adobe result, or an Auphonic file only after the jingle is gone. This page did not read a paid Auphonic price."
-alsoConsidered: []
+alsoConsidered:
+  - name: "Remove Silence"
+    url: "https://removesilence.app/"
+    note: "A free pause trimmer for audio clips up to 3 minutes. It cuts silent gaps. It does not clean noise, so it is not a replacement for the picks. On 29 Nov 2026, signed out and with no account, the web page tool was tried on two spoken WAVs. A 147.6 s file with 5 planted silent gaps went from 2:27 to 1:58 (cut 29.6 s, 20%). The gaps were removed and a passage turned down 18 dB was kept. A 158 s file with hiss and hum went from 2:37 to 2:17 (cut 20.6 s, 13%), and the hiss and hum were not reduced. This is not the standard task. Adobe Podcast Enhance Speech and Auphonic Free were not part of it."
+    pricing:
+      summary: "Free in the browser for audio recordings up to 3 minutes. Audio only on the web page. The page says processing happens on the device and nothing is uploaded."
+      sourceUrl: "https://removesilence.app/"
+      checked: 2026-11-29
 testStatus: "pending"
 lastTested: null
 lastVerified: 2026-11-23
-testNotes: "Pending hands-on test. Planned standard task: run the same two-minute voice note, recorded in a noisy room, through each tool, then note whether the noise dropped, whether words were cut, and whether a jingle or a watermark was added. No recording has been processed for this page."
+testNotes: "Pending hands-on test. Planned standard task: run the same two-minute voice note, recorded in a noisy room, through each tool, then note whether the noise dropped, whether words were cut, and whether a jingle or a watermark was added. No recording has been processed for this page. Remove Silence was checked on 29 Nov 2026, and Adobe Podcast Enhance Speech and Auphonic Free were not tested because their free sign-ups need a password."
 ---
 
 ## Who this is for
@@ -54,7 +61,28 @@ Creators and anyone else who has a voice note or a podcast guest recorded in a n
 
 - **One voice file, under 30 minutes:** Adobe Podcast Enhance Speech on the free plan. Limits are on [Adobe's features page](https://podcast.adobe.com/en/features). No Premium dollar amount is printed there.
 - **A draft of up to 2 hours, and a jingle is fine:** Auphonic Free, on [Auphonic's pricing page](https://auphonic.com/pricing).
+- **You want silent gaps cut from a clip of up to 3 minutes, and the noise can stay:** [Remove Silence](https://removesilence.app/). It is free in the browser, and it trims pauses. It does not clean noise, so it is not a replacement for the picks above. On 29 Nov 2026 it was tried signed out. Adobe Podcast Enhance Speech and Auphonic Free were not part of that check.
 - **The file is a voiceover you still have to generate:** [AI voiceover for videos](../../use-cases/ai-voiceover/).
 - **The job is a transcript, not a cleaner file:** [Transcribe meetings and interviews](../../use-cases/transcribe-meetings-and-interviews/).
 
-Pending hands-on test. The limits were read on 23 Nov 2026. No recording has been processed. Paid Auphonic prices were not in the HTML, so they are not quoted.
+Pending hands-on test. The limits on the picks were read on 23 Nov 2026. Paid Auphonic prices were not in the HTML, so they are not quoted.
+
+The note below is a signed-out check of Remove Silence only, dated 29 Nov 2026. No account. It trims pauses on clips up to 3 minutes. It does not clean noise. Adobe Podcast Enhance Speech and Auphonic Free were not part of it, because their free sign-ups need a password. The standard task on this page has not been run.
+
+## Hands-on test (29 Nov 2026)
+
+This note is for Remove Silence, at [removesilence.app](https://removesilence.app/). The web page tool is labelled "Try the silence remover here". It is a free pause trimmer for audio recordings up to 3 minutes. It does not clean noise, and it is not a replacement for the picks on this page. Adobe Podcast Enhance Speech, the top pick, and Auphonic Free, the budget pick, were not part of it. The check ran on 29 Nov 2026. Signed out, with no account.
+
+The page says processing happens on the device and nothing is uploaded. Audio only on the web page. The page mainly promotes the QuellCut iPhone/iPad app. The app was not part of this check.
+
+Two runs used a public-domain LibriVox read. The exact time to a result was not measured. Each result was shown within a few seconds.
+
+Run 1 was a 147.6 s spoken WAV with 5 planted silent gaps totalling 13 s, and one passage turned down 18 dB. The sliders were the defaults. The page auto-set the threshold to -50 dB. Shortest pause was 500 ms. Keep around speech was 120 ms. The result was Before 2:27, After 1:58, Cut 29.6 s (20%). All planted gaps were removed. No silence of 0.5 s or more was left. Speech time above -50 dB was unchanged: 97.68 s in, and 97.70 s out. The quiet passage was kept. The WAV download worked with no account, no watermark and no paywall. The output was 48 kHz WAV.
+
+Run 2 was the same read with steady hiss and hum mixed in, at 158 s. The threshold auto-set to -32 dB. The result was Before 2:37, After 2:17, Cut 20.6 s (13%). Only about 0.4 s of speech-edge slivers were dropped. No whole words were lost by our measurement. This was not a listening test. The hiss and hum were not reduced. The tool trims pauses. It does not remove noise.
+
+Adobe Podcast Enhance Speech and Auphonic Free were not tested. Both free sign-ups need a password. Adobe asks for an email and a password on step 1. Auphonic asks for a username, an email and a password.
+
+The standard task on this page has not been run. That task is the same two-minute voice note, recorded in a noisy room, through each tool, then a note of whether the noise dropped, whether words were cut, and whether a jingle or a watermark was added.
+
+The 29 Nov 2026 note is listed with the other hands-on checks on [Tested by us](../../tested/).
