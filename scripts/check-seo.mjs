@@ -77,6 +77,10 @@ const auditedForLength = new Set([
   `${base}/use-cases/check-if-writing-is-ai/`,
   `${base}/use-cases/clean-up-a-noisy-recording/`,
   `${base}/use-cases/upscale-a-low-resolution-image/`,
+  `${base}/use-cases/make-a-headshot/`,
+  `${base}/use-cases/dub-a-video/`,
+  `${base}/use-cases/remove-an-object-from-a-photo/`,
+  `${base}/use-cases/copy-text-from-a-photo/`,
   `${base}/use-cases/ai-thumbnails-and-images/`,
   `${base}/use-cases/write-posts-and-emails/`,
   `${base}/use-cases/design-logos-and-graphics/`,
@@ -1083,7 +1087,7 @@ for (const phrase of [
 ]) {
   if (!upscale.includes(phrase)) fail(`upscale page is missing the hands-on note phrase: ${phrase}`);
 }
-if (!upscale.includes('datetime="2026-11-23"')) fail('upscale page does not show 23 Nov 2026 as dateModified');
+if (!upscale.includes('datetime="2026-11-30"')) fail('upscale page does not show 30 Nov 2026 as dateModified');
 if (!upscale.includes('Standard task still pending') || !upscale.includes('standard task')) {
   fail('upscale page does not keep the standard task pending');
 }
@@ -1105,7 +1109,7 @@ if (!upscaleBudget.includes('Tested 25 Nov 2026: Upscayl 2.15.0, with no account
 if (!upscaleAvoid.includes('Magnific Plus')) fail('upscale avoid card lost Magnific Plus');
 if (upscaleAvoid.includes('Hands-on test')) fail('Magnific Plus was marked as hands-on tested');
 if (upscale.includes('>Tested 25 Nov 2026<')) fail('upscale page was marked as a completed test');
-if (!upscale.includes('$14.50/month') || !upscale.includes('$33.75/month') || !upscale.includes('$82.50/month')) {
+if (!upscale.includes('$7.25/month') || !upscale.includes('$174/year') || !upscale.includes('$33.75/month') || !upscale.includes('$82.50/month')) {
   fail('upscale page dropped a Magnific price');
 }
 
@@ -1150,7 +1154,7 @@ for (const phrase of [
 ]) {
   if (!captions.includes(phrase)) fail(`captions page is missing the hands-on note phrase: ${phrase}`);
 }
-if (!captions.includes('datetime="2026-11-23"')) fail('captions page does not show 23 Nov 2026 as dateModified');
+if (!captions.includes('datetime="2026-11-30"')) fail('captions page does not show 30 Nov 2026 as dateModified');
 if (!captions.includes('Standard task still pending') || !captions.includes('standard task')) {
   fail('captions page does not keep the standard task pending');
 }
@@ -1243,7 +1247,7 @@ for (const phrase of [
 ]) {
   if (!clips.includes(phrase)) fail(`clips page is missing the hands-on note phrase: ${phrase}`);
 }
-if (!clips.includes('datetime="2026-11-27"')) fail('clips page does not show 27 Nov 2026 as dateModified');
+if (!clips.includes('datetime="2026-11-30"')) fail('clips page does not show 30 Nov 2026 as dateModified');
 if (!clips.includes('Standard task still pending') || !clips.includes('standard task')) {
   fail('clips page does not keep the standard task pending');
 }
@@ -1317,7 +1321,7 @@ for (const phrase of [
 ]) {
   if (!money.includes(phrase)) fail(`money page is missing the hands-on note phrase: ${phrase}`);
 }
-if (!money.includes('datetime="2026-11-23"')) fail('money page does not show 23 Nov 2026 as dateModified');
+if (!money.includes('datetime="2026-11-30"')) fail('money page does not show 30 Nov 2026 as dateModified');
 if (!money.includes('Standard task still pending') || !money.includes('standard task')) {
   fail('money page does not keep the standard task pending');
 }
@@ -1339,7 +1343,7 @@ if (!moneyBudget.includes('Tested 28 Nov 2026: Datastripes Public, signed out, c
 if (!moneyAvoid.includes('A Claude spending total you do not open')) fail('money avoid card lost the unopened Claude total');
 if (moneyAvoid.includes('Hands-on test')) fail('the unopened Claude total was marked as hands-on tested');
 if (money.includes('>Tested 28 Nov 2026<')) fail('money page was marked as a completed test');
-if (!money.includes('€0') || !money.includes('€19/month') || !money.includes('$20/mo')) {
+if (!money.includes('€0') || !money.includes('€79 lifetime') || !money.includes('$20/mo')) {
   fail('money page dropped a pick price');
 }
 
@@ -1463,7 +1467,7 @@ for (const phrase of [
 ]) {
   if (!sheet.includes(phrase)) fail(`spreadsheet page is missing the hands-on note phrase: ${phrase}`);
 }
-if (!sheet.includes('datetime="2026-11-23"')) fail('spreadsheet page does not show 23 Nov 2026 as dateModified');
+if (!sheet.includes('datetime="2026-11-30"')) fail('spreadsheet page does not show 30 Nov 2026 as dateModified');
 if (!sheet.includes('Standard task still pending') || !sheet.includes('standard task')) {
   fail('spreadsheet page does not keep the standard task pending');
 }
@@ -2194,7 +2198,7 @@ for (const phrase of [
   '$60/year',
   '$120/year',
   `${base}/tested/`,
-  'datetime="2026-11-23"',
+  'datetime="2026-11-30"',
 ]) {
   if (!citations.includes(phrase)) fail(`citation page is missing the hands-on note phrase: ${phrase}`);
 }
@@ -2265,7 +2269,7 @@ for (const phrase of [
   'has not been run',
   '100 tasks/mo',
   `${base}/tested/`,
-  'datetime="2026-11-23"',
+  'datetime="2026-11-30"',
 ]) {
   if (!admin.includes(phrase)) fail(`admin page is missing the hands-on note phrase: ${phrase}`);
 }
@@ -2323,7 +2327,7 @@ for (const phrase of [
   'Standard task still pending',
   'has not been run',
   `${base}/tested/`,
-  'datetime="2026-11-23"',
+  'datetime="2026-11-30"',
 ]) {
   if (!vibe.includes(phrase)) fail(`vibe-code page is missing: ${phrase}`);
 }
@@ -2354,7 +2358,7 @@ for (const phrase of [
   'No export or download control was seen',
   'has not been run',
   `${base}/tested/`,
-  'datetime="2026-11-23"',
+  'datetime="2026-11-30"',
 ]) {
   if (!screen.includes(phrase)) fail(`app-screen page is missing the hands-on note phrase: ${phrase}`);
 }
@@ -2459,7 +2463,7 @@ for (const phrase of [
   'remains pending for Photoroom Pro',
   'has not been run',
   `${base}/tested/`,
-  'datetime="2026-11-23"',
+  'datetime="2026-11-30"',
 ]) {
   if (!productPhoto.includes(phrase)) fail(`product photo page is missing: ${phrase}`);
 }
@@ -2490,7 +2494,7 @@ for (const phrase of [
   'ElevenLabs and Descript were not part of this check',
   'has not been run',
   `${base}/tested/`,
-  'datetime="2026-11-16"',
+  'datetime="2026-11-30"',
 ]) {
   if (!voiceover.includes(phrase)) fail(`voiceover page is missing: ${phrase}`);
 }
@@ -2619,7 +2623,7 @@ for (const phrase of [
   'Nothing was built',
   'the AI writer and the free download remain untested',
   'The page stays pending',
-  'datetime="2026-11-23"',
+  'datetime="2026-11-30"',
 ]) {
   if (!resume.includes(phrase)) fail(`resume page is missing: ${phrase}`);
 }

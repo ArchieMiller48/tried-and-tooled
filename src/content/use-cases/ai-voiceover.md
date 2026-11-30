@@ -9,18 +9,18 @@ topPick:
   url: "https://elevenlabs.io"
   why: "A broad voice library and voice cloning: Instant Voice Cloning from Starter, Professional Voice Cloning from Creator. It also includes dubbing, and paid plans come with a commercial licence."
   pricing:
-    summary: "Free 10k credits/mo. Starter $6/mo, and the card still shows a first month at $1 then $6, with 30k credits and a commercial licence. Creator $22/mo, and the card still shows a first month at $11 then $22, with 121k credits. A banner says 30,000 credits for $1 and Ends September 30. No countdown reading 0 days was in the HTML. A sale line says Creator annual costs $99 for the year until 1 December 2026, up to 55% off annual plans. 1 credit ≈ 1 character on multilingual v2 models."
+    summary: "Free 10k credits/mo. Starter monthly still shows $1 the first month, then $6, with 30k credits and a commercial licence. The yearly Starter card says regular price $6, now $5/mo, $60 a year, 2 months free. A Black Friday banner says up to 55% off and Ends December 1. Creator monthly still shows $11 the first month, then $22, with 121k credits. The Creator yearly card is labelled Black Friday Until Dec 1: $99 the first year, then $220 a year, shown as $8.25/mo the first year, then regular price $22, now $18.33/mo. The $1 first-month countdown in the HTML read 00h 00m 00s. The September 30 banner was not in the text."
     sourceUrl: "https://elevenlabs.io/pricing"
-    checked: 2026-11-23
+    checked: 2026-11-30
   affiliateUrl: null
 budgetPick:
   name: "Descript (Hobbyist)"
   url: "https://www.descript.com"
   why: "If you already edit in Descript, AI Speech with custom voice clones and regenerate is included. That's ideal for patching words in your own recordings without paying for a separate voice tool. Since Descript's 12 October 2026 release, AI Speech runs on ElevenLabs v4."
   pricing:
-    summary: "Hobbyist $16/mo billed annually ($24 monthly), 400 AI credits/mo, includes AI Speech with custom voice clones."
+    summary: "Hobbyist $16/mo billed annually ($24 monthly), 400 AI credits/mo, includes AI Speech with custom voice clones. A line above the cards says Bonus AI credits, today only. The Hobbyist dollar amounts on the card were still $16 and $24."
     sourceUrl: "https://www.descript.com/pricing"
-    checked: 2026-11-23
+    checked: 2026-11-30
   affiliateUrl: null
 avoid:
   name: "ElevenLabs Free, for monetised content"
@@ -46,7 +46,7 @@ alsoConsidered:
       checked: 2026-11-11
 testStatus: "pending"
 lastTested: null
-lastVerified: 2026-11-16
+lastVerified: 2026-11-30
 testNotes: "Hands-on note, 11 Nov 2026: Quillo only, a signed-out read-aloud of a short notice. It uses device voices and has no MP3 download, and it is not the standard task. Pending hands-on test. Planned standard task: voice the same 150-word explainer script with a stock voice and a cloned voice, then do a blind listen for naturalness and pronunciation of tech terms (e.g. 'Supabase', 'LLM'), and record the credits used. ElevenLabs and Descript were not part of this check."
 ---
 
@@ -56,6 +56,7 @@ testNotes: "Hands-on note, 11 Nov 2026: Quillo only, a signed-out read-aloud of 
 - **You mainly need to patch your own recordings:** Descript's built-in AI Speech may be enough.
 - **The video is for YouTube and commercial rights matter:** [Best AI voiceover for YouTube](../../best/ai-voiceover-for-youtube/) quotes what each vendor says about free-plan commercial use. Prices on that page were checked 10 Nov 2026.
 - **You are choosing between ElevenLabs and Descript:** [ElevenLabs vs Descript for voiceover](../../compare/elevenlabs-vs-descript/) lines up the free plans, the named paid plans and what each vendor says about commercial use. Prices on that page were checked 10 Nov 2026. It does not change the picks above.
+- **The job is a video in another language, not a new voice track:** [Dub a video into another language](../../use-cases/dub-a-video/).
 - **You want text read aloud in the browser, with no account and no audio file:** Quillo, checked on 11 Nov 2026. Signed out, it uses the device's voices, highlights the sentence being read, and does not offer an MP3 download. Audio could not be heard in this check, so pronunciation of the time, date, phone number and price is unverified. It is not a voiceover tool.
 
 The note below is a signed-out check of Quillo only, dated 11 Nov 2026. ElevenLabs and Descript were not part of it. The standard task on this page has not been run.

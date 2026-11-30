@@ -18,42 +18,42 @@ plans:
     price: "$0"
     includes: "Limited AI usage. The pricing table says limited Agent requests and limited Chat requests. It does not print a number. Third-party models are not available. Cloud agents, Origin and Bugbot are not on Free."
     sourceUrl: "https://cursor.com/pricing"
-    checked: 2026-11-24
+    checked: 2026-11-30
   - name: "Plus"
     price: "$8/month"
     includes: "The card calls this the introductory plan and a shared AI usage pool. The footnote says only Grok models are available. The compare table marks Cloud agents, Origin, Bugbot and third-party models off. Prices exclude tax."
     sourceUrl: "https://cursor.com/pricing"
-    checked: 2026-11-24
+    checked: 2026-11-30
   - name: "Premium"
     price: "$30/month"
     includes: "4x the usage of Plus, on the compare table. Adds Cloud agents and automations, code hosting via Origin, AI code reviews via Bugbot, and third-party models at API list price, billed separately."
     sourceUrl: "https://cursor.com/pricing"
-    checked: 2026-11-24
+    checked: 2026-11-30
   - name: "Super"
     price: "$100/month"
     includes: "15x Plus usage, and priority model access at peak times. Third-party models stay at API list price, billed separately."
     sourceUrl: "https://cursor.com/pricing"
-    checked: 2026-11-24
+    checked: 2026-11-30
   - name: "Ultra"
     price: "$200/month"
     includes: "50x Plus usage, and earliest access to products and models. Third-party models stay at API list price, billed separately."
     sourceUrl: "https://cursor.com/pricing"
-    checked: 2026-11-24
+    checked: 2026-11-30
   - name: "Teams"
     price: "from $30/user/month"
     includes: "The card says $30+ per user a month. The compare table's usage cell says 4–50x Plus. Enterprise on the same table is Custom."
     sourceUrl: "https://cursor.com/pricing"
-    checked: 2026-11-24
+    checked: 2026-11-30
   - name: "Pro (legacy)"
     price: "$20/month"
     includes: "Not sold to new customers. The legacy-plans doc maps Pro to Premium on the current subscription. It includes two monthly pools, Cursor Models and Other Models, plus Bugbot, Cloud Agents, Automations and Origin. The doc says Pro+ includes more of each pool than Pro. It does not print how much more."
     sourceUrl: "https://cursor.com/docs/account/pricing/legacy-cursor-plans"
-    checked: 2026-11-24
+    checked: 2026-11-30
   - name: "Pro+ (legacy)"
     price: "$60/month"
     includes: "Not sold to new customers. The legacy-plans doc maps Pro+ to Super. Same features as legacy Pro, with more of each monthly pool. The doc does not print a multiple. Existing subscribers can still move from Pro to Pro+ without switching to the current plans."
     sourceUrl: "https://cursor.com/docs/account/pricing/legacy-cursor-plans"
-    checked: 2026-11-24
+    checked: 2026-11-30
 verdicts:
   - situation: "You are a new customer and you want Cursor for the editing step of an MVP."
     guidance: "The current plans are Free, Plus, Premium, Super and Ultra, sold as The X Subscription. Plus is $8 a month and the pricing page says only Grok models are on it. Third-party models start on Premium at $30 a month, billed at API list price on top of that subscription. The parent use case names Cursor for precise edits after a builder, not as the chat-to-app tool."

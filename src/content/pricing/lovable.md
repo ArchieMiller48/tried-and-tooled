@@ -18,22 +18,22 @@ plans:
     price: "$0"
     includes: "The pricing FAQ says a daily grant of 5 build credits, up to 30 a month, plus monthly grants of 20 Cloud credits and 4 credits for AI features in apps. The card lists 5 lovable.app domains and invite-only publishing for up to 10 people per project. No credit card."
     sourceUrl: "https://lovable.dev/pricing"
-    checked: 2026-11-24
+    checked: 2026-11-30
   - name: "Pro"
     price: "$25/month for 100 credits, or $250/year ($21/month)"
     includes: "100 credits for $25 a month, or $250 a year ($21 a month), with further tiers up to 10,000 credits. Daily grant of 5 build credits, and the docs say Pro has no monthly cap on that grant. Rollovers, on-demand top-ups, code editing, code download, custom domains and badge removal are on Pro."
     sourceUrl: "https://docs.lovable.dev/introduction/subscription-plans"
-    checked: 2026-11-24
+    checked: 2026-11-30
   - name: "Business"
     price: "$50/month for 100 credits, or $500/year ($42/month)"
     includes: "100 credits for $50 a month, or $500 a year ($42 a month), with further tiers up to 10,000 credits. The same credit count costs more than on Pro. Adds role-based access, workspace publish, SSO, a security center, design templates and priority support."
     sourceUrl: "https://docs.lovable.dev/introduction/subscription-plans"
-    checked: 2026-11-24
+    checked: 2026-11-30
   - name: "Enterprise"
     price: "Custom"
     includes: "The pricing page lists a platform fee and says Book a demo, with volume-based pricing. It does not print a dollar amount."
     sourceUrl: "https://lovable.dev/pricing"
-    checked: 2026-11-24
+    checked: 2026-11-30
 verdicts:
   - situation: "You are trying an idea and you do not need your own domain."
     guidance: "The free plan is $0. The pricing FAQ caps build credits at 5 a day and 30 a month. The plan table still includes Git sync. It does not include code editing, a zip download, a custom domain, or badge removal. The parent use case says not to launch on Free."

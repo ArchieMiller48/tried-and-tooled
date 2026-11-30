@@ -18,7 +18,7 @@ picks:
     pricing:
       summary: "Free $0. Starter $15/mo, monthly only. Pro $29/mo, or $14.50/mo ($174 billed annually). Business is custom. A help doc read on 3 Nov 2026 listed Free 60 processing min/mo, Starter 150, Pro 300/mo or 3,600/year. That help doc was not re-read on 9 Nov."
       sourceUrl: "https://www.opus.pro/pricing"
-      checked: 2026-11-23
+      checked: 2026-11-30
     sources:
       - label: "Processing minutes, YouTube import on Free, and yearly Pro"
         url: "https://help.opus.pro/docs/article/plans-and-credits"
@@ -31,7 +31,7 @@ picks:
     pricing:
       summary: "Free $0 (60 media min/mo, 720p, Create Clips marked Limited). Hobbyist $16/mo billed annually ($24/mo month to month): 10 media hours, 400 AI credits, 1080p watermark-free."
       sourceUrl: "https://www.descript.com/pricing"
-      checked: 2026-11-23
+      checked: 2026-11-30
     sources: []
     affiliateUrl: null
   - name: "Vizard"
@@ -48,12 +48,12 @@ picks:
   - name: "Klap"
     url: "https://klap.app"
     fit: "You would rather buy a number of finished clips than a number of source minutes, and you can pay yearly."
-    why: "The pricing page's yearly cards list Basic at $14/mo for 100 clips a month, Pro at $39/mo for 300, and Pro+ at $94/mo for 1,000, each labelled billed yearly. Every card includes AI clipping. That is a different meter from OpusClip, which sells processing minutes, and from Vizard, which sells upload minutes."
-    caveat: "The pricing page lists no free plan. Structured data on the same page lists different numbers: Basic $29 a month or $174 a year, Pro $79 or $474, Pro+ $189 or $1,134. $14 times 12 is $168, not $174, so the yearly card and the yearly total do not agree. This shortlist does not flatten them. A Klap tools page says one video can be tried with no card, and that downloading and posting needs a paid plan. That offer is not on the pricing page."
+    why: "On 30 Nov 2026 the yearly cards list Basic at $14.50/mo for 100 clips a month, Pro at $39.50/mo for 300, and Pro+ at $94.50/mo for 1,000, each labelled billed yearly. Every card includes AI clipping. That is a different meter from OpusClip, which sells processing minutes, and from Vizard, which sells upload minutes."
+    caveat: "The pricing page lists no free plan. The FAQ on the same page says month to month is $29, $79 and $189, and that the yearly prices are $14.50, $39.50 and $94.50. $14.50 times 12 is $174, which is the yearly total on the Basic card. A Klap tools page says one video can be tried with no card, and that downloading and posting needs a paid plan. That tools page was not re-read on 30 Nov 2026."
     pricing:
-      summary: "No free plan on the pricing page. Basic $29/mo, or $14/mo on the yearly card, for 100 clips/mo. Structured data lists Basic yearly as $174/year. Pro $79/mo or $39/mo on the yearly card; structured data lists $474/year."
+      summary: "No free plan on the pricing page. Yearly cards: Basic $14.50/mo ($174 billed yearly) for 100 clips, Pro $39.50/mo ($474), Pro+ $94.50/mo ($1,134). The FAQ says month to month is $29, $79 and $189. The $14 yearly-card figure was not on the page."
       sourceUrl: "https://klap.app/pricing"
-      checked: 2026-11-23
+      checked: 2026-11-30
     sources:
       - label: "One video with no card; paid plans required to download and post"
         url: "https://klap.app/tools/ai-video-clipping-tool"
@@ -61,12 +61,12 @@ picks:
   - name: "Submagic"
     url: "https://www.submagic.co"
     fit: "The file is already short, and you want captions, B-roll and a watermark-free export on a per-member plan."
-    why: "Submagic describes itself as an editor for short-form video, and its structured data names Magic Clips as the feature that cuts a long video into clips. The pricing page lists Starter at $19 per member per month, Pro at $39 and Business at $69, billed monthly. Starter includes 45 credits, described as 15 videos, up to 2 minutes, no watermark, and 1080p export. Yearly billing is described as up to 41% less, with no dollar amount printed."
+    why: "Submagic describes itself as an editor for short-form video, and its structured data names Magic Clips as the feature that cuts a long video into clips. On 30 Nov 2026 the monthly prices were struck through at $19, $39 and $69. The yearly cards were labelled Black Friday: $12, $19 and $27 a month. The Starter yearly card listed 45 credits a month and 15 captioned videos."
     caveat: "Starter and Pro are the wrong plans for a long video. The page caps them at 2 minutes and 5 minutes. Business is the first plan that says 30 minutes, at $69 per member per month. A source longer than 30 minutes does not fit a duration printed on this page. Structured data on the page lists a free trial at $0 and says no card is required. It does not list an ongoing free quota. Figures of $40/month beside Pro and $120/month beside Business are not labelled as the yearly price, so they are not quoted as one."
     pricing:
-      summary: "Starter $19/mo, Pro $39/mo, Business $69/mo, billed monthly. Yearly billing is described as up to 41% less, and the page does not print that dollar amount."
+      summary: "Monthly prices shown struck through: Starter $19, Pro $39, Business $69. Yearly cards are labelled Black Friday: Starter $12/mo billed $144 a year (−35%), Pro $19/mo billed $228 (−50%), Business $27/mo billed $324 (−60%). Each says the price is locked while you stay subscribed. No end date was printed."
       sourceUrl: "https://www.submagic.co/pricing"
-      checked: 2026-11-23
+      checked: 2026-11-30
     sources: []
     affiliateUrl: null
 verdicts:

@@ -18,7 +18,7 @@ picks:
     pricing:
       summary: "Annual prices on the pricing page: Essentials $24/user/mo, Team $48/user/mo, Advanced $72/user/mo. FAQ month-to-month: Essentials $30, Team $60. Public repositories: free reviews forever."
       sourceUrl: "https://www.coderabbit.ai/pricing"
-      checked: 2026-11-23
+      checked: 2026-11-30
     sources:
       - label: "Free plan, hourly limits, Advanced at $90 month-to-month"
         url: "https://docs.coderabbit.ai/management/plans"
@@ -31,7 +31,7 @@ picks:
     pricing:
       summary: "Starter free (1 active developer, 50 credits/month, unlimited repositories). Pro has no seat fee: $1 per credit, shared across the organisation. Base review 1 credit, Plus 3, Apex 10."
       sourceUrl: "https://www.greptile.com/pricing"
-      checked: 2026-11-23
+      checked: 2026-11-30
     sources:
       - label: "Reviews pause at a zero balance"
         url: "https://www.greptile.com/docs/code-review-bot/billing-seats"
@@ -44,7 +44,7 @@ picks:
     pricing:
       summary: "Free $0. Pro $10/month. Pro+ $39/month. Max $100/month. Plans page lists total GitHub AI Credits of $15/month (Pro), $70 (Pro+) and $200 (Max). 1 AI credit = $0.01."
       sourceUrl: "https://github.com/features/copilot/plans"
-      checked: 2026-11-23
+      checked: 2026-11-30
     sources:
       - label: "Business $19, Enterprise $39, and who gets code review"
         url: "https://docs.github.com/en/copilot/get-started/plans"
@@ -59,7 +59,7 @@ picks:
     pricing:
       summary: "Bugbot is on the pricing table from Premium at $30/month, not on Free or Plus. Super $100/month. Ultra $200/month. Teams from $30/user/month. Third-party models at API list price, billed separately."
       sourceUrl: "https://cursor.com/pricing"
-      checked: 2026-11-23
+      checked: 2026-11-30
     sources:
       - label: "Average Bugbot run and usage billing"
         url: "https://cursor.com/help/account-and-billing/bugbot-usage-based-billing"

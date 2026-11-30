@@ -11,7 +11,7 @@ topPick:
   pricing:
     summary: "With Lyro AI selected, Starter is $33/mo, billed annually at $390/yr, for 50 AI and human conversations. The next card is $63/mo, billed annually at $750/yr, for 100. Annual billing is described as 2 months free. $32.50 and $24.17 were not on the page."
     sourceUrl: "https://www.tidio.com/pricing/"
-    checked: 2026-11-23
+    checked: 2026-11-30
   affiliateUrl: null
 budgetPick:
   name: "Tidio Free"
@@ -20,7 +20,7 @@ budgetPick:
   pricing:
     summary: "Free $0. 50 human conversations and 100 Flows visitors, renewing monthly. A one-time quota of 50 Lyro conversations does not renew. A 7-day trial does not need a card."
     sourceUrl: "https://www.tidio.com/pricing/"
-    checked: 2026-11-23
+    checked: 2026-11-30
   affiliateUrl: null
 avoid:
   name: "Tidio's 50 lifetime Lyro conversations, as the ongoing bot"
@@ -33,7 +33,7 @@ alsoConsidered:
     pricing:
       summary: "Free $0. Then $45, $95 and $295 per month per workspace."
       sourceUrl: "https://crisp.chat/en/pricing/"
-      checked: 2026-11-23
+      checked: 2026-11-30
 stack:
   - step: "Answers"
     tool: "The pages you already have"
@@ -49,7 +49,7 @@ stack:
     role: "Anything about a refund, a complaint or a price that is not on the page goes to a person."
 testStatus: "pending"
 lastTested: null
-lastVerified: 2026-11-23
+lastVerified: 2026-11-30
 testNotes: "Pending hands-on test. Planned standard task: add the same 10-question help page to each tool, ask those 10 questions plus 5 that are not on the page, then score how many answers match the page, how many invent a policy, and what the published plan costs for that month."
 ---
 

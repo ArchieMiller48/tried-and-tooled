@@ -1,6 +1,6 @@
 ---
 title: "Best AI tools for a small business (2026)"
-summary: "By job: Zapier, Tidio with Lyro, Google AI Pro, Buffer Essentials and Claude. Those prices were re-read on 23 Nov 2026. Tidio Starter with Lyro is $33/mo, billed annually at $390/yr. Not a hands-on test."
+summary: "By job: Zapier, Tidio with Lyro, Google AI Pro, Buffer Essentials and Claude. Those prices were re-read on 30 Nov 2026. Tidio Starter with Lyro is $33/mo, billed annually at $390/yr. Not a hands-on test."
 targetQuery: "best ai tools for small business"
 secondaryQueries:
   - "ai tools for a small business"
@@ -9,7 +9,7 @@ parent: "automate-small-business-admin"
 inFinder: false
 testStatus: "pending"
 lastTested: null
-lastVerified: 2026-11-23
+lastVerified: 2026-11-30
 picks:
   - name: "Zapier"
     url: "https://zapier.com"
@@ -19,7 +19,7 @@ picks:
     pricing:
       summary: "Free: 100 tasks/mo and two-step Zaps. Professional from $19.99/mo. A $29.99 monthly figure was not in the HTML on 9 Nov 2026."
       sourceUrl: "https://zapier.com/pricing"
-      checked: 2026-11-23
+      checked: 2026-11-30
     sources: []
     affiliateUrl: null
   - name: "Tidio Lyro"
@@ -30,7 +30,7 @@ picks:
     pricing:
       summary: "With Lyro AI selected, Starter is $33/mo, billed annually at $390/yr, for 50 AI and human conversations. Annual billing is described as 2 months free."
       sourceUrl: "https://www.tidio.com/pricing/"
-      checked: 2026-11-23
+      checked: 2026-11-30
     sources: []
     affiliateUrl: null
   - name: "Google Sheets on Google AI Pro"
@@ -41,7 +41,7 @@ picks:
     pricing:
       summary: "Google AI Pro $19.99/mo. The savings block also lists Annual ($199.99). The Pro card lists Gemini in Docs and Sheets."
       sourceUrl: "https://one.google.com/about/google-ai-plans/"
-      checked: 2026-11-23
+      checked: 2026-11-30
     sources: []
     affiliateUrl: null
   - name: "Buffer Essentials"
@@ -52,7 +52,7 @@ picks:
     pricing:
       summary: "Essentials $5/month for 1 channel, $60/year billed yearly. The card says save 2 months. The FAQ says annual billing is 20% off."
       sourceUrl: "https://buffer.com/pricing"
-      checked: 2026-11-23
+      checked: 2026-11-30
     sources:
       - label: "Free queue of 10 posts per channel, and the 5,000 fair-use cap"
         url: "https://buffer.com/pricing"
@@ -65,7 +65,7 @@ picks:
     pricing:
       summary: "Free $0. Pro $17/mo billed annually ($200 up front), or $20/mo billed monthly."
       sourceUrl: "https://claude.com/pricing"
-      checked: 2026-11-23
+      checked: 2026-11-30
     sources: []
     affiliateUrl: null
 verdicts:
@@ -79,9 +79,9 @@ verdicts:
     guidance: "Scheduling stays on the marketing page: Buffer Essentials at $5/month for one channel, $60 billed yearly. Drafting stays on the writing page: Claude Pro at $17/mo billed annually or $20/mo billed monthly. This hub does not replace those picks."
 faqs:
   - question: "What AI tools should a small business use?"
-    answer: "It depends on the job, and the picks already on this site are unchanged. Admin: Zapier, with n8n as the budget pick. Customer chat: Tidio with Lyro. A spreadsheet: Google AI Pro, with Claude Free as the budget pick. A social calendar: Buffer Essentials. Posts and emails: Claude. Prices that could be fetched were re-read on 23 Nov 2026. This is not a hands-on ranking."
+    answer: "It depends on the job, and the picks already on this site are unchanged. Admin: Zapier, with n8n as the budget pick. Customer chat: Tidio with Lyro. A spreadsheet: Google AI Pro, with Claude Free as the budget pick. A social calendar: Buffer Essentials. Posts and emails: Claude. Prices that could be fetched were re-read on 30 Nov 2026. This is not a hands-on ranking."
   - question: "Which page should you open first?"
-    answer: "The job page, not this hub. Admin automation, customer questions, the spreadsheet, the marketing calendar and the writing page each keep a top pick, a budget pick and one option to avoid. This page links them and repeats only the prices that could be read on the vendor's site on 23 Nov 2026."
+    answer: "The job page, not this hub. Admin automation, customer questions, the spreadsheet, the marketing calendar and the writing page each keep a top pick, a budget pick and one option to avoid. This page links them and repeats only the prices that could be read on the vendor's site on 30 Nov 2026."
   - question: "Have these small-business tools been tested?"
     answer: "No. The five picks on this hub have not been hands-on tested, and the standard tasks on the five job pages have not been run. The spreadsheet page has a separate Datastripes note from 7 Nov 2026, a signed-out CSV check, and that page stays pending. The writing page has a separate nixm note from 8 Nov 2026, a signed-out email draft, and a signed-out ChatGPT email check from 15 Nov 2026 with no account. That ChatGPT check is not a logged-in Free account. Claude was not part of either writing-page check, and that page stays pending. The admin page has a separate n8n self-hosted note from 18 Nov 2026, a headless Community Edition run with the CLI. The admin page stays pending. Zapier, the editor UI, n8n Cloud, AI nodes with a real key, and integrations (Gmail, Sheets, webhooks, schedules) were not part of that check. The marketing page has a separate AmIPicked note from 20 Nov 2026, a free one-off check with no sign-up. The marketing page stays pending. Buffer Essentials and Metricool Free were not part of that check. Other hands-on notes on the site are Consensus Free, Perplexity Free, DeepL Free, LanguageTool Basic, Looka Brand Kit, Phrasly AI Image Detector, Dessn, Spacefast, Quillo, the signed-out Pixelcut and Photoroom web tools from 14 Nov 2026, Anki desktop from 16 Nov 2026, Zotero desktop from 17 Nov 2026, and Grammarly Free from 19 Nov 2026. They are listed on the tested page. The product-photo page stays pending. Photoroom Pro and a Pixelcut Free account were not part of that check. The flashcards page stays pending. AnkiWeb and AnkiMobile were not part of that check. The citation page stays pending. Zotero storage was not part of that check. The proofread page stays pending. Grammarly Pro, a signed-in free account, the browser extension, the desktop app and the paraphrasing tool were not part of the 19 Nov Grammarly Free check."
   - question: "Why is there no ChatGPT price?"
