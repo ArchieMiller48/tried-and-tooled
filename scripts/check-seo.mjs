@@ -501,6 +501,9 @@ if (existsSync(llms) && existsSync(full)) {
   if (!index.includes('Tested 29 Nov 2026: Remove Silence, signed out, cut 29.6 s (20%) from a 147.6 s spoken WAV')) {
     fail('llms.txt is missing the Remove Silence quotable line');
   }
+  if (!index.includes('Tested 30 Nov 2026: Cleanup.pictures Free, signed out, removed a man from a 1920×1484 photo after a downscale to 720×557')) {
+    fail('llms.txt is missing the Cleanup.pictures Free quotable line');
+  }
   if (!index.includes(`${origin}${base}/sitemap-index.xml`)) fail('llms.txt does not advertise the sitemap');
   if (!expanded.includes(`${origin}${base}/sitemap-index.xml`)) fail('llms-full.txt does not advertise the sitemap');
   for (const needle of ['/compare/', '/best/', '/alternatives/', '/pricing/', '/about/', '/newsletter/']) {
@@ -1509,7 +1512,23 @@ for (const phrase of [
   'signing an account is needed to generate images',
   '20 CREDITS ON US',
   'Those claims were not verified',
-  'Twenty-six notes exist',
+  'Twenty-seven notes exist',
+  '30 Nov 2026',
+  'Cleanup.pictures Free',
+  'cleanup.pictures',
+  'julesvernex2',
+  '1920×1484',
+  '720×557',
+  '720×556',
+  'Continue with SD',
+  'Try Pro 3 days free',
+  'lighter and greyer',
+  'skin-coloured sliver',
+  'Resolution limited to 720p',
+  '$3 starting from',
+  'High quality refiner',
+  'object-removal page',
+  'masking miss',
   '29 Nov 2026',
   'Remove Silence',
   'removesilence.app',
@@ -1784,6 +1803,9 @@ if (!tested.includes('Tested 28 Nov 2026: Datastripes Public, signed out, charte
 if (!tested.includes('Tested 29 Nov 2026: Remove Silence, signed out, cut 29.6 s (20%) from a 147.6 s spoken WAV') || !tested.includes('did not reduce hiss and hum on a 158 s file')) {
   fail('tested page is missing the Remove Silence quotable line');
 }
+if (!tested.includes('Tested 30 Nov 2026: Cleanup.pictures Free, signed out, removed a man from a 1920×1484 photo after a downscale to 720×557') || !tested.includes('left the rebuilt bench slats lighter and greyer, and downloaded a 720×556 PNG with no watermark seen')) {
+  fail('tested page is missing the Cleanup.pictures Free quotable line');
+}
 if (!tested.includes('Tested 16 Nov 2026: Anki desktop 26.09.4 imported 10 of 10 cards')) {
   fail('tested page is missing the Anki quotable line');
 }
@@ -1846,6 +1868,9 @@ if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 28 Nov 2026
 }
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 29 Nov 2026: Remove Silence, signed out, cut 29.6 s (20%) from a 147.6 s spoken WAV')) {
   fail('llms-full.txt is missing the Remove Silence quotable line');
+}
+if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 30 Nov 2026: Cleanup.pictures Free, signed out, removed a man from a 1920×1484 photo after a downscale to 720×557')) {
+  fail('llms-full.txt is missing the Cleanup.pictures Free quotable line');
 }
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes(`${base}/tested/`)) fail('llms.txt is missing /tested/');
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('LanguageTool Basic (4 Nov 2026)')) {
@@ -1926,6 +1951,12 @@ if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Remove Silence (29
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Remove Silence is on the noisy-recording page')) {
   fail('llms.txt does not file the Remove Silence note on the noisy-recording page');
 }
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Cleanup.pictures Free (30 Nov 2026)')) {
+  fail('llms.txt omits the Cleanup.pictures Free note');
+}
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Cleanup.pictures Free is on the object-removal page')) {
+  fail('llms.txt does not file the Cleanup.pictures Free note on the object-removal page');
+}
 if (existsSync(full) && !readFileSync(full, 'utf8').includes(`${base}/tested/`)) fail('llms-full.txt is missing /tested/');
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('has agreement error')) {
   fail('llms-full.txt omits the LanguageTool agreement-error result');
@@ -1995,6 +2026,9 @@ if (existsSync(full) && (!readFileSync(full, 'utf8').includes('TOTAL AMOUNT GBP'
 }
 if (existsSync(full) && (!readFileSync(full, 'utf8').includes('97.68 s') || !readFileSync(full, 'utf8').includes('The noisy-recording page\'s standard task'))) {
   fail('llms-full.txt omits the Remove Silence note or its unrun standard task');
+}
+if (existsSync(full) && (!readFileSync(full, 'utf8').includes('julesvernex2') || !readFileSync(full, 'utf8').includes('The object-removal page\'s standard task'))) {
+  fail('llms-full.txt omits the Cleanup.pictures Free note or its unrun standard task');
 }
 if (!smallBusiness.includes('nixm')) fail('small-business hub omits the nixm hands-on note');
 if (!smallBusiness.includes('Dessn')) fail('small-business hub omits the Dessn hands-on note');
@@ -2608,6 +2642,74 @@ if (!noisyConsidered.includes('Remove Silence') || !noisyConsidered.includes('ht
 }
 if (!noisyConsidered.includes('does not clean noise')) fail('Remove Silence is not described as a pause trimmer that does not clean noise');
 if (noisyConsidered.includes('Pending hands-on test')) fail('Remove Silence is labelled as a pending pick');
+
+const objectRemoval = decode(readFileSync(pathToFile(`${base}/use-cases/remove-an-object-from-a-photo/`), 'utf8'));
+for (const phrase of [
+  'Hands-on test (30 Nov 2026)',
+  'https://cleanup.pictures/',
+  'signed out',
+  'box browser',
+  'No account, sign-in or email',
+  'julesvernex2',
+  'CC BY-SA 4.0',
+  '1920×1484',
+  'Tagus',
+  'bench back slats',
+  'under 1 second',
+  'This is an HD Image',
+  'Upgrade to Pro to keep the original quality, or downscale to continue for free',
+  'Continue with SD',
+  'Try Pro 3 days free',
+  '720×557',
+  'about 5 seconds',
+  'not measured precisely',
+  'masking miss',
+  'not the tool\'s fault',
+  'second set of small strokes',
+  'lighter and greyer',
+  'skin-coloured sliver',
+  'small web or social image',
+  'Not a clean result on close inspection',
+  '720×556',
+  '.jpg',
+  'No watermark was seen',
+  'No daily limit was seen',
+  'Resolution limited to 720p',
+  '$3 starting from',
+  'High quality refiner',
+  '$5/month or $36/year',
+  'Cleanup.pictures Pro, the top pick, was not part of it',
+  'Cleanup.pictures Pro was not tested',
+  'has not been run',
+  `${base}/tested/`,
+  'datetime="2026-11-30"',
+]) {
+  if (!objectRemoval.includes(phrase)) fail(`object-removal page is missing the hands-on note phrase: ${phrase}`);
+}
+if (!objectRemoval.includes('Standard task still pending') || !objectRemoval.includes('standard task')) {
+  fail('object-removal page does not keep the standard task pending');
+}
+if (objectRemoval.includes('No photo has been edited')) fail('object-removal page still says no photo has been edited');
+const objectTop = objectRemoval.split('class="card pick"')[1]?.split('class="card pick budget"')[0] ?? '';
+const objectBudget = objectRemoval.split('class="card pick budget"')[1]?.split('class="card pick avoid"')[0] ?? '';
+const objectAvoid = objectRemoval.split('class="card pick avoid"')[1]?.split('</section>')[0] ?? '';
+if (!objectTop.includes('Cleanup.pictures Pro') || !objectTop.includes('Pending hands-on test')) {
+  fail('Cleanup.pictures Pro lost its pending hands-on label');
+}
+if (objectTop.includes('Hands-on test 30 Nov')) fail('Cleanup.pictures Pro was marked as hands-on tested');
+if (!objectBudget.includes('Cleanup.pictures Free') || !objectBudget.includes('Hands-on test 30 Nov 2026')) {
+  fail('Cleanup.pictures Free card is missing its hands-on label');
+}
+if (objectBudget.includes('Pending hands-on test')) fail('Cleanup.pictures Free card still has a pending hands-on label');
+if (!objectBudget.includes('Tested 30 Nov 2026: Cleanup.pictures Free, signed out, removed a man from a 1920×1484 photo after a downscale to 720×557')) {
+  fail('Cleanup.pictures Free card is missing the quotable line');
+}
+if (!objectAvoid.includes('The free 720px export, for a file you will publish large')) fail('object-removal avoid card lost the free 720px export');
+if (objectAvoid.includes('Hands-on test')) fail('the free 720px export avoid was marked as hands-on tested');
+if (objectRemoval.includes('>Tested 30 Nov 2026<')) fail('object-removal page was marked as a completed test');
+if (!objectRemoval.includes('$5 a month') || !objectRemoval.includes('$36 a year')) {
+  fail('object-removal page dropped a Cleanup.pictures FAQ price');
+}
 
 const resume = readFileSync(pathToFile(`${base}/use-cases/build-a-resume/`), 'utf8');
 for (const phrase of [

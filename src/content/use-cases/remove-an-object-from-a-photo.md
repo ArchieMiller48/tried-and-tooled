@@ -22,6 +22,8 @@ budgetPick:
     sourceUrl: "https://cleanup.pictures/"
     checked: 2026-11-30
   affiliateUrl: null
+  handsOn: 2026-11-30
+  handsOnSummary: "Cleanup.pictures Free at https://cleanup.pictures/ on 30 Nov 2026, signed out, in the box browser. No account, sign-in or email was asked at any point. The photo was a 1920×1484 Wikimedia Commons photo (CC BY-SA 4.0, julesvernex2) of a man seen from behind on a wooden park bench by the Tagus in Lisbon. The task was to remove the man so the bench was empty. The bench back slats run through him, so it is a hard case. The upload was accepted in under 1 second. A dialog titled \"This is an HD Image\" said \"Upgrade to Pro to keep the original quality, or downscale to continue for free\", showing 720×557 (SD) versus 1920×1484, with buttons \"Continue with SD\" and \"Try Pro 3 days free\". SD was chosen. The result appeared within about 5 seconds of releasing the brush. The time was not measured precisely. The free download needed no extra prompt. It took 2 passes. The first mask missed his shoe at the left end of the bench, which was a masking miss, not the tool's fault. A second set of small strokes removed it. The head, torso and arms were gone, and the water behind was clean. The bench back was rebuilt with continuous slats, but the rebuilt middle and right slat sections came out lighter and greyer than the original dark wood, with a smeared, washed look. After pass 2 a small skin-coloured sliver remained between the slats where the leg was. Fine for a small web or social image. Not a clean result on close inspection. The download was a 720×556 PNG, with a .jpg file name. No watermark was seen. No daily limit was seen. Prices on the page that day: Free $0, unlimited images, \"Resolution limited to 720p\". Pro was \"$3 starting from\", with unlimited resolution and \"High quality refiner\". The FAQ quotes $5/month or $36/year ($3/month). Cleanup.pictures Pro was not tested."
 avoid:
   name: "The free 720px export, for a file you will publish large"
   reason: "The FAQ says the free export is limited to 720px, and that Pro is the plan with no size limit. A shop photo or a print made from the 720px file is the wrong file. Pro at $5 a month, or $36 a year, is the line that removes that cap."
@@ -43,7 +45,7 @@ alsoConsidered: []
 testStatus: "pending"
 lastTested: null
 lastVerified: 2026-11-30
-testNotes: "Pending hands-on test. Planned standard task: remove the same object from the same photo on the free export and on Pro, then record the export width and the price on the page. No photo has been edited for this page."
+testNotes: "Hands-on note, 30 Nov 2026: Cleanup.pictures Free only, signed out, in the box browser, at https://cleanup.pictures/. No account, sign-in or email was asked at any point. The photo was a 1920×1484 Wikimedia Commons photo (CC BY-SA 4.0, julesvernex2) of a man seen from behind on a wooden park bench by the Tagus in Lisbon. The task was to remove the man so the bench was empty. The bench back slats run through him. The upload was accepted in under 1 second. A dialog, \"This is an HD Image\", said \"Upgrade to Pro to keep the original quality, or downscale to continue for free\", and showed 720×557 (SD) against 1920×1484, with buttons \"Continue with SD\" and \"Try Pro 3 days free\". SD was chosen. The result appeared within about 5 seconds of releasing the brush. That time was not measured precisely. The free download needed no extra prompt. Two passes: the first mask missed his shoe at the left end of the bench, a masking miss, not the tool's fault, and a second set of small strokes removed it. The head, torso and arms were gone, and the water behind was clean. The bench back was rebuilt with continuous slats, but the rebuilt middle and right slat sections came out lighter and greyer than the original dark wood, a smeared, washed look. After the second pass a small skin-coloured sliver remained between the slats where the leg was. Fine for a small web or social image. Not a clean result on close inspection. The download was a 720×556 PNG with a .jpg file name. No watermark was seen. No daily limit was seen. Prices on the page that day: Free $0, unlimited images, \"Resolution limited to 720p\"; Pro \"$3 starting from\", with unlimited resolution and \"High quality refiner\"; the FAQ quotes $5/month or $36/year ($3/month). Cleanup.pictures Pro was not part of this check. The standard task is still pending: remove the same object from the same photo on the free export and on Pro, then record the export width and the price on the page."
 ---
 
 ## Who this is for
@@ -53,10 +55,38 @@ Designers, marketers and shops who need one thing gone from a photo: a passer-by
 ## How to choose
 
 - **The published file has to be larger than 720 pixels:** Cleanup.pictures Pro, $5 a month or $36 a year, on [the Cleanup.pictures page](https://cleanup.pictures/). Read on 30 Nov 2026.
-- **You only need to see the fill:** the free tool, with a 720px export.
+- **You only need to see the fill:** Cleanup.pictures Free, with a 720px export. On 30 Nov 2026, signed out, it removed a man from one photo after a downscale to 720×557. The free download was a 720×556 PNG. Cleanup.pictures Pro was not part of that check.
 - **The job is a product on a new background, not one object removed:** [Cut out a product photo](../../use-cases/cut-out-a-product-photo/).
 - **The file is too small and nothing has to be removed:** [Upscale a low-resolution image](../../use-cases/upscale-a-low-resolution-image/).
 
-Pending hands-on test. Prices were read on 30 Nov 2026. The standard task on this page has not been run.
+The note below is a check of Cleanup.pictures Free only, dated 30 Nov 2026. Signed out, in the box browser. No account, sign-in or email. Cleanup.pictures Pro was not part of it. Prices were read on 30 Nov 2026. The standard task on this page has not been run.
 
-The page's FAQ is the price source. A separate pricing URL was not linked from the sentences read today.
+The page's FAQ is the price source for the picks above. A separate pricing URL was not linked from the sentences read today. The same page also showed plan cards, recorded in the note below.
+
+## Hands-on test (30 Nov 2026)
+
+This note is for Cleanup.pictures Free, the budget pick, at [cleanup.pictures](https://cleanup.pictures/). The check ran on 30 Nov 2026. Signed out, in the box browser. Cleanup.pictures Pro, the top pick, was not part of it.
+
+No account, sign-in or email was asked at any point.
+
+The photo was a 1920×1484 Wikimedia Commons photo, CC BY-SA 4.0, julesvernex2. It shows a man seen from behind on a wooden park bench by the Tagus in Lisbon. The task was to remove the man so the bench was empty. The bench back slats run through him, so it is a hard case.
+
+The upload was accepted in under 1 second. A dialog titled "This is an HD Image" said "Upgrade to Pro to keep the original quality, or downscale to continue for free". It showed 720×557 (SD) versus 1920×1484, with buttons "Continue with SD" and "Try Pro 3 days free". SD was chosen. "Try Pro 3 days free" was not used.
+
+The result appeared within about 5 seconds of releasing the brush. That time was not measured precisely. The free download needed no extra prompt.
+
+It took 2 passes. The first mask missed his shoe at the left end of the bench. That was a masking miss, not the tool's fault. A second set of small strokes removed it.
+
+The head, torso and arms were gone, and the water behind was clean. The bench back was rebuilt with continuous slats, but the rebuilt middle and right slat sections came out lighter and greyer than the original dark wood, with a smeared, washed look. After pass 2 a small skin-coloured sliver remained between the slats where the leg was. Fine for a small web or social image. Not a clean result on close inspection.
+
+The download was a 720×556 PNG, with a .jpg file name. No watermark was seen. No daily limit was seen.
+
+Prices on the page that day: Free $0, unlimited images, "Resolution limited to 720p". Pro was "$3 starting from", with unlimited resolution and "High quality refiner". The FAQ quotes $5/month or $36/year ($3/month).
+
+Cleanup.pictures Pro was not tested.
+
+The standard task on this page has not been run. That task is the same object removed from the same photo on the free export and on Pro, then a record of the export width and the price on the page.
+
+## Where this goes next
+
+- The 30 Nov 2026 note is also listed on [Tested by us](../../tested/).
