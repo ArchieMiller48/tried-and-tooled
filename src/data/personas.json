@@ -56,7 +56,11 @@
     { "id": "captions", "label": "Captions" },
     { "id": "ai-writing", "label": "AI-written text" },
     { "id": "audio-cleanup", "label": "Noisy audio" },
-    { "id": "upscale", "label": "Upscaling images" }
+    { "id": "upscale", "label": "Upscaling images" },
+    { "id": "headshots", "label": "Headshots" },
+    { "id": "dubbing", "label": "Dubbing" },
+    { "id": "object-removal", "label": "Object removal" },
+    { "id": "copy-text", "label": "Copying text" }
   ],
   "budgets": [
     {
@@ -229,6 +233,26 @@
       "roles": ["designer", "small-business", "marketer"],
       "skills": ["none", "some", "comfortable"],
       "goals": ["upscale"]
+    },
+    "make-a-headshot": {
+      "roles": ["student", "everyday", "small-business"],
+      "skills": ["none", "some", "comfortable"],
+      "goals": ["headshots"]
+    },
+    "dub-a-video": {
+      "roles": ["creator", "marketer", "small-business"],
+      "skills": ["none", "some", "comfortable"],
+      "goals": ["dubbing"]
+    },
+    "remove-an-object-from-a-photo": {
+      "roles": ["designer", "marketer", "small-business"],
+      "skills": ["none", "some", "comfortable"],
+      "goals": ["object-removal"]
+    },
+    "copy-text-from-a-photo": {
+      "roles": ["student", "researcher", "small-business", "everyday"],
+      "skills": ["none", "some", "comfortable"],
+      "goals": ["copy-text"]
     }
   }
 }

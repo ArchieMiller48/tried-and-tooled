@@ -8,7 +8,7 @@ secondaryQueries:
 parent: "vibe-code-an-mvp"
 testStatus: "pending"
 lastTested: null
-lastVerified: 2026-11-24
+lastVerified: 2026-11-30
 tools:
   - name: "Lovable"
     url: "https://lovable.dev"
@@ -16,7 +16,7 @@ tools:
     pricing:
       summary: "Free $0: 5 build credits a day, up to 30 a month. Pro from $25/month for 100 credits, or $250/year ($21/month)."
       sourceUrl: "https://docs.lovable.dev/introduction/subscription-plans"
-      checked: 2026-11-24
+      checked: 2026-11-30
     sources:
       - label: "Free grant and plan names"
         url: "https://lovable.dev/pricing"
@@ -29,7 +29,7 @@ tools:
     pricing:
       summary: "Free $0, limited Agent and Chat. Plus $8/month. Premium $30/month. Super $100/month. Ultra $200/month."
       sourceUrl: "https://cursor.com/pricing"
-      checked: 2026-11-24
+      checked: 2026-11-30
     sources:
       - label: "Current plans"
         url: "https://cursor.com/pricing"

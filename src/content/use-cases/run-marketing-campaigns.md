@@ -11,7 +11,7 @@ topPick:
   pricing:
     summary: "Essentials $5/mo per channel, billed yearly ($60/year for 1 channel). Annual billing is 20% off the monthly price."
     sourceUrl: "https://buffer.com/pricing"
-    checked: 2026-11-23
+    checked: 2026-11-30
   affiliateUrl: null
 budgetPick:
   name: "Metricool Free"
@@ -33,7 +33,7 @@ alsoConsidered:
     pricing:
       summary: "Free check $0, one-off, no card, 5 questions, ChatGPT and Gemini, no signup. Starter $29/month with a 7-day trial, 10 prompts daily. Growth $59/month with a 7-day trial, 25 prompts daily, up to 3 businesses. Both paid plans charge the card after 7 days. One-off report $39 for 20 questions in 4 models, credited if tracking starts within 30 days. The yearly toggle says 2 months free."
       sourceUrl: "https://amipicked.com/pricing/"
-      checked: 2026-11-23
+      checked: 2026-11-30
 stack:
   - step: "Offer"
     tool: "A short brief you write"

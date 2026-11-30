@@ -20,7 +20,7 @@ budgetPick:
   pricing:
     summary: "Basic: Free. Limited Research Agent and Research Reports. Unlimited search across more than 138 million papers, unlimited summaries, and unlimited chat with full-text papers."
     sourceUrl: "https://elicit.com/pricing"
-    checked: 2026-11-23
+    checked: 2026-11-30
   affiliateUrl: null
 avoid:
   name: "Consensus Free, for a long literature review"
@@ -45,9 +45,9 @@ alsoConsidered:
     url: "https://fackd.com"
     note: "A fact-check of claims in a YouTube interview or debate, while the video plays. It does not search papers. On 21 Nov 2026 a free account, signed in with an email code and no password, checked a 6-minute TalkTV debate. The first claim appeared about a minute in. The check found 3 claims. Two sources were opened, and both supported the ratings. Speaker labels were wrong. The 10 free checks fell by about one per minute of video. Autoplay kept checking the next video, so the 6-minute check cost 6 of 10. Videos longer than about 10 minutes, the Chrome extension and Premium were not tested. This is not the standard task. Consensus Pro and Elicit Basic were not part of it."
     pricing:
-      summary: "Free $0 (watch checked videos with no account; 10 free checks after sign-up). Premium $12/mo. Pro $49/mo."
+      summary: "Free $0 (watch checked videos with no account; 10 free checks after sign-up). Premium $15/month. Pro $59/month. Extra hours are $29 and the page says they never expire. The $12 and $49 figures were not on the page."
       sourceUrl: "https://fackd.com/pricing"
-      checked: 2026-11-23
+      checked: 2026-11-30
 stack:
   - step: "Question"
     tool: "A sentence you write"
@@ -77,6 +77,7 @@ Students, researchers and anyone else who has to read a pile of sources and say 
 - **You already have the papers and you are not paying yet:** Elicit Basic.
 - **The sources are your own files, not a literature search:** Gemini Notebook's free plan, within the notebook and source caps on [Google's help page](https://support.google.com/notebooklm/answer/16206866?hl=en).
 - **You want a cited answer from the open web, not a paper index:** Perplexity Free. On 2 Nov 2026 the model list was locked.
+- **The source is a photo of a page, not a paper you can search:** [Copy the text out of a photo](../../use-cases/copy-text-from-a-photo/).
 - **You want claims in a YouTube interview or debate checked while it plays:** Fack'd. On 21 Nov 2026 a free check used an email code and no password. It does not search papers. Consensus Pro and Elicit Basic were not part of that check.
 
 Consensus's guide says the product searches scholarly articles and writes an answer where each sentence links to a paper. Test notes record one dated Consensus check from 26 Oct 2026, a Perplexity Free check from 2 Nov 2026, and a Fack'd check from 21 Nov 2026. On 21 Nov 2026 Elicit Basic could not be tested, because email sign-up requires a password. The standard task on this page has not been run. Read the guide at [docs.consensus.app](https://docs.consensus.app/get-started/what-is-consensus), then check the paper yourself.

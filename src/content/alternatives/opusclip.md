@@ -15,7 +15,7 @@ subject:
   pricing:
     summary: "Free $0. Starter $15/mo, monthly only. Pro $29/mo, or $14.50/mo ($174 billed annually). Business is custom. A help doc read on 3 Nov 2026 listed Free 60 processing min/mo, Starter 150, Pro 300/mo or 3,600/year. That help doc was not re-read on 9 Nov."
     sourceUrl: "https://www.opus.pro/pricing"
-    checked: 2026-11-23
+    checked: 2026-11-30
   sources:
     - label: "Processing minutes, and Pro as the only monthly-or-yearly plan"
       url: "https://help.opus.pro/docs/article/plans-and-credits"
@@ -28,7 +28,7 @@ alternatives:
     pricing:
       summary: "Free $0 (60 media min/mo, 720p, Create Clips marked Limited). Hobbyist $16/mo billed annually ($24/mo month to month): 10 media hours, 400 AI credits, 1080p watermark-free."
       sourceUrl: "https://www.descript.com/pricing"
-      checked: 2026-11-23
+      checked: 2026-11-30
     sources: []
     affiliateUrl: null
   - name: "Vizard"
@@ -43,24 +43,24 @@ alternatives:
     affiliateUrl: null
   - name: "Klap"
     url: "https://klap.app"
-    why: "Klap meters finished clips rather than source minutes. The pricing page's yearly cards, which are what the HTML shows, are Basic $14/mo for 100 clips/mo, Pro $39/mo for 300 clips/mo and Pro+ $94/mo for 1,000 clips/mo, each labelled billed yearly. All three cards list AI clipping. The page does not list a free plan."
-    tradeoff: "Structured data on that same pricing page does not match the cards. It lists Basic at $29 a month or $174 a year, Pro at $79 or $474, and Pro+ at $189 or $1,134. $14 times 12 is $168, not $174. This page does not pick a winner between the card and the schema. A separate Klap page says you can try one video with no card. That sentence is not on the pricing page, and it says downloading and posting needs a paid plan."
+    why: "Klap meters finished clips rather than source minutes. On 30 Nov 2026 the yearly cards were Basic $14.50/mo for 100 clips/mo, Pro $39.50/mo for 300 clips/mo and Pro+ $94.50/mo for 1,000 clips/mo, each labelled billed yearly. All three cards list AI clipping. The page does not list a free plan."
+    tradeoff: "The FAQ on the same page says the month-to-month prices are $29, $79 and $189, and that yearly billing is $14.50, $39.50 and $94.50. $14.50 times 12 is $174, the total on the Basic card. A separate Klap page says you can try one video with no card. That page was not re-read on 30 Nov 2026."
     pricing:
-      summary: "No free plan on the pricing page. Basic $29/mo, or $14/mo on the yearly card, for 100 clips/mo. Structured data lists Basic yearly as $174/year. Pro $79/mo or $39/mo on the yearly card; structured data lists $474/year."
+      summary: "No free plan on the pricing page. Yearly cards: Basic $14.50/mo ($174 billed yearly) for 100 clips, Pro $39.50/mo ($474), Pro+ $94.50/mo ($1,134). The FAQ says month to month is $29, $79 and $189. The $14 yearly-card figure was not on the page."
       sourceUrl: "https://klap.app/pricing"
-      checked: 2026-11-23
+      checked: 2026-11-30
     sources:
       - label: "One video with no card; paid plans required to download and post"
         url: "https://klap.app/tools/ai-video-clipping-tool"
     affiliateUrl: null
   - name: "Submagic"
     url: "https://www.submagic.co"
-    why: "Submagic's own description calls Magic Clips the feature that cuts long video into clips. The pricing page and its structured data list Starter at $19 per month, Pro at $39 and Business at $69, billed monthly, with up to 41% less on yearly billing and no yearly dollar amount printed. Starter includes 45 credits, described as 15 videos, at up to 2 minutes, with no watermark and 1080p export."
+    why: "Submagic's own description calls Magic Clips the feature that cuts long video into clips. On 30 Nov 2026 the monthly prices were struck through at $19, $39 and $69, and the yearly cards were labelled Black Friday at $12, $19 and $27 a month. The Starter yearly card listed 45 credits a month and 15 captioned videos."
     tradeoff: "A long recording does not fit Starter or Pro. The page caps Starter at 2 minutes and Pro at 5 minutes. Business, at $69 per member per month, is the first plan that says 30 minutes. Anything longer than that is past every self-serve duration printed on the page. Structured data on the page lists a free trial at $0 and says no card is required. It does not list an ongoing free quota. A second pair of figures on the page, $40/month beside Pro and $120/month beside Business, is not labelled as the yearly price, so those figures are not used here."
     pricing:
-      summary: "Starter $19/mo, Pro $39/mo, Business $69/mo, billed monthly. Yearly billing is described as up to 41% less, and the page does not print that dollar amount."
+      summary: "Monthly prices shown struck through: Starter $19, Pro $39, Business $69. Yearly cards are labelled Black Friday: Starter $12/mo billed $144 a year (−35%), Pro $19/mo billed $228 (−50%), Business $27/mo billed $324 (−60%). Each says the price is locked while you stay subscribed. No end date was printed."
       sourceUrl: "https://www.submagic.co/pricing"
-      checked: 2026-11-23
+      checked: 2026-11-30
     sources: []
     affiliateUrl: null
 verdicts:

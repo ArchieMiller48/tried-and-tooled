@@ -11,7 +11,7 @@ topPick:
   pricing:
     summary: "Free $0 (chat, Claude Docs, up to 5 projects). Pro $20/mo, or $17/mo billed annually ($200 up front)."
     sourceUrl: "https://claude.com/pricing"
-    checked: 2026-11-23
+    checked: 2026-11-30
   affiliateUrl: null
 budgetPick:
   name: "ChatGPT (Free)"

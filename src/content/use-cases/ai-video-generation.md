@@ -9,9 +9,9 @@ topPick:
   url: "https://runway.com"
   why: "One subscription gives you several video models, so you can switch models per shot without paying for separate tools. On 9 November 2026 the plan cards list Gen-4.5, Nano Banana Pro and Kling 4.0 on Standard, with Kling 4.0 generations 25% off until 30 November 2026, and add Seedance 2.5 on Pro and Max. It also includes image and audio models in the same credit pool. Runway stays the top pick because that one plan still lists more than one video model. Omni 1.2 is a single model, listed below."
   pricing:
-    summary: "Free: a one-time 125 credits. Standard $12/mo billed annually ($15 monthly), 625 credits/mo (about 52s of Gen-4.5). Pro $28/mo annually ($35 monthly), 2,250 credits/mo."
+    summary: "Free: a one-time 125 credits. Standard shows $12/mo billed annually and $8.40/mo labelled Extra 30% off the first year, 625 credits/mo (about 52s of Gen-4.5). The card says Save $79/year. An enterprise line says sign by 12/31 for up to 2 months of usage free. That date is not on the Standard card. Pro was not in the HTML read today."
     sourceUrl: "https://runway.com/pricing"
-    checked: 2026-11-23
+    checked: 2026-11-30
   affiliateUrl: null
 budgetPick:
   name: "Google Flow (Veo 3.1)"
@@ -20,7 +20,7 @@ budgetPick:
   pricing:
     summary: "Free daily allowance: 50 Flow credits/day with or without a subscription. Unused daily credits do not roll over. Plus adds 200/month, Pro 1,000/month, Ultra $100 adds 10,000/month, Ultra $200 adds 25,000/month."
     sourceUrl: "https://support.google.com/flow/answer/16526234?hl=en"
-    checked: 2026-11-23
+    checked: 2026-11-30
   affiliateUrl: null
 avoid:
   name: "Kling's free Basic plan, for client or monetised video"
@@ -46,7 +46,7 @@ alsoConsidered:
     pricing:
       summary: "Basic free (not for commercial use). Standard $6.99/month ($10 shown); the next renewal is printed as $8.8, 660 credits/mo. Pro $25.99/month ($37 shown); the next renewal is printed as $32.56, 3,000 credits/mo. The plan guide was re-read on 23 Nov 2026."
       sourceUrl: "https://kling.ai/blog/kling-video-3-0-credit-cost-guide"
-      checked: 2026-11-23
+      checked: 2026-11-30
   - name: "Gemini Omni 1.2 Flash"
     url: "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
     note: "Generally available on 5 November 2026 for API and Gemini for business clips up to 15 seconds, with multi-turn edits. Google's post also says you can direct scenes in Flow. A separate Vids post the same day says up to three 15-second videos a month at no cost: https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/ It does not replace Runway here: Runway's subscription still lists several video models on one plan, and Flow's daily credits remain the budget path. Not a hands-on comparison."
@@ -56,7 +56,7 @@ alsoConsidered:
       checked: 2026-11-23
 testStatus: "pending"
 lastTested: null
-lastVerified: 2026-11-23
+lastVerified: 2026-11-30
 testNotes: "Pending hands-on test. Planned standard task: generate the same 3-shot product B-roll sequence (one prompt per shot plus one reference image of the product) in each tool, then score prompt adherence, product consistency across shots and visible artefacts, and record the credits and cost per usable second."
 ---
 

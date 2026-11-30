@@ -11,7 +11,7 @@ topPick:
   pricing:
     summary: "Annual view selected (Save 33%). Pro $16/month, 1,000 credits a month, no Kapwing watermark, auto-subtitling up to 1,000 minutes a month. Business $50/month, 4,000 credits a month. A separate price with Annual switched off was not on the view read today."
     sourceUrl: "https://www.kapwing.com/pricing"
-    checked: 2026-11-23
+    checked: 2026-11-30
   affiliateUrl: null
 budgetPick:
   name: "Kapwing Free"
@@ -20,7 +20,7 @@ budgetPick:
   pricing:
     summary: "Free $0. 10 credits. Unlimited exports with a watermark, videos up to 4 minutes, 720p, and auto-subtitling up to 10 minutes."
     sourceUrl: "https://www.kapwing.com/pricing"
-    checked: 2026-11-23
+    checked: 2026-11-30
   affiliateUrl: null
   handsOn: 2026-11-26
   handsOnSummary: "Kapwing Free web app on 26 Nov 2026, from kapwing.com/subtitles into the studio editor. Starting the editor needs no account. Uploading a video opened \"Sign in to continue\". Sign-up was an email and a one-time sign-in code, with no password, no card and no trial. The clip was 2 minutes 38 seconds: a LibriVox public-domain recording of the Gettysburg Address, one clear speaker, a studio read, including the LibriVox spoken intro and outro, over a still slide. Upload took about 15 seconds. Auto subtitles, with language auto-detect, took about 25 seconds and cost 3 of 10 credits shown in the panel. Export to 720p MP4 took about 2 to 3 minutes. Captions were burned in as short phrases, with the current word highlighted. Checked frame by frame on the exported file, every line matched the published text of the speech and the LibriVox intro and outro, word for word. 0 wrong words were seen. Numbers came out as words (\"November nineteenth, eighteen sixty-three\"). Compared with the published text, not a human transcript of this reading. One clean speaker only. Noisy audio, accents, several speakers and longer clips were not tested. Every frame of the export carries a KAPWING watermark in the bottom-right corner. SRT, VTT and TXT downloads are locked. Clicking .SRT opened an \"Upgrade your workspace\" dialog showing Pro at $16 a month billed annually ($192) and Business at $50 a month billed annually ($600). Free gives burned-in captions only, not a caption file. Accurate and quick for a clean voice, and fine for a draft or a personal post. The watermark and the lack of a caption file mean it is the wrong free plan for a client video or for uploading captions separately. Kapwing Pro, translation, dubbing, caption style edits and other languages were not tested. YouTube automatic captions were not tested."
@@ -48,10 +48,10 @@ alsoConsidered:
     pricing:
       summary: "No price is printed. The help page says automatic captions are created for the video and that you should review them before you rely on them."
       sourceUrl: "https://support.google.com/youtube/answer/6373554"
-      checked: 2026-11-23
+      checked: 2026-11-30
 testStatus: "pending"
 lastTested: null
-lastVerified: 2026-11-23
+lastVerified: 2026-11-30
 testNotes: "Hands-on note, 26 Nov 2026: Kapwing Free only, the web app, from kapwing.com/subtitles into the studio editor. Starting the editor needs no account. Uploading a video opened \"Sign in to continue\". Sign-up was an email and a one-time sign-in code, with no password, no card and no trial. The clip was 2 minutes 38 seconds: a LibriVox public-domain recording of the Gettysburg Address, one clear speaker, a studio read, including the LibriVox spoken intro and outro, over a still slide. Upload took about 15 seconds. Auto subtitles, with language auto-detect, took about 25 seconds and cost 3 of 10 credits shown in the panel. Export to 720p MP4 took about 2 to 3 minutes. Captions were burned in as short phrases, with the current word highlighted. Checked frame by frame on the exported file, every line matched the published text of the speech and the LibriVox intro and outro, word for word. 0 wrong words were seen. Numbers came out as words (\"November nineteenth, eighteen sixty-three\"). Compared with the published text, not a human transcript of this reading. One clean speaker only. Noisy audio, accents, several speakers and longer clips were not tested. Every frame of the export carries a KAPWING watermark in the bottom-right corner. SRT, VTT and TXT downloads are locked. Clicking .SRT opened an \"Upgrade your workspace\" dialog showing Pro at $16 a month billed annually ($192) and Business at $50 a month billed annually ($600). Free gives burned-in captions only, not a caption file. Accurate and quick for a clean voice, and fine for a draft or a personal post. The watermark and the lack of a caption file mean it is the wrong free plan for a client video or for uploading captions separately. Kapwing Pro and YouTube automatic captions were not part of this check. Not tested: Kapwing Pro, translation, dubbing, caption style edits, and other languages. The standard task is still pending: from the same two-minute talking clip, generate captions in each tool, then count wrong words, and record whether the export carries a watermark and what the published plan costs."
 ---
 

@@ -114,6 +114,10 @@ const SEARCH_TITLES: Record<string, (year: number) => string> = {
   'check-if-writing-is-ai': (year) => `Best AI tools to check AI writing (${year})`,
   'clean-up-a-noisy-recording': (year) => `Best AI tools to clean a voice note (${year})`,
   'upscale-a-low-resolution-image': (year) => `Best AI tools to upscale a photo (${year})`,
+  'make-a-headshot': (year) => `Best AI tools for a headshot (${year})`,
+  'dub-a-video': (year) => `Best AI tools to dub a video (${year})`,
+  'remove-an-object-from-a-photo': (year) => `Best AI tools to erase an object (${year})`,
+  'copy-text-from-a-photo': (year) => `Best AI tools to copy a page (${year})`,
 };
 
 /** Fact sentences for the meta description. The checked date and test status are appended from frontmatter. */
@@ -151,7 +155,11 @@ const SEARCH_BLURBS: Record<string, string> = {
   'add-captions-to-a-video': 'Kapwing Pro is $16 on the annual view and drops the watermark. Free exports keep one.',
   'check-if-writing-is-ai': 'Grammarly Pro lists AI-text detection. GPTZero Free scans 10,000 words a month.',
   'clean-up-a-noisy-recording': 'Adobe Enhance Speech is free for one voice file. Auphonic Free covers 2 hours and adds a jingle.',
-  'upscale-a-low-resolution-image': 'Magnific Premium is $14.50/mo yearly and lists the upscaler. Upscayl is free.',
+  'upscale-a-low-resolution-image': 'Magnific Premium is $7.25/mo the first year, then $174/year. Upscayl is free.',
+  'make-a-headshot': 'HeadshotPro Professional is $39 once for 50 pictures. Basic is $29 once.',
+  'dub-a-video': 'HeyGen Creator is $29/mo and drops the watermark. Free dubs are 1 minute.',
+  'remove-an-object-from-a-photo': 'Cleanup.pictures Pro is $5/mo or $36/year. The free export is 720px wide.',
+  'copy-text-from-a-photo': 'Mathpix Pro is $4.99/mo for equations and pages. Free covers 10 images a month.',
 };
 
 export function textMentionsFree(text: string): boolean {

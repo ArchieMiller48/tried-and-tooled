@@ -20,7 +20,7 @@ budgetPick:
   pricing:
     summary: "Free $0, and Claude Slides is listed on Free. Pro $20/mo, or $17/mo billed annually ($200 up front)."
     sourceUrl: "https://claude.com/pricing"
-    checked: 2026-11-23
+    checked: 2026-11-30
   affiliateUrl: null
 avoid:
   name: "ChatGPT Free, Go or Plus, for ChatGPT Slides"
