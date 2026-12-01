@@ -504,6 +504,9 @@ if (existsSync(llms) && existsSync(full)) {
   if (!index.includes('Tested 30 Nov 2026: Cleanup.pictures Free, signed out, removed a man from a 1920×1484 photo after a downscale to 720×557')) {
     fail('llms.txt is missing the Cleanup.pictures Free quotable line');
   }
+  if (!index.includes('Tested 1 Dec 2026: Canva Free, after an email code and no card, made one Hollow Oak Bakery logo in about 35 seconds')) {
+    fail('llms.txt is missing the Canva Free quotable line');
+  }
   if (!index.includes(`${origin}${base}/sitemap-index.xml`)) fail('llms.txt does not advertise the sitemap');
   if (!expanded.includes(`${origin}${base}/sitemap-index.xml`)) fail('llms-full.txt does not advertise the sitemap');
   for (const needle of ['/compare/', '/best/', '/alternatives/', '/pricing/', '/about/', '/newsletter/']) {
@@ -1370,6 +1373,25 @@ for (const phrase of [
   '1080×1080',
   'Canva Pro was not part of it',
   'paid Brand Kit was not bought',
+  'Hands-on test (1 Dec 2026)',
+  'Canva Free',
+  'Continue with email',
+  'expires in 10 minutes',
+  'no captcha',
+  'no trial pop-up',
+  'about 23 seconds',
+  'about 35 seconds',
+  'one logo, not a set of options',
+  'arched cream badge',
+  'Hollow Oak / BAKERY',
+  '500×500',
+  'Pro crown',
+  'no watermark',
+  '1080×1350',
+  'Fresh loaves daily',
+  'Start with 3 free colours',
+  'flattened image',
+  'Canva Pro was not tested',
 ]) {
   if (!logos.includes(phrase)) fail(`logo page is missing the hands-on note phrase: ${phrase}`);
 }
@@ -1394,6 +1416,16 @@ if (!logoBudget.includes('1080×1080 social graphic was not made')) {
   fail('Looka Brand Kit card does not keep the social graphic untested');
 }
 if (logoAvoid.includes('Hands-on test 5 Nov')) fail('Canva Business was marked as hands-on tested');
+if (logoTop.includes('Hands-on test 1 Dec')) fail('Canva Pro was marked as hands-on tested on 1 Dec');
+if (logoAvoid.includes('Hands-on test 1 Dec')) fail('Canva Business was marked as hands-on tested on 1 Dec');
+const logoConsidered = logos.split('<h2>Also considered</h2>')[1]?.split('<h2>Test notes</h2>')[0] ?? '';
+if (!logoConsidered.includes('Canva Free') || !logoConsidered.includes('https://www.canva.com')) {
+  fail('Canva Free is missing from Also considered');
+}
+if (!logoConsidered.includes('500×500') || !logoConsidered.includes('Pro crown')) {
+  fail('Canva Free is missing the free-download limit');
+}
+if (logoConsidered.includes('Pending hands-on test')) fail('Canva Free is labelled as a pending pick');
 
 const images = decode(readFileSync(pathToFile(`${base}/use-cases/check-if-an-image-is-ai/`), 'utf8'));
 for (const phrase of [
@@ -1512,7 +1544,16 @@ for (const phrase of [
   'signing an account is needed to generate images',
   '20 CREDITS ON US',
   'Those claims were not verified',
-  'Twenty-seven notes exist',
+  'Twenty-eight notes exist',
+  '1 Dec 2026',
+  'Canva Free',
+  'Start with 3 free colours',
+  'Fresh loaves daily',
+  '500×500',
+  'Pro crown',
+  'expires in 10 minutes',
+  'about 35 seconds',
+  'logo page\'s standard task',
   '30 Nov 2026',
   'Cleanup.pictures Free',
   'cleanup.pictures',
@@ -1806,6 +1847,9 @@ if (!tested.includes('Tested 29 Nov 2026: Remove Silence, signed out, cut 29.6 s
 if (!tested.includes('Tested 30 Nov 2026: Cleanup.pictures Free, signed out, removed a man from a 1920×1484 photo after a downscale to 720×557') || !tested.includes('left the rebuilt bench slats lighter and greyer, and downloaded a 720×556 PNG with no watermark seen')) {
   fail('tested page is missing the Cleanup.pictures Free quotable line');
 }
+if (!tested.includes('Tested 1 Dec 2026: Canva Free, after an email code and no card, made one Hollow Oak Bakery logo in about 35 seconds') || !tested.includes('downloaded a 500×500 PNG with no watermark, while Size, Quality, Transparent background and Resize carried a Pro crown')) {
+  fail('tested page is missing the Canva Free quotable line');
+}
 if (!tested.includes('Tested 16 Nov 2026: Anki desktop 26.09.4 imported 10 of 10 cards')) {
   fail('tested page is missing the Anki quotable line');
 }
@@ -1871,6 +1915,9 @@ if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 29 Nov 2026
 }
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 30 Nov 2026: Cleanup.pictures Free, signed out, removed a man from a 1920×1484 photo after a downscale to 720×557')) {
   fail('llms-full.txt is missing the Cleanup.pictures Free quotable line');
+}
+if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 1 Dec 2026: Canva Free, after an email code and no card, made one Hollow Oak Bakery logo in about 35 seconds')) {
+  fail('llms-full.txt is missing the Canva Free quotable line');
 }
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes(`${base}/tested/`)) fail('llms.txt is missing /tested/');
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('LanguageTool Basic (4 Nov 2026)')) {
@@ -1957,6 +2004,12 @@ if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Cleanup.pictures F
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Cleanup.pictures Free is on the object-removal page')) {
   fail('llms.txt does not file the Cleanup.pictures Free note on the object-removal page');
 }
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Canva Free (1 Dec 2026)')) {
+  fail('llms.txt omits the Canva Free note');
+}
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Canva Free is on the logo page')) {
+  fail('llms.txt does not file the Canva Free note on the logo page');
+}
 if (existsSync(full) && !readFileSync(full, 'utf8').includes(`${base}/tested/`)) fail('llms-full.txt is missing /tested/');
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('has agreement error')) {
   fail('llms-full.txt omits the LanguageTool agreement-error result');
@@ -2029,6 +2082,9 @@ if (existsSync(full) && (!readFileSync(full, 'utf8').includes('97.68 s') || !rea
 }
 if (existsSync(full) && (!readFileSync(full, 'utf8').includes('julesvernex2') || !readFileSync(full, 'utf8').includes('The object-removal page\'s standard task'))) {
   fail('llms-full.txt omits the Cleanup.pictures Free note or its unrun standard task');
+}
+if (existsSync(full) && (!readFileSync(full, 'utf8').includes('Start with 3 free colours') || !readFileSync(full, 'utf8').includes('The logo page\'s standard task'))) {
+  fail('llms-full.txt omits the Canva Free note or its unrun standard task');
 }
 if (!smallBusiness.includes('nixm')) fail('small-business hub omits the nixm hands-on note');
 if (!smallBusiness.includes('Dessn')) fail('small-business hub omits the Dessn hands-on note');
