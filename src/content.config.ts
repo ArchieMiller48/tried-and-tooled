@@ -124,8 +124,22 @@ const compare = defineCollection({
   schema: z.object({
     ...intent,
     tools: z
-      .array(namedTool.extend({ blurb: z.string() }))
+      .array(
+        namedTool.extend({
+          blurb: z.string(),
+          /**
+           * Date of a recorded hands-on note for this tool alone.
+           * The page stays pending until the standard task has been run on both.
+           */
+          handsOn: z.coerce.date().nullable().default(null),
+        }),
+      )
       .length(2),
+    /**
+     * Replaces the stock pending notice when one tool already has a recorded note.
+     * Leave unset on a page where neither tool has been checked.
+     */
+    pendingNote: z.string().optional(),
     rows: z
       .array(
         z.object({
