@@ -38,6 +38,8 @@ interface Props {
   ogImage?: string;
   /** The page renders the signup inside its own body, after the picks. */
   newsletterInSlot?: boolean;
+  /** Replaces the stock pending notice when a recorded note already exists for one tool. */
+  pendingNote?: string;
 }
 const page = Astro.props;
 const parent = await getEntry('use-cases', page.parent);
@@ -118,7 +120,11 @@ const jsonLd = buildGuideJsonLd({
     </section>
 
     {page.testStatus === 'pending' && (
-      <p class="notice"><strong>Not hands-on tested yet.</strong> The notes below are based on vendor documentation and pricing checked on {fmt(page.lastVerified)}. A hands-on result will be added once the standard task has been run. This page does not publish made-up test results.</p>
+      page.pendingNote ? (
+        <p class="notice">{page.pendingNote}</p>
+      ) : (
+        <p class="notice"><strong>Not hands-on tested yet.</strong> The notes below are based on vendor documentation and pricing checked on {fmt(page.lastVerified)}. A hands-on result will be added once the standard task has been run. This page does not publish made-up test results.</p>
+      )
     )}
 
     <slot />

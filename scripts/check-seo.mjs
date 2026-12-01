@@ -2445,6 +2445,67 @@ for (const phrase of [
 if (voiceCompare.includes('Hands-on test 10 Nov') || voiceCompare.includes('Hands-on test 9 Nov')) {
   fail('voiceover comparison claims a hands-on test');
 }
+const lovableReplitPath = pathToFile(`${base}/compare/lovable-vs-replit/`);
+const lovableReplit = lovableReplitPath && existsSync(lovableReplitPath) ? decode(readFileSync(lovableReplitPath, 'utf8')) : '';
+if (!lovableReplit) fail('built page is missing Lovable vs Replit');
+else {
+  for (const phrase of [
+    'Lovable vs Replit',
+    'Replit Agent vs Lovable',
+    'Prices checked 1 Dec 2026',
+    'Pending hands-on test',
+    '$18',
+    '$25',
+    'no longer available to new builders',
+    '3-day',
+    `${base}/use-cases/vibe-code-an-mvp/`,
+    `${base}/pricing/lovable/`,
+    `${base}/compare/lovable-vs-cursor/`,
+    'id="newsletter"',
+  ]) {
+    if (!lovableReplit.includes(phrase)) fail(`Lovable vs Replit is missing ${phrase}`);
+  }
+  if (lovableReplit.includes('Hands-on test 10 Nov') || lovableReplit.includes('>Tested<')) {
+    fail('Lovable vs Replit claims a hands-on test');
+  }
+  if (!sitemap.includes(`${origin}${base}/compare/lovable-vs-replit/`)) {
+    fail('sitemap is missing Lovable vs Replit');
+  }
+}
+const opusDescriptPath = pathToFile(`${base}/compare/opusclip-vs-descript/`);
+const opusDescript = opusDescriptPath && existsSync(opusDescriptPath) ? decode(readFileSync(opusDescriptPath, 'utf8')) : '';
+if (!opusDescript) fail('built page is missing OpusClip vs Descript');
+else {
+  for (const phrase of [
+    'Opus Clip vs Descript',
+    'Descript vs OpusClip for shorts',
+    'Prices checked 1 Dec 2026',
+    'Pending hands-on test',
+    'Hands-on test 27 Nov 2026',
+    '$15',
+    '$16',
+    'ended mid-word',
+    `${base}/use-cases/clip-long-videos-into-shorts/`,
+    `${base}/alternatives/opusclip/`,
+    `${base}/best/ai-tools-to-turn-videos-into-shorts/`,
+    `${base}/tested/`,
+    'id="newsletter"',
+  ]) {
+    if (!opusDescript.includes(phrase)) fail(`OpusClip vs Descript is missing ${phrase}`);
+  }
+  if (opusDescript.includes('>Tested 27 Nov 2026<')) fail('OpusClip vs Descript was marked as a completed test');
+  if (!sitemap.includes(`${origin}${base}/compare/opusclip-vs-descript/`)) {
+    fail('sitemap is missing OpusClip vs Descript');
+  }
+}
+const vibeForCompare = readFileSync(pathToFile(`${base}/use-cases/vibe-code-an-mvp/`), 'utf8');
+if (!vibeForCompare.includes(`${base}/compare/lovable-vs-replit/`)) {
+  fail('vibe-code page does not link to Lovable vs Replit');
+}
+const clipsForCompare = readFileSync(pathToFile(`${base}/use-cases/clip-long-videos-into-shorts/`), 'utf8');
+if (!clipsForCompare.includes(`${base}/compare/opusclip-vs-descript/`)) {
+  fail('clips page does not link to OpusClip vs Descript');
+}
 const grammarlyComparePath = pathToFile(`${base}/compare/grammarly-vs-languagetool/`);
 const grammarlyCompare = grammarlyComparePath && existsSync(grammarlyComparePath) ? readFileSync(grammarlyComparePath, 'utf8') : '';
 if (!grammarlyCompare) fail('built page is missing Grammarly vs LanguageTool');
