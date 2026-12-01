@@ -28,7 +28,14 @@ avoid:
   name: "Canva Business, when you are the only designer"
   reason: "The same Canva guide prices Business at US$20.83/month per person billed yearly (US$250/year), or US$25 month-to-month. It is the team plan, with up to 100 Brand Kits. Pro is the one-person plan and already includes 5 Brand Kits. Business is the wrong spend for a solo logo and a handful of graphics."
   sourceUrl: "https://www.canva.com/learn/canva-pro-vs-canva-enterprise/"
-alsoConsidered: []
+alsoConsidered:
+  - name: "Canva Free"
+    url: "https://www.canva.com"
+    note: "Canva's free plan, tried on 1 Dec 2026. Sign-up was Continue with email, a name, and a 6-digit code, with no password, no phone, no card and no trial pop-up. New Logo at 2000×2000 and the Canva AI side panel were available. It returned one Hollow Oak Bakery logo, not a set, in about 35 seconds. The name and the slogan were spelled correctly. The free PNG was 500×500 with no watermark. Size, Quality, Transparent background and Resize carried a Pro crown, so it is not the plan for a full-size logo file. A custom 1080×1080 design downloaded as a PNG with no watermark. Canva Pro was not part of this check."
+    pricing:
+      summary: "Free on this check: Continue with email, a name, and a 6-digit code that expires in 10 minutes. No password, phone, card, captcha or trial pop-up. The free PNG download was 500×500, with no watermark. Size, Quality, Transparent background and Resize showed a Pro crown. Brand Kit said Start with 3 free colours. Logos, fonts, brand templates and brand voice were crowned. Background Remover was labelled Canva Business."
+      sourceUrl: "https://www.canva.com"
+      checked: 2026-12-01
 stack:
   - step: "Name and colours"
     tool: "A short brief you write"
@@ -45,7 +52,7 @@ stack:
 testStatus: "pending"
 lastTested: null
 lastVerified: 2026-11-05
-testNotes: "Hands-on note, 5 Nov 2026: Looka Brand Kit only as far as the free path, on the logo maker, signed out, with no account, no card and no payment. The brief was Hollow Oak Bakery, industry Bakery, slogan Baked in Bath since 2026. Looka did not ask for a tone. The colour step offered 9 swatches (Blue, Purple, Pink, Red, Orange, Yellow, Green, Teal and Greyscale) and no brown or cream, so Orange and Yellow were selected. Bakery, Cake and Pie were selected as symbols. The top bar later showed Symbols 0, so those choices may not have registered. One inspiration logo, the Farmpack tile, was selected. No email or account was asked for before the logos appeared. The first logo appeared about 15 to 20 seconds after the brief was submitted. The clock readings are about five seconds either way. About 23 logos were on the page, with a Load more logos button. The name was spelled correctly on 6 of the first 6 logos, with no garbled or misspelt text. Where the slogan was inspected, it read BAKED IN BATH SINCE 2026. The colours were mostly navy, orange, gold, cream and peach, rather than a brown or cream rustic set. The early symbols were abstract (a hexagon, a flame and a pen-nib), not bakery symbols. The editor opened signed out, including layout, palette, name, slogan, symbol, container and background, and the palette showed recolour variants without a sign-in. Mockup previews included foil on a card, a phone social profile, brand essentials and social posts. An edit was not saved, and fonts were not tried. A 1080×1080 size label was not looked for. Every download is paid. The checkout page, in US dollars only, listed Basic Logo Package at $20 one-time (one low-res file, no transparent file), Premium Logo Package at $65 one-time, Brand Kit Subscription at $96/year billed annually, and Brand Kit Web Subscription at $129/year billed annually. Select was not clicked. No file was downloaded, and no template was generated from a paid Brand Kit. Canva Pro was not part of this check. The standard task is still pending: from the same one-paragraph brief, produce a logo and a 1080×1080 social graphic in each tool, then score whether the name is spelled correctly, whether the files can be downloaded on that plan, and the published price for a single user."
+testNotes: "Hands-on note, 5 Nov 2026: Looka Brand Kit only as far as the free path, on the logo maker, signed out, with no account, no card and no payment. The brief was Hollow Oak Bakery, industry Bakery, slogan Baked in Bath since 2026. Looka did not ask for a tone. The colour step offered 9 swatches (Blue, Purple, Pink, Red, Orange, Yellow, Green, Teal and Greyscale) and no brown or cream, so Orange and Yellow were selected. Bakery, Cake and Pie were selected as symbols. The top bar later showed Symbols 0, so those choices may not have registered. One inspiration logo, the Farmpack tile, was selected. No email or account was asked for before the logos appeared. The first logo appeared about 15 to 20 seconds after the brief was submitted. The clock readings are about five seconds either way. About 23 logos were on the page, with a Load more logos button. The name was spelled correctly on 6 of the first 6 logos, with no garbled or misspelt text. Where the slogan was inspected, it read BAKED IN BATH SINCE 2026. The colours were mostly navy, orange, gold, cream and peach, rather than a brown or cream rustic set. The early symbols were abstract (a hexagon, a flame and a pen-nib), not bakery symbols. The editor opened signed out, including layout, palette, name, slogan, symbol, container and background, and the palette showed recolour variants without a sign-in. Mockup previews included foil on a card, a phone social profile, brand essentials and social posts. An edit was not saved, and fonts were not tried. A 1080×1080 size label was not looked for. Every download is paid. The checkout page, in US dollars only, listed Basic Logo Package at $20 one-time (one low-res file, no transparent file), Premium Logo Package at $65 one-time, Brand Kit Subscription at $96/year billed annually, and Brand Kit Web Subscription at $129/year billed annually. Select was not clicked. No file was downloaded, and no template was generated from a paid Brand Kit. Canva Pro was not part of this check. The standard task is still pending: from the same one-paragraph brief, produce a logo and a 1080×1080 social graphic in each tool, then score whether the name is spelled correctly, whether the files can be downloaded on that plan, and the published price for a single user. Hands-on note, 1 Dec 2026: Canva Free only, at https://www.canva.com/. Sign-up was Continue with email, a name, and a 6-digit email code that expires in 10 minutes. No password, no phone, no card, no captcha and no trial pop-up. The brief was Hollow Oak Bakery, slogan Baked in Bath since 2026, warm brown and cream. New Logo was a 2000×2000 design, then the Canva AI side panel, which was available on Free. The first version appeared in about 23 seconds. The final result was about 35 seconds after submitting. It produced one logo, not a set of options: an arched cream badge, an oak tree, Hollow Oak / BAKERY, and Baked in Bath since 2026. The name and the slogan were spelled correctly. No Pro marker was on the result, and no uses-left counter was seen. The free download was a PNG at 500×500. Size, Quality and Transparent background carried a Pro crown. The exported file had no watermark. Resize is Pro. The Instagram Post template is 1080×1350. A free custom 1080×1080 design, with the logo and a heading Fresh loaves daily, downloaded as a 1080×1080 PNG with no watermark. Brand Kit on Free said Start with 3 free colours. Logos, fonts, brand templates and brand voice were crowned. Background Remover was labelled a Canva Business feature in the editor prompt. Whether the logo is editable vector elements or one flattened image was not checked. Canva Pro was not part of this check. The standard task is still pending."
 ---
 
 ## Who this is for
@@ -56,6 +63,7 @@ Designers, small businesses and anyone else who needs a logo and a few graphics 
 
 - **You will keep making posts, decks and other layouts:** Canva Pro. The US price is on [Canva's plan comparison](https://www.canva.com/learn/canva-pro-vs-canva-enterprise/).
 - **You want the logo plus a set of branded templates, and a lower yearly price than Canva Pro:** Looka Brand Kit at $96/year on [Looka's help page](https://help.looka.com/en/articles/4636515-what-is-the-brand-kit).
+- **You want one logo and a square post without a card:** [Canva Free](https://www.canva.com/). On 1 Dec 2026 an email sign-up made one Hollow Oak Bakery logo. The free PNG was 500×500. Size, Quality, Transparent background and Resize carried a Pro crown. A custom 1080×1080 PNG downloaded with no watermark. Canva Pro was not part of that check.
 - **The graphic is a YouTube thumbnail with a title on it:** use [AI thumbnails and social images](../../use-cases/ai-thumbnails-and-images/) instead of a logo tool.
 - **The job is a product cutout, not a logo:** [Cut out a product photo](../../use-cases/cut-out-a-product-photo/).
 - **The job is one app screen:** [Design an app screen](../../use-cases/design-an-app-screen/).
@@ -80,9 +88,32 @@ Generating, browsing, previewing, editing and the mockup previews did not ask fo
 
 The standard task on this page, the same one-paragraph brief as a logo and a 1080×1080 social graphic in each tool, has not been run.
 
+The note below is a check of Canva Free only, dated 1 Dec 2026. Sign-up was an email and a 6-digit code, with no card. It records one logo and a 1080×1080 PNG. Canva Pro was not part of it. Whether the logo is editable vector elements or one flattened image was not checked.
+
+## Hands-on test (1 Dec 2026)
+
+This note is for Canva Free, at [canva.com](https://www.canva.com/). It is not the top pick. Canva Pro was not part of it. The check ran on 1 Dec 2026.
+
+Sign-up was Continue with email, then a name, then a 6-digit email code. The code expires in 10 minutes. There was no password, no phone, no card, no captcha and no trial pop-up.
+
+The brief was Hollow Oak Bakery, the slogan Baked in Bath since 2026, and warm brown and cream. The path was New Logo, a 2000×2000 design, then the Canva AI side panel. That panel was available on Free. The first version appeared in about 23 seconds. The final result was about 35 seconds after submitting.
+
+It produced one logo, not a set of options. The logo was an arched cream badge with an oak tree, the words Hollow Oak / BAKERY, and the slogan Baked in Bath since 2026. The name and the slogan were spelled correctly. No Pro marker was on the result. No uses-left counter was seen.
+
+The free download was a PNG at 500×500. Size, Quality and Transparent background carried a Pro crown. The exported file had no watermark.
+
+Resize is Pro. The Instagram Post template is 1080×1350. A free custom 1080×1080 design, with the logo and a heading "Fresh loaves daily", downloaded as a 1080×1080 PNG with no watermark.
+
+Brand Kit on Free said "Start with 3 free colours". Logos, fonts, brand templates and brand voice were crowned. Background Remover was labelled a Canva Business feature in the editor prompt.
+
+Whether the logo is editable vector elements or one flattened image was not checked. Canva Pro was not tested.
+
+The standard task on this page has not been run.
+
 ## Where this goes next
 
 - The 5 Nov 2026 note is also listed on [Tested by us](../../tested/).
+- The 1 Dec 2026 Canva Free note is also listed on [Tested by us](../../tested/).
 - Put the graphic on a calendar on [Run a marketing campaign and schedule social posts](../../use-cases/run-marketing-campaigns/).
 - Write the caption on [Write posts, emails and landing copy](../../use-cases/write-posts-and-emails/).
 - For a thumbnail with exact title text, see [AI thumbnails and social images](../../use-cases/ai-thumbnails-and-images/).
