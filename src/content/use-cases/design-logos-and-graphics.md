@@ -113,6 +113,7 @@ The standard task on this page has not been run.
 ## Where this goes next
 
 - The 5 Nov 2026 note is also listed on [Tested by us](../../tested/).
+- Prices re-read on 2 Dec 2026 are on [Canva pricing](../../pricing/canva/). The 1 Dec Canva Free note is unchanged. Canva Pro was not part of it.
 - The 1 Dec 2026 Canva Free note is also listed on [Tested by us](../../tested/).
 - Put the graphic on a calendar on [Run a marketing campaign and schedule social posts](../../use-cases/run-marketing-campaigns/).
 - Write the caption on [Write posts, emails and landing copy](../../use-cases/write-posts-and-emails/).

@@ -102,6 +102,7 @@ The standard task on this page has not been run. That task is the same 600-word 
 ## Where this goes next
 
 - Swaps with prices re-read on 4 Nov 2026 are on [Grammarly alternatives](../../alternatives/grammarly/).
+- Prices re-read on 2 Dec 2026 are on [Grammarly pricing](../../pricing/grammarly/). The 19 Nov Grammarly Free note is unchanged. Pro was not part of it.
 - The 4 Nov 2026 note and the 19 Nov 2026 note are also listed on [Tested by us](../../tested/).
 - If you are still gathering sources, start with [Research and summarise sources](../../use-cases/research-and-summarise-sources/).
 - If the text has to change language first, see [Translate a document](../../use-cases/translate-a-document/) and the [translation shortlist](../../best/ai-translation-tools/).

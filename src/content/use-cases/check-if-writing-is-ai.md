@@ -88,3 +88,4 @@ The standard task on this page has not been run. That task is the same 600-word 
 ## Where this goes next
 
 - The 24 Nov 2026 note is also listed on [Tested by us](../../tested/).
+- The shortlist of the detectors already named here and on the image page is [Best AI detectors](../../best/ai-detectors/). It does not add a tool, a score, or a new test.
