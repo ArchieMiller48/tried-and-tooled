@@ -80,3 +80,4 @@ ElevenLabs and Descript were not part of this check. The standard task on this p
 ## Where this goes next
 
 - The 11 Nov 2026 note is also listed on [Tested by us](../../tested/).
+- Prices re-read on 2 Dec 2026 are on [ElevenLabs pricing](../../pricing/elevenlabs/). This page's price lines were not rewritten. ElevenLabs was not part of the 11 Nov note.

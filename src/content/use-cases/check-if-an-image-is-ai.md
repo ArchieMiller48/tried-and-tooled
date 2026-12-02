@@ -88,5 +88,6 @@ The standard task on this page has not been run. That task is the same set of fi
 ## Where this goes next
 
 - The 6 Nov 2026 note is also listed on [Tested by us](../../tested/).
+- The shortlist that includes this detector and the text detectors is [Best AI detectors](../../best/ai-detectors/). It does not add a tool or a new test.
 - If you are making the picture, see [AI thumbnails and social images](../../use-cases/ai-thumbnails-and-images/) or [Design a logo and graphics](../../use-cases/design-logos-and-graphics/).
 - If the words around the image need a pass, see [Proofread and edit a piece of writing](../../use-cases/proofread-and-edit/).

@@ -103,3 +103,5 @@ The head-to-head, with the same prices, is [Grammarly vs LanguageTool](../../com
   </tbody>
 </table>
 </div>
+
+Prices re-read on 2 Dec 2026 are on [Grammarly pricing](../../pricing/grammarly/). This page still quotes the 16 Nov 2026 read. The 19 Nov Grammarly Free note is unchanged.
