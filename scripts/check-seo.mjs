@@ -507,6 +507,9 @@ if (existsSync(llms) && existsSync(full)) {
   if (!index.includes('Tested 1 Dec 2026: Canva Free, after an email code and no card, made one Hollow Oak Bakery logo in about 35 seconds')) {
     fail('llms.txt is missing the Canva Free quotable line');
   }
+  if (!index.includes('Tested 2 Dec 2026: HeyGen Free, after an email magic link and no card, dubbed a 50 s English clip')) {
+    fail('llms.txt is missing the HeyGen Free quotable line');
+  }
   if (!index.includes(`${origin}${base}/sitemap-index.xml`)) fail('llms.txt does not advertise the sitemap');
   if (!expanded.includes(`${origin}${base}/sitemap-index.xml`)) fail('llms-full.txt does not advertise the sitemap');
   for (const needle of ['/compare/', '/best/', '/alternatives/', '/pricing/', '/about/', '/newsletter/']) {
@@ -1189,6 +1192,81 @@ if (!captions.includes('$16/month') || !captions.includes('$50/month')) {
   fail('captions page dropped a Kapwing price');
 }
 
+const dub = decode(readFileSync(pathToFile(`${base}/use-cases/dub-a-video/`), 'utf8'));
+for (const phrase of [
+  'Hands-on test (2 Dec 2026)',
+  'app.heygen.com/apps/translate',
+  'Send a secure magic link',
+  'Use password',
+  'No card, no phone and no password',
+  'Choose Free',
+  'Skip Avatar Creation',
+  '50 seconds',
+  'not this page\'s planned two-minute clip',
+  'Free caps videos at 1 minute',
+  'George Cardenas',
+  'CC BY',
+  'English to Spanish',
+  'Upgrade to access additional accents',
+  'Adjust video length to fit speech',
+  '11:18:16',
+  'about 14 to 15 minutes',
+  '59.2 s',
+  '1080×720',
+  'H.264/AAC',
+  '25 fps',
+  '8.5 MB',
+  'about 150×95 px',
+  'about 14% of the width',
+  'Available with Creator Plan',
+  '£21/month',
+  'Nothing was bought',
+  '30 Nov 2026 pricing-page figures',
+  'You have 2 free videos left',
+  '1 of 3 used',
+  'faster-whisper',
+  'en (1.00)',
+  'es (0.97)',
+  'estamos añadiendo un más dolor',
+  'has destruido una familia destruida',
+  'You have a family destroyed',
+  'tú and usted',
+  'Voice likeness was not checked',
+  'Lip-sync was not checked',
+  'mostly looking down',
+  'HeyGen Creator, the top pick, was not part of it',
+  'ElevenLabs Starter was not part of it',
+  'Prices were read on 30 Nov 2026',
+  'The standard task on this page has not been run',
+]) {
+  if (!dub.includes(phrase)) fail(`dub page is missing the hands-on note phrase: ${phrase}`);
+}
+if (!dub.includes('datetime="2026-11-30"')) fail('dub page does not show 30 Nov 2026 as dateModified');
+if (!dub.includes('Standard task still pending') || !dub.includes('standard task')) {
+  fail('dub page does not keep the standard task pending');
+}
+if (!dub.includes(`${base}/tested/`)) fail('dub page does not link to the tested page');
+const dubTop = dub.split('class="card pick"')[1]?.split('class="card pick budget"')[0] ?? '';
+const dubBudget = dub.split('class="card pick budget"')[1]?.split('class="card pick avoid"')[0] ?? '';
+const dubAvoid = dub.split('class="card pick avoid"')[1]?.split('</section>')[0] ?? '';
+if (!dubTop.includes('HeyGen Creator') || !dubTop.includes('Pending hands-on test')) {
+  fail('HeyGen Creator lost its pending hands-on label');
+}
+if (dubTop.includes('Hands-on test 2 Dec')) fail('HeyGen Creator was marked as hands-on tested');
+if (!dubBudget.includes('HeyGen Free') || !dubBudget.includes('Hands-on test 2 Dec 2026')) {
+  fail('HeyGen Free card is missing its hands-on label');
+}
+if (dubBudget.includes('Pending hands-on test')) fail('HeyGen Free card still has a pending hands-on label');
+if (!dubBudget.includes('Tested 2 Dec 2026: HeyGen Free, after an email magic link and no card, dubbed a 50 s English clip')) {
+  fail('HeyGen Free card is missing the quotable line');
+}
+if (!dubAvoid.includes('HeyGen Free, for a video you will publish')) fail('dub avoid card lost HeyGen Free for a published video');
+if (dubAvoid.includes('Hands-on test')) fail('HeyGen Free for a published video was marked as hands-on tested');
+if (dub.includes('>Tested 2 Dec 2026<')) fail('dub page was marked as a completed test');
+if (!dub.includes('$29') || !dub.includes('$24') || !dub.includes('$49')) {
+  fail('dub page dropped a HeyGen price');
+}
+
 const clips = decode(readFileSync(pathToFile(`${base}/use-cases/clip-long-videos-into-shorts/`), 'utf8'));
 for (const phrase of [
   'Hands-on test (27 Nov 2026)',
@@ -1544,7 +1622,7 @@ for (const phrase of [
   'signing an account is needed to generate images',
   '20 CREDITS ON US',
   'Those claims were not verified',
-  'Twenty-eight notes exist',
+  'Twenty-nine notes exist',
   '1 Dec 2026',
   'Canva Free',
   'Start with 3 free colours',
@@ -1554,6 +1632,23 @@ for (const phrase of [
   'expires in 10 minutes',
   'about 35 seconds',
   'logo page\'s standard task',
+  '2 Dec 2026',
+  'HeyGen Free',
+  'app.heygen.com/apps/translate',
+  'Send a secure magic link',
+  '59.2 s',
+  'about 14 to 15 minutes',
+  '1080×720',
+  '8.5 MB',
+  '£21/month',
+  'You have 2 free videos left',
+  'estamos añadiendo un más dolor',
+  'has destruido una familia destruida',
+  'Voice likeness was not checked',
+  'Lip-sync was not checked',
+  'mostly looking down',
+  'dub page\'s standard task',
+  'HeyGen Creator was not part of this check',
   '30 Nov 2026',
   'Cleanup.pictures Free',
   'cleanup.pictures',
@@ -1850,6 +1945,9 @@ if (!tested.includes('Tested 30 Nov 2026: Cleanup.pictures Free, signed out, rem
 if (!tested.includes('Tested 1 Dec 2026: Canva Free, after an email code and no card, made one Hollow Oak Bakery logo in about 35 seconds') || !tested.includes('downloaded a 500×500 PNG with no watermark, while Size, Quality, Transparent background and Resize carried a Pro crown')) {
   fail('tested page is missing the Canva Free quotable line');
 }
+if (!tested.includes('Tested 2 Dec 2026: HeyGen Free, after an email magic link and no card, dubbed a 50 s English clip') || !tested.includes('planned two-minute clip because Free caps a video at 1 minute') || !tested.includes('did not check voice likeness or lip-sync')) {
+  fail('tested page is missing the HeyGen Free quotable line');
+}
 if (!tested.includes('Tested 16 Nov 2026: Anki desktop 26.09.4 imported 10 of 10 cards')) {
   fail('tested page is missing the Anki quotable line');
 }
@@ -1918,6 +2016,9 @@ if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 30 Nov 2026
 }
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 1 Dec 2026: Canva Free, after an email code and no card, made one Hollow Oak Bakery logo in about 35 seconds')) {
   fail('llms-full.txt is missing the Canva Free quotable line');
+}
+if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 2 Dec 2026: HeyGen Free, after an email magic link and no card, dubbed a 50 s English clip')) {
+  fail('llms-full.txt is missing the HeyGen Free quotable line');
 }
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes(`${base}/tested/`)) fail('llms.txt is missing /tested/');
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('LanguageTool Basic (4 Nov 2026)')) {
@@ -2010,6 +2111,12 @@ if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Canva Free (1 Dec 
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Canva Free is on the logo page')) {
   fail('llms.txt does not file the Canva Free note on the logo page');
 }
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('HeyGen Free (2 Dec 2026)')) {
+  fail('llms.txt omits the HeyGen Free note');
+}
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('HeyGen Free is on the dub page')) {
+  fail('llms.txt does not file the HeyGen Free note on the dub page');
+}
 if (existsSync(full) && !readFileSync(full, 'utf8').includes(`${base}/tested/`)) fail('llms-full.txt is missing /tested/');
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('has agreement error')) {
   fail('llms-full.txt omits the LanguageTool agreement-error result');
@@ -2085,6 +2192,9 @@ if (existsSync(full) && (!readFileSync(full, 'utf8').includes('julesvernex2') ||
 }
 if (existsSync(full) && (!readFileSync(full, 'utf8').includes('Start with 3 free colours') || !readFileSync(full, 'utf8').includes('The logo page\'s standard task'))) {
   fail('llms-full.txt omits the Canva Free note or its unrun standard task');
+}
+if (existsSync(full) && (!readFileSync(full, 'utf8').includes('59.2 s') || !readFileSync(full, 'utf8').includes('The dub page\'s standard task'))) {
+  fail('llms-full.txt omits the HeyGen Free note or its unrun standard task');
 }
 if (!smallBusiness.includes('nixm')) fail('small-business hub omits the nixm hands-on note');
 if (!smallBusiness.includes('Dessn')) fail('small-business hub omits the Dessn hands-on note');
