@@ -100,9 +100,9 @@ export function contentLastmods() {
   }
   if (spotted.length) consider(dates, `${BASE}/new/`, spotted.sort().at(-1));
 
-  // The tested index lists the hands-on notes. 1 Dec 2026 is the newest of those notes.
-  consider(dates, `${BASE}/tested/`, '2026-12-01');
-  all.push('2026-12-01');
+  // The tested index lists the hands-on notes. 3 Dec 2026 is the newest of those notes.
+  consider(dates, `${BASE}/tested/`, '2026-12-03');
+  all.push('2026-12-03');
 
   const latest = all.sort().at(-1);
   if (latest) {

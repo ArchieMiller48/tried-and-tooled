@@ -511,6 +511,9 @@ if (existsSync(llms) && existsSync(full)) {
   if (!index.includes('Tested 2 Dec 2026: HeyGen Free, after an email magic link and no card, dubbed a 50 s English clip')) {
     fail('llms.txt is missing the HeyGen Free quotable line');
   }
+  if (!index.includes('Tested 3 Dec 2026: ChatGPT (Free), signed out, got 5 of 5 asked figures right')) {
+    fail('llms.txt is missing the ChatGPT (Free) spreadsheet quotable line');
+  }
   if (!index.includes(`${origin}${base}/sitemap-index.xml`)) fail('llms.txt does not advertise the sitemap');
   if (!expanded.includes(`${origin}${base}/sitemap-index.xml`)) fail('llms-full.txt does not advertise the sitemap');
   for (const needle of ['/compare/', '/best/', '/alternatives/', '/pricing/', '/about/', '/newsletter/']) {
@@ -1731,6 +1734,21 @@ for (const phrase of [
   'not checked by network inspection',
   'Google Sheets, Claude and ChatGPT were not part of it',
   'has not been run',
+  'Hands-on test (3 Dec 2026)',
+  '£1,112.70',
+  'Rye loaf £400.00',
+  '5 of 5',
+  'HO-1024',
+  'Log in to use',
+  'pasted as text',
+  '40 orders',
+  'seed 1203',
+  'No web-sourced cells were filled',
+  'signups_disabled',
+  'Unfortunately, Claude is not available to new users right now',
+  'not a quality score',
+  'not byte-exact',
+  'about 40 to 45 seconds',
 ]) {
   if (!sheet.includes(phrase)) fail(`spreadsheet page is missing the hands-on note phrase: ${phrase}`);
 }
@@ -1749,6 +1767,16 @@ if (!sheetBudget.includes('Claude') || sheetBudget.includes('Hands-on test')) {
   fail('Claude was marked as hands-on tested');
 }
 if (sheet.includes('Hands-on test 7 Nov')) fail('A spreadsheet pick was marked as hands-on tested on 7 Nov');
+if (sheetTop.includes('Hands-on test 3 Dec')) fail('Google Sheets was marked as hands-on tested on 3 Dec');
+if (sheetBudget.includes('Hands-on test 3 Dec')) fail('Claude was marked as hands-on tested on 3 Dec');
+const sheetConsidered = sheet.split('<h2>Also considered</h2>')[1]?.split('<h2>Test notes</h2>')[0] ?? '';
+if (!sheetConsidered.includes('ChatGPT (Free)') || !sheetConsidered.includes('https://chatgpt.com')) {
+  fail('ChatGPT (Free) is missing from Also considered');
+}
+if (!sheetConsidered.includes('pasted as text') || !sheetConsidered.includes('5 of 5')) {
+  fail('ChatGPT (Free) is missing the signed-out spreadsheet result');
+}
+if (sheetConsidered.includes('Pending hands-on test')) fail('ChatGPT (Free) is labelled as a pending pick');
 
 for (const page of [
   `${base}/best/ai-translation-tools/`,
@@ -1776,7 +1804,7 @@ for (const phrase of [
   'signing an account is needed to generate images',
   '20 CREDITS ON US',
   'Those claims were not verified',
-  'Twenty-nine notes exist',
+  'Thirty notes exist',
   '1 Dec 2026',
   'Canva Free',
   'Start with 3 free colours',
@@ -2102,6 +2130,12 @@ if (!tested.includes('Tested 1 Dec 2026: Canva Free, after an email code and no 
 if (!tested.includes('Tested 2 Dec 2026: HeyGen Free, after an email magic link and no card, dubbed a 50 s English clip') || !tested.includes('planned two-minute clip because Free caps a video at 1 minute') || !tested.includes('did not check voice likeness or lip-sync')) {
   fail('tested page is missing the HeyGen Free quotable line');
 }
+if (!tested.includes('Tested 3 Dec 2026: ChatGPT (Free), signed out, got 5 of 5 asked figures right on a pasted 40-row CSV') || !tested.includes('filled no web-sourced cells')) {
+  fail('tested page is missing the ChatGPT (Free) spreadsheet quotable line');
+}
+if (!tested.includes('ChatGPT (Free) on 3 Dec 2026 is on the spreadsheet page')) {
+  fail('tested page does not file the ChatGPT (Free) note on the spreadsheet page');
+}
 if (!tested.includes('Tested 16 Nov 2026: Anki desktop 26.09.4 imported 10 of 10 cards')) {
   fail('tested page is missing the Anki quotable line');
 }
@@ -2173,6 +2207,9 @@ if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 1 Dec 2026:
 }
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 2 Dec 2026: HeyGen Free, after an email magic link and no card, dubbed a 50 s English clip')) {
   fail('llms-full.txt is missing the HeyGen Free quotable line');
+}
+if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 3 Dec 2026: ChatGPT (Free), signed out, got 5 of 5 asked figures right on a pasted 40-row CSV')) {
+  fail('llms-full.txt is missing the ChatGPT (Free) spreadsheet quotable line');
 }
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes(`${base}/tested/`)) fail('llms.txt is missing /tested/');
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('LanguageTool Basic (4 Nov 2026)')) {
@@ -2271,6 +2308,12 @@ if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('HeyGen Free (2 Dec
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('HeyGen Free is on the dub page')) {
   fail('llms.txt does not file the HeyGen Free note on the dub page');
 }
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('ChatGPT (Free) (3 Dec 2026)')) {
+  fail('llms.txt omits the ChatGPT (Free) spreadsheet note');
+}
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('ChatGPT (Free) is on the spreadsheet page')) {
+  fail('llms.txt does not file the ChatGPT (Free) note on the spreadsheet page');
+}
 if (existsSync(full) && !readFileSync(full, 'utf8').includes(`${base}/tested/`)) fail('llms-full.txt is missing /tested/');
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('has agreement error')) {
   fail('llms-full.txt omits the LanguageTool agreement-error result');
@@ -2349,6 +2392,9 @@ if (existsSync(full) && (!readFileSync(full, 'utf8').includes('Start with 3 free
 }
 if (existsSync(full) && (!readFileSync(full, 'utf8').includes('59.2 s') || !readFileSync(full, 'utf8').includes('The dub page\'s standard task'))) {
   fail('llms-full.txt omits the HeyGen Free note or its unrun standard task');
+}
+if (existsSync(full) && (!readFileSync(full, 'utf8').includes('£1,112.70') || !readFileSync(full, 'utf8').includes('The spreadsheet page\'s standard task'))) {
+  fail('llms-full.txt omits the ChatGPT (Free) spreadsheet note or its unrun standard task');
 }
 if (!smallBusiness.includes('nixm')) fail('small-business hub omits the nixm hands-on note');
 if (!smallBusiness.includes('Dessn')) fail('small-business hub omits the Dessn hands-on note');
