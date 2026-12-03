@@ -26,7 +26,8 @@ test('content dates cover published guides and fall back only where a page has n
   assert.equal(dates.get('/tried-and-tooled/newsletter/issue-5/'), '2026-11-12');
   assert.equal(dates.get('/tried-and-tooled/newsletter/issue-6/'), '2026-11-19');
   assert.equal(dates.get('/tried-and-tooled/newsletter/issue-7/'), '2026-11-26');
-  assert.equal(dates.get('/tried-and-tooled/newsletter/'), '2026-11-26');
+  assert.equal(dates.get('/tried-and-tooled/newsletter/issue-8/'), '2026-12-03');
+  assert.equal(dates.get('/tried-and-tooled/newsletter/'), '2026-12-03');
   assert.ok(dates.get('/tried-and-tooled/'));
   assert.equal(dates.get('/tried-and-tooled/compare/elevenlabs-vs-descript/'), '2026-11-30');
   assert.equal(dates.get('/tried-and-tooled/compare/lovable-vs-replit/'), '2026-12-01');

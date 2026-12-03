@@ -402,9 +402,10 @@ for (const file of htmlFiles) {
 
   if (path === `${base}/newsletter/`) {
     if (!html.includes('id="newsletter"')) fail(`${path} is missing the signup form`);
-    for (const issue of ['issue-1', 'issue-2', 'issue-3', 'issue-4', 'issue-5', 'issue-6', 'issue-7']) {
+    for (const issue of ['issue-1', 'issue-2', 'issue-3', 'issue-4', 'issue-5', 'issue-6', 'issue-7', 'issue-8']) {
       if (!html.includes(`${base}/newsletter/${issue}/`)) fail(`${path} does not link to ${issue}`);
     }
+    const issue8At = html.indexOf(`${base}/newsletter/issue-8/`);
     const issue7At = html.indexOf(`${base}/newsletter/issue-7/`);
     const issue6At = html.indexOf(`${base}/newsletter/issue-6/`);
     const issue5At = html.indexOf(`${base}/newsletter/issue-5/`);
@@ -412,8 +413,8 @@ for (const file of htmlFiles) {
     const issue3At = html.indexOf(`${base}/newsletter/issue-3/`);
     const issue2At = html.indexOf(`${base}/newsletter/issue-2/`);
     const issue1At = html.indexOf(`${base}/newsletter/issue-1/`);
-    if (!(issue7At < issue6At && issue6At < issue5At && issue5At < issue4At && issue4At < issue3At && issue3At < issue2At && issue2At < issue1At)) {
-      fail(`${path} does not list issue 7 first`);
+    if (!(issue8At < issue7At && issue7At < issue6At && issue6At < issue5At && issue5At < issue4At && issue4At < issue3At && issue3At < issue2At && issue2At < issue1At)) {
+      fail(`${path} does not list issue 8 first`);
     }
   }
 
@@ -515,7 +516,7 @@ if (existsSync(llms) && existsSync(full)) {
   for (const needle of ['/compare/', '/best/', '/alternatives/', '/pricing/', '/about/', '/newsletter/']) {
     if (!index.includes(`${base}${needle}`)) fail(`llms.txt is missing ${needle}`);
   }
-  for (const issuePath of [`${base}/newsletter/issue-1/`, `${base}/newsletter/issue-2/`, `${base}/newsletter/issue-3/`, `${base}/newsletter/issue-4/`, `${base}/newsletter/issue-5/`, `${base}/newsletter/issue-6/`, `${base}/newsletter/issue-7/`]) {
+  for (const issuePath of [`${base}/newsletter/issue-1/`, `${base}/newsletter/issue-2/`, `${base}/newsletter/issue-3/`, `${base}/newsletter/issue-4/`, `${base}/newsletter/issue-5/`, `${base}/newsletter/issue-6/`, `${base}/newsletter/issue-7/`, `${base}/newsletter/issue-8/`]) {
     if (!index.includes(issuePath)) fail(`llms.txt is missing ${issuePath}`);
     if (!expanded.includes(issuePath)) fail(`llms-full.txt is missing ${issuePath}`);
   }
@@ -547,7 +548,7 @@ const sitemap = walk(dist)
   .filter((file) => file.endsWith('.xml') && file.includes('sitemap'))
   .map((file) => readFileSync(file, 'utf8'))
   .join('\n');
-for (const page of [`${base}/newsletter/`, `${base}/newsletter/issue-1/`, `${base}/newsletter/issue-2/`, `${base}/newsletter/issue-3/`, `${base}/newsletter/issue-4/`, `${base}/newsletter/issue-5/`, `${base}/newsletter/issue-6/`, `${base}/newsletter/issue-7/`]) {
+for (const page of [`${base}/newsletter/`, `${base}/newsletter/issue-1/`, `${base}/newsletter/issue-2/`, `${base}/newsletter/issue-3/`, `${base}/newsletter/issue-4/`, `${base}/newsletter/issue-5/`, `${base}/newsletter/issue-6/`, `${base}/newsletter/issue-7/`, `${base}/newsletter/issue-8/`]) {
   if (!existsSync(pathToFile(page))) fail(`built page is missing ${page}`);
   if (!sitemap.includes(`${origin}${page}`)) fail(`sitemap is missing ${page}`);
 }
@@ -839,6 +840,159 @@ else {
   if (issue7.includes('beehiiv.com/p/')) fail('issue 7 links to a guessed Beehiiv post URL');
   if (issue7.includes('rel="sponsored"') || issue7.includes('{{') || issue7.includes('first_name')) {
     fail('issue 7 has a sponsored link or a Beehiiv merge tag');
+  }
+}
+const issue8Path = pathToFile(`${base}/newsletter/issue-8/`);
+const issue8 = issue8Path && existsSync(issue8Path) ? readFileSync(issue8Path, 'utf8') : '';
+if (!issue8) fail('built page is missing issue 8');
+else {
+  const issue8Title = attr(issue8, /<title>([^<]*)<\/title>/);
+  if (issue8Title !== 'Tried & Tooled #8: hands-on notes and video cut into shorts') {
+    fail(`issue 8 title is ${JSON.stringify(issue8Title)}`);
+  }
+  if (issue8Title.length > 60) fail(`issue 8 title is ${issue8Title.length} characters`);
+  for (const phrase of [
+    'twenty-nine hands-on notes and a long video cut into shorts',
+    'datetime="2026-12-03"',
+    'href="https://archies-newsletter-77bb75.beehiiv.com/"',
+    'now has twenty-nine notes',
+    'issues #4 to #7 went out on the web only',
+    'nobody pays to rank',
+    'GPT-6.2 arrives in the Chat tab (23 Nov)',
+    'https://help.openai.com/en/articles/6825453-chatgpt-release-notes',
+    'Claude Ship (23 Nov)',
+    'https://claude.com/resources/articles/introducing-claude-ship',
+    'Claude can install an artifact as an app (24 Nov)',
+    'https://support.claude.com/en/articles/12138966-release-notes',
+    'Niji 8 is live, with an edit tool (24 Nov)',
+    'Gemini Notebook flashcards (24 Nov)',
+    'https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html',
+    'Lovable apps can use ElevenLabs without a key',
+    'https://docs.lovable.dev/changelog',
+    'Workspace MCP servers and the CLI are generally available',
+    'https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html',
+    `${base}/new/`,
+    'No top or budget pick was replaced this week',
+    "doesn't replace Claude Pro or ChatGPT Free",
+    'rather than a CodeRabbit swap',
+    "doesn't replace Zapier",
+    'Creator yearly at $99 for the first year, then $220',
+    'That sale has ended.',
+    '$220 a year ($18.33/mo)',
+    'Starter was $1 the first month then $6/month',
+    'ends 15 December',
+    'https://elevenlabs.io/pricing',
+    'Pro, Premier and Platinum are unchanged ($10/$8, $30/$24, $120/$100)',
+    'extra 30% off annual plans',
+    'countdown of 1d 10h',
+    'Pro stays the pick',
+    'https://suno.com/pricing',
+    'Premium showed $7.25/mo billed annually ($87 the first year, then $174/year)',
+    'countdown already read 00:00:00',
+    'https://www.magnific.com/pricing',
+    "Submagic's yearly cards are labelled Black Friday at $12, $19 and $27/mo",
+    'https://www.submagic.co/pricing',
+    '50% off Pro annual',
+    'Pro otherwise $16.99 or $8.49',
+    'https://otter.ai/pricing',
+    "Runway's Standard plan shows $8.40/mo for the first year",
+    'usual $12/mo billed annually',
+    'https://runway.com/pricing',
+    'Public is still €0',
+    'Pro is now €79 lifetime',
+    'https://datastripes.com',
+    `${base}/use-cases/make-a-headshot/`,
+    'HeadshotPro Professional at $39 once for 50 headshots',
+    'Basic at $29 once',
+    'Executive at $59',
+    `${base}/use-cases/dub-a-video/`,
+    'HeyGen Creator at $29/month, or $24/month annually',
+    'HeyGen Free (watermarked, 1 minute)',
+    `${base}/use-cases/remove-an-object-from-a-photo/`,
+    'Cleanup.pictures Pro at $5/month or $36/year',
+    'export is limited to 720px',
+    `${base}/use-cases/copy-text-from-a-photo/`,
+    'Mathpix Snip Pro at $4.99/month, or $49.90/year',
+    '10 images and 10 PDF pages a month',
+    `${base}/compare/lovable-vs-replit/`,
+    "Replit's pricing page has no $0 plan",
+    'Starter closed to new builders in November',
+    `${base}/compare/opusclip-vs-descript/`,
+    `${base}/best/ai-detectors/`,
+    `${base}/pricing/canva/`,
+    `${base}/pricing/grammarly/`,
+    `${base}/pricing/elevenlabs/`,
+    `${base}/pricing/replit/`,
+    'Lovable, Replit and Descript are still pending a hands-on test.',
+    'Kapwing Free (26 Nov)',
+    '2 min 38 s Gettysburg Address',
+    '3 of 10 credits',
+    '0 wrong words',
+    'KAPWING watermark',
+    `${base}/use-cases/add-captions-to-a-video/`,
+    'OpusClip (27 Nov)',
+    '7-day trial, not the plain Free plan',
+    'Datastripes Public (28 Nov)',
+    '34-row October bank CSV',
+    'All 10 category totals matched',
+    'headline 531.17',
+    'GBP amounts showed a euro sign',
+    `${base}/use-cases/see-where-the-money-went/`,
+    'Remove Silence (29 Nov)',
+    'clips up to 3 minutes',
+    `${base}/use-cases/clean-up-a-noisy-recording/`,
+    'Cleanup.pictures Free (30 Nov)',
+    '1920×1484',
+    '720×557',
+    '720×556 PNG',
+    'Canva Free (1 Dec)',
+    '500×500',
+    `${base}/use-cases/design-logos-and-graphics/`,
+    'Canva Pro stays the pending top pick.',
+    'HeyGen Free (2 Dec)',
+    'about 14 to 15 minutes',
+    'stretched to 59.2 s',
+    '1 of 3 free videos used',
+    'HeyGen Creator stays pending.',
+    `${base}/tested/`,
+    'class="callout"',
+    'one long video file you have the rights to',
+    'reframes to 9:16',
+    'watch every clip to the last second',
+    'Free is $0 for 60 credits a month',
+    'Starter is $15/mo for 150 credits',
+    'Pro is $29/mo, or $14.50/mo billed yearly',
+    'https://www.opus.pro/pricing',
+    'Budget pick: Descript (Hobbyist)',
+    '$16/mo billed annually or $24 monthly',
+    '10 media hours and 1080p watermark-free',
+    'https://www.descript.com/pricing',
+    "Avoid for clips you'll actually post: OpusClip Free",
+    '25-minute, two-person CAN TV interview (CC BY 3.0)',
+    'Processing cost 25 credits',
+    'about 8 to 9 minutes',
+    'returned 28 clips',
+    '30 to 53 seconds',
+    '1080×1920 MP4',
+    'ended mid-word',
+    'pending hands-on test',
+    'See the long-video-to-shorts stack',
+    `${base}/use-cases/clip-long-videos-into-shorts/`,
+    'Open the file you download, not the preview.',
+    'Adjust video length to fit speech',
+    'Just hit reply',
+    `${base}/submit/`,
+    `${base}/newsletter/`,
+    'No pay-to-rank and no sponsors in this issue',
+    'None of the links in this issue are affiliate links',
+    'Seven daily checks, four new use-case pages, two comparisons, an AI detector roundup and four new pricing pages',
+    "OpusClip's top clip ended mid-word, and HeyGen stretched a 50-second clip to 59.2 seconds",
+  ]) {
+    if (!issue8.includes(phrase)) fail(`issue 8 is missing ${phrase}`);
+  }
+  if (issue8.includes('beehiiv.com/p/')) fail('issue 8 links to a guessed Beehiiv post URL');
+  if (issue8.includes('rel="sponsored"') || issue8.includes('{{') || issue8.includes('first_name')) {
+    fail('issue 8 has a sponsored link or a Beehiiv merge tag');
   }
 }
 const sitemapUrls = [...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((match) => match[1]);
