@@ -16,6 +16,10 @@ const MONTHLY =
 const YEARLY =
   /([$€£])\s*(\d+(?:\.\d+)?)(?:\s*\/\s*(?:user|seat))?\s*(?:\/|\s+per\s+|\s+a\s+)(?:year|yr)\b/gi;
 
+/** "$30 USD for 1 month" or "$144 USD for 1 year". The count is the billing span, not a second price. */
+const FOR_SPAN =
+  /([$€£])\s*(\d+(?:\.\d+)?)(?:\s*(?:USD|EUR|GBP))?\s+for\s+(\d+)\s+(months?|years?|yrs?)\b/gi;
+
 export interface PriceAssessment {
   hasFree: boolean;
   /** Lowest monthly figure found, in approximate USD. Null when none was written. */
@@ -41,6 +45,21 @@ function amounts(summary: string, pattern: RegExp, perYear: boolean): number[] {
   return found;
 }
 
+function spanAmounts(summary: string): number[] {
+  const found: number[] = [];
+  for (const match of summary.matchAll(FOR_SPAN)) {
+    const symbol = match[1];
+    const rate = USD_PER_UNIT[symbol] ?? 1;
+    const amount = Number(match[2]);
+    const count = Number(match[3]);
+    const unit = match[4].toLowerCase();
+    if (!Number.isFinite(amount) || !Number.isFinite(count) || count <= 0) continue;
+    const months = unit.startsWith('y') ? count * 12 : count;
+    found.push(round2((amount / months) * rate));
+  }
+  return found;
+}
+
 /** A free plan, a $0 price, or an unpriced self-hosted community edition. */
 export function hasFreeTier(summary: string): boolean {
   const withoutNegatives = summary
@@ -57,7 +76,7 @@ export function hasFreeTier(summary: string): boolean {
 }
 
 export function assessPrice(summary: string): PriceAssessment {
-  const monthly = [...amounts(summary, MONTHLY, false), ...amounts(summary, YEARLY, true)];
+  const monthly = [...amounts(summary, MONTHLY, false), ...amounts(summary, YEARLY, true), ...spanAmounts(summary)];
   const hasFree = hasFreeTier(summary);
   const minMonthlyUsd = monthly.length > 0 ? Math.min(...monthly) : null;
   return {
