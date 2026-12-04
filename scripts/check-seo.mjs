@@ -514,6 +514,9 @@ if (existsSync(llms) && existsSync(full)) {
   if (!index.includes('Tested 3 Dec 2026: ChatGPT (Free), signed out, got 5 of 5 asked figures right')) {
     fail('llms.txt is missing the ChatGPT (Free) spreadsheet quotable line');
   }
+  if (!index.includes('Tested 4 Dec 2026: Phanera Free, after an email magic link with no password, card or SMS')) {
+    fail('llms.txt is missing the Phanera Free quotable line');
+  }
   if (!index.includes(`${origin}${base}/sitemap-index.xml`)) fail('llms.txt does not advertise the sitemap');
   if (!expanded.includes(`${origin}${base}/sitemap-index.xml`)) fail('llms-full.txt does not advertise the sitemap');
   for (const needle of ['/compare/', '/best/', '/alternatives/', '/pricing/', '/about/', '/newsletter/']) {
@@ -1804,7 +1807,24 @@ for (const phrase of [
   'signing an account is needed to generate images',
   '20 CREDITS ON US',
   'Those claims were not verified',
-  'Thirty notes exist',
+  'Thirty-one notes exist',
+  '4 Dec 2026',
+  'Phanera Free',
+  'www.phanera.com',
+  'Set a goal',
+  'Let agent explore',
+  'Find the best free tool to proofread an email',
+  '1–2 minutes',
+  '13 s',
+  '4 of 5 free tests',
+  'no card needed',
+  '£25/month',
+  'MIT open source',
+  'a shop owner',
+  'LanguageTool Basic',
+  'robots.txt',
+  'llms.txt',
+  'check its technical/SEO claims yourself',
   '1 Dec 2026',
   'Canva Free',
   'Start with 3 free colours',
@@ -2136,6 +2156,12 @@ if (!tested.includes('Tested 3 Dec 2026: ChatGPT (Free), signed out, got 5 of 5 
 if (!tested.includes('ChatGPT (Free) on 3 Dec 2026 is on the spreadsheet page')) {
   fail('tested page does not file the ChatGPT (Free) note on the spreadsheet page');
 }
+if (!tested.includes('Tested 4 Dec 2026: Phanera Free, after an email magic link with no password, card or SMS, ran 1 Set a goal test (1 credit) on our own site') || !tested.includes('1 was wrong about robots.txt, sitemap and llms.txt')) {
+  fail('tested page is missing the Phanera Free quotable line');
+}
+if (!tested.includes('Phanera Free on 4 Dec 2026 is on the vibe-code page')) {
+  fail('tested page does not file the Phanera Free note on the vibe-code page');
+}
 if (!tested.includes('Tested 16 Nov 2026: Anki desktop 26.09.4 imported 10 of 10 cards')) {
   fail('tested page is missing the Anki quotable line');
 }
@@ -2210,6 +2236,9 @@ if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 2 Dec 2026:
 }
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 3 Dec 2026: ChatGPT (Free), signed out, got 5 of 5 asked figures right on a pasted 40-row CSV')) {
   fail('llms-full.txt is missing the ChatGPT (Free) spreadsheet quotable line');
+}
+if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 4 Dec 2026: Phanera Free, after an email magic link with no password, card or SMS')) {
+  fail('llms-full.txt is missing the Phanera Free quotable line');
 }
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes(`${base}/tested/`)) fail('llms.txt is missing /tested/');
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('LanguageTool Basic (4 Nov 2026)')) {
@@ -2314,6 +2343,12 @@ if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('ChatGPT (Free) (3 
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('ChatGPT (Free) is on the spreadsheet page')) {
   fail('llms.txt does not file the ChatGPT (Free) note on the spreadsheet page');
 }
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Phanera Free (4 Dec 2026)')) {
+  fail('llms.txt omits the Phanera Free note');
+}
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Phanera Free is on the vibe-code page')) {
+  fail('llms.txt does not file the Phanera Free note on the vibe-code page');
+}
 if (existsSync(full) && !readFileSync(full, 'utf8').includes(`${base}/tested/`)) fail('llms-full.txt is missing /tested/');
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('has agreement error')) {
   fail('llms-full.txt omits the LanguageTool agreement-error result');
@@ -2335,6 +2370,9 @@ if (existsSync(full) && (!readFileSync(full, 'utf8').includes('Baked this mornin
 }
 if (existsSync(full) && (!readFileSync(full, 'utf8').includes('This space is private') || !readFileSync(full, 'utf8').includes('The vibe-code page\'s standard task'))) {
   fail('llms-full.txt omits the Spacefast hands-on note or its unrun standard task');
+}
+if (existsSync(full) && (!readFileSync(full, 'utf8').includes('Find the best free tool to proofread an email') || !readFileSync(full, 'utf8').includes('The vibe-code page\'s standard task'))) {
+  fail('llms-full.txt omits the Phanera Free hands-on note or its unrun standard task');
 }
 if (existsSync(full) && (!readFileSync(full, 'utf8').includes('pronunciation of the time, date, phone number and price is unverified') || !readFileSync(full, 'utf8').includes('The voiceover page\'s standard task'))) {
   fail('llms-full.txt omits the Quillo hands-on note or its unrun standard task');
@@ -2728,6 +2766,24 @@ for (const phrase of [
   'has not been run',
   `${base}/tested/`,
   'datetime="2026-11-30"',
+  'Hands-on test (4 Dec 2026)',
+  'Phanera Free',
+  'https://www.phanera.com',
+  'Find the best free tool to proofread an email',
+  'Set a goal',
+  'Let agent explore',
+  '1–2 minutes',
+  '13 s',
+  '4 of 5 free tests',
+  'no card needed',
+  '£25/month',
+  'MIT open source',
+  'a shop owner',
+  'LanguageTool Basic',
+  'robots.txt',
+  'llms.txt',
+  'check its technical/SEO claims yourself',
+  'Lovable, Bolt.new and Replit were not part of this check',
 ]) {
   if (!vibe.includes(phrase)) fail(`vibe-code page is missing: ${phrase}`);
 }
@@ -2740,9 +2796,16 @@ if (!vibeBudget.includes('Bolt.new') || vibeBudget.includes('Hands-on test')) {
   fail('Bolt.new was marked as hands-on tested');
 }
 if (vibe.includes('Hands-on test 10 Nov')) fail('A vibe-code pick was marked as hands-on tested on 10 Nov');
+const vibeAvoid = vibe.split('class="card pick avoid"')[1]?.split('</section>')[0] ?? '';
+if (vibeTop.includes('Hands-on test 4 Dec') || vibeBudget.includes('Hands-on test 4 Dec') || vibeAvoid.includes('Hands-on test 4 Dec')) {
+  fail('A vibe-code pick was marked as hands-on tested on 4 Dec');
+}
 const vibeConsidered = vibe.split('<h2>Also considered</h2>')[1]?.split('<h2>Test notes</h2>')[0] ?? '';
 if (!vibeConsidered.includes('Spacefast')) fail('Spacefast is missing from Also considered');
-if (vibeConsidered.includes('Pending hands-on test')) fail('Spacefast is still labelled pending');
+if (!vibeConsidered.includes('Phanera Free') || !vibeConsidered.includes('Hands-on test 4 Dec 2026') || !vibeConsidered.includes('https://www.phanera.com')) {
+  fail('Phanera Free is missing from Also considered');
+}
+if (vibeConsidered.includes('Pending hands-on test')) fail('An also-considered entry is labelled as a pending pick');
 
 const screen = readFileSync(pathToFile(`${base}/use-cases/design-an-app-screen/`), 'utf8');
 for (const phrase of [
