@@ -86,7 +86,7 @@ function handsOnCatalogue(): string {
   });
   const onlyHere = handsOnNotes.filter((note) => !note.useCaseSlug).map((note) => note.tool);
   const onlySentence = onlyHere.length ? `${englishList(onlyHere)} is only on the tested page.` : '';
-  return `Answer: the only hands-on notes are ${englishList(labels)}. ${onlySentence} GPTZero Free is on the AI-writing check page. Upscayl is on the upscale page. Kapwing Free is on the captions page. OpusClip is on the clips page. Datastripes Public is on the money page. Remove Silence is on the noisy-recording page. Cleanup.pictures Free is on the object-removal page. Canva Free is on the logo page. HeyGen Free is on the dub page. ChatGPT (Free) is on the spreadsheet page. Standard tasks are still pending.`.replace(/\s+/g, ' ');
+  return `Answer: the only hands-on notes are ${englishList(labels)}. ${onlySentence} GPTZero Free is on the AI-writing check page. Upscayl is on the upscale page. Kapwing Free is on the captions page. OpusClip is on the clips page. Datastripes Public is on the money page. Remove Silence is on the noisy-recording page. Cleanup.pictures Free is on the object-removal page. Canva Free is on the logo page. HeyGen Free is on the dub page. ChatGPT (Free) is on the spreadsheet page. Phanera Free is on the vibe-code page. Standard tasks are still pending.`.replace(/\s+/g, ' ');
 }
 
 export async function buildLlmsTxt(site: URL): Promise<string> {
