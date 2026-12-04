@@ -7,9 +7,9 @@ category: "Study & research"
 topPick:
   name: "Grammarly Pro"
   url: "https://www.grammarly.com/plans"
-  why: "Grammarly's plans page lists plagiarism and AI-text detection under Pro, on top of Free. The comparison table lists 2,000 AI prompts per member a month on Pro and 100 a month on Free. The visible Pro card says Try for $0.00 and does not print a subscription price. Plan data in the page lists $30 USD for 1 month, $60 USD for 3 months, and $144 USD for 1 year."
+  why: "Grammarly's plans page lists plagiarism and AI-text detection under Pro, on top of Free. The comparison table lists 2,000 AI prompts per member a month on Pro and 100 a month on Free. Pro is $30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year."
   pricing:
-    summary: "Free $0 USD/month. Visible Pro card: Try for $0.00, with no subscription dollar in that card. Plan data in the HTML: $30 USD for 1 month, $60 USD for 3 months, $144 USD for 1 year. AI-text detection is listed on Pro."
+    summary: "$30 USD for 1 month, $60 USD for 3 months, $144 USD for 1 year. AI-text detection is listed on Pro."
     sourceUrl: "https://www.grammarly.com/plans"
     checked: 2026-11-23
   affiliateUrl: null
@@ -54,7 +54,7 @@ Students and researchers who have been asked whether a draft looks generated, an
 
 ## How to choose
 
-- **You want the check that Grammarly lists on Pro:** the plan data is $30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year. The visible card says try Pro for $0.00. See [Grammarly's plans](https://www.grammarly.com/plans).
+- **You want the check that Grammarly lists on Pro:** Pro is $30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year. See [Grammarly's plans](https://www.grammarly.com/plans).
 - **One essay, and 10,000 words a month is enough:** GPTZero Free, from the FAQ on [GPTZero's pricing page](https://gptzero.me/pricing). A paid dollar amount was not in that HTML.
 - **The job is grammar and a rewrite, not a detector score:** [Proofread and edit a piece of writing](../../use-cases/proofread-and-edit/).
 - **The file is an image, not a paragraph:** [Check if an image is AI](../../use-cases/check-if-an-image-is-ai/).

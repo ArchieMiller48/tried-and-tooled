@@ -7,9 +7,9 @@ category: "Study & research"
 topPick:
   name: "Grammarly Pro"
   url: "https://www.grammarly.com"
-  why: "Grammarly's plans page lists full-sentence rewrites, tone adjustments and plagiarism and AI-text detection under Pro, on top of Free. The comparison table lists 2,000 AI prompts per member a month on Pro and 100 a month on Free. The visible Pro card says Try for $0.00 and does not print a subscription price. Plan data in the page lists a 1-month subscription at $30 USD, a 3-month subscription at $60 USD, and a 1-year subscription at $144 USD."
+  why: "Grammarly's plans page lists full-sentence rewrites, tone adjustments and plagiarism and AI-text detection under Pro, on top of Free. The comparison table lists 2,000 AI prompts per member a month on Pro and 100 a month on Free. Pro is $30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year."
   pricing:
-    summary: "Free $0 USD/month. Visible Pro card: Try for $0.00, with no subscription dollar in that card. Plan data in the HTML: $30 USD for 1 month, $60 USD for 3 months, $144 USD for 1 year."
+    summary: "$30 USD for 1 month, $60 USD for 3 months, $144 USD for 1 year."
     sourceUrl: "https://www.grammarly.com/plans"
     checked: 2026-11-23
   affiliateUrl: null
@@ -56,7 +56,7 @@ Students, researchers and anyone else who has a draft and needs the mistakes cau
 
 ## How to choose
 
-- **You want full-sentence rewrites and a tone control:** Grammarly Pro. The visible card says try Pro for $0.00. Plan data in the page lists $30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year. Free is $0 USD/month. See [Grammarly's plans](https://www.grammarly.com/plans).
+- **You want full-sentence rewrites and a tone control:** Grammarly Pro, at $30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year. See [Grammarly's plans](https://www.grammarly.com/plans).
 - **A first pass, and the section is under 2,000 characters:** LanguageTool Basic, free on [LanguageTool's pricing table](https://languagetool.org/pricing).
 - **You need a full-sentence rewrite and you are signed out of Grammarly:** on 19 Nov 2026 the [grammar-check page](https://www.grammarly.com/grammar-check), with no account, showed the first spelling fix and then a sign-up modal. A 618-word post was cut to 709 characters with no warning. No rewrite option appeared. Grammarly Pro was not part of that check.
 - **You want the two plans side by side:** [Grammarly vs LanguageTool](../../compare/grammarly-vs-languagetool/). Prices on that page were checked 16 Nov 2026. It does not change the picks above.

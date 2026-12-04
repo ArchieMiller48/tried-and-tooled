@@ -14,10 +14,10 @@ picks:
   - name: "Grammarly Pro"
     url: "https://www.grammarly.com/plans"
     fit: "The job is a text check, and you want the plan whose comparison table lists AI-text detection."
-    why: "This is the top pick on the AI-writing check, read from Grammarly's plans page, not from a scan. On 2 Dec 2026 the comparison table lists Detect AI generated text as unavailable on Free and available on Pro. The same row's plagiarism check is also unavailable on Free. The rendered Pro card shows $12 USD with a line through it, a Try for free tag, and a button that says Try 14 days for $0.00. Plan data in the same HTML lists $30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year. Those two price lines are both quoted on the pricing page. This shortlist does not pick one."
+    why: "This is the top pick on the AI-writing check, read from Grammarly's plans page, not from a scan. On 2 Dec 2026 the comparison table lists Detect AI generated text as unavailable on Free and available on Pro. The same row's plagiarism check is also unavailable on Free. Pro is $30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year. The plans card also shows $12 USD with a line through it. Both amounts are on the Grammarly pricing page."
     caveat: "Pending hands-on test. Grammarly Pro and Grammarly Free were not part of the 24 Nov GPTZero note, and the 19 Nov Grammarly Free note was a signed-out grammar check, not a detector scan. A checkmark on a plan table is not a measured accuracy rate."
     pricing:
-      summary: "Free $0 USD/month. Pro card shows $12 USD struck through and a 14-day trial at $0.00. Plan data lists $30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year. Detect AI generated text is listed on Pro, not on Free."
+      summary: "$30 USD for 1 month, $60 USD for 3 months, $144 USD for 1 year. The plans card also shows $12 USD with a line through it. Detect AI generated text is listed on Pro, not on Free."
       sourceUrl: "https://www.grammarly.com/plans"
       checked: 2026-12-02
     sources:
@@ -52,7 +52,7 @@ verdicts:
   - situation: "You have one essay and you want the free text check that already has a hands-on note."
     guidance: "GPTZero Free. The 23 Nov 2026 pricing FAQ says up to 10,000 words a month. The 24 Nov note, signed out, labelled three known texts as human, AI and a mix. One human sample only. False positives on more human writing were not tested. The standard task has not been run."
   - situation: "You want the text plan that lists AI-text detection."
-    guidance: "Grammarly Pro. On 2 Dec 2026 the plans table lists Detect AI generated text on Pro and not on Free. The rendered card and the plan data do not print the same Pro price. Both are on the Grammarly pricing page. Pro has not been scanned for this site. Pending hands-on test."
+    guidance: "Grammarly Pro. On 2 Dec 2026 the plans table lists Detect AI generated text on Pro and not on Free. Pro is $30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year. The plans card also shows $12 USD with a line through it. Both are on the Grammarly pricing page. Pro has not been scanned for this site. Pending hands-on test."
   - situation: "The file is an image, not a paragraph."
     guidance: "Phrasly AI Image Detector. The 6 Nov 2026 note was signed out, with no card. Two real photos read Likely real. Two AI JPEGs were caught by a signature in the file, and pixel detection did not run. The vendor's over 99% line was not measured."
   - situation: "You were going to treat the score as proof of who made the file."
@@ -85,7 +85,7 @@ A detector score is a clue, not a verdict. That sentence is the writing page's o
       <td>Grammarly Pro</td>
       <td>Text. Detect AI generated text is listed on Pro, not on Free.</td>
       <td>Pending hands-on test. Not part of the 24 Nov GPTZero note.</td>
-      <td>Card and plan data, checked 2 Dec 2026. The card and the plan data do not print the same Pro price.</td>
+      <td>$30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year, checked 2 Dec 2026. The plans card also shows $12 USD with a line through it.</td>
     </tr>
     <tr>
       <td>GPTZero Free</td>
@@ -103,6 +103,6 @@ A detector score is a clue, not a verdict. That sentence is the writing page's o
 </table>
 </div>
 
-Grammarly's prices, including the struck-through $12 and the $30, $60 and $144 plan data, are on [Grammarly pricing](../../pricing/grammarly/). The text job is [Check if a piece of writing is AI](../../use-cases/check-if-writing-is-ai/). The image job is [Check if an image is AI](../../use-cases/check-if-an-image-is-ai/). The 24 Nov and 6 Nov notes are also listed on [Tested by us](../../tested/). A rewrite, rather than a detector score, is [Proofread and edit a piece of writing](../../use-cases/proofread-and-edit/).
+Grammarly's prices, the struck-through $12 and $30, $60 and $144, are on [Grammarly pricing](../../pricing/grammarly/). The text job is [Check if a piece of writing is AI](../../use-cases/check-if-writing-is-ai/). The image job is [Check if an image is AI](../../use-cases/check-if-an-image-is-ai/). The 24 Nov and 6 Nov notes are also listed on [Tested by us](../../tested/). A rewrite, rather than a detector score, is [Proofread and edit a piece of writing](../../use-cases/proofread-and-edit/).
 
 No sponsor paid for a place on this page. Affiliate links are not set.

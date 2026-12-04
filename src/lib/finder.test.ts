@@ -80,6 +80,12 @@ test('budget gate follows the stored price line', () => {
   assert.equal(classifyPrice(lovable, 'free'), 'in');
   assert.equal(classifyPrice(lovable, 'under-25', 25), 'in');
 
+  const grammarlyPro = find('$30 USD for 1 month, $60 USD for 3 months, $144 USD for 1 year.');
+  assert.equal(grammarlyPro.hasFree, false);
+  assert.equal(grammarlyPro.minMonthlyUsd, 12);
+  assert.equal(classifyPrice(grammarlyPro, 'free'), 'out');
+  assert.equal(classifyPrice(grammarlyPro, 'under-25', 25), 'in');
+
   const starter = summaries.filter((entry) => entry.includes('Starter free') && entry.includes('published app'));
   assert.ok(starter.length >= 2);
   for (const summary of starter) {

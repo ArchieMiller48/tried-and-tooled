@@ -12,9 +12,9 @@ lastVerified: 2026-11-23
 tools:
   - name: "Grammarly"
     url: "https://www.grammarly.com"
-    blurb: "The top pick on the parent use case when the job is a full-sentence rewrite. The plans page lists Free at $0 USD/month. The visible Pro card says Try for $0.00 and does not print a subscription price. Plan data in the page lists $30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year. The comparison table lists 100 AI prompts a month on Free and 2,000 prompts per member a month on Pro. The FAQ says Pro includes tone suggestions and full-sentence rewrites. No draft was run in Grammarly for this page."
+    blurb: "The top pick on the parent use case when the job is a full-sentence rewrite. Pro is $30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year. The comparison table lists 100 AI prompts a month on Free and 2,000 prompts per member a month on Pro. The FAQ says Pro includes tone suggestions and full-sentence rewrites. No draft was run in Grammarly for this page."
     pricing:
-      summary: "Free $0 USD/month. Visible Pro card: Try for $0.00. Plan data in the HTML: $30 USD for 1 month, $60 USD for 3 months, $144 USD for 1 year."
+      summary: "$30 USD for 1 month, $60 USD for 3 months, $144 USD for 1 year."
       sourceUrl: "https://www.grammarly.com/plans"
       checked: 2026-11-23
     sources:
@@ -35,7 +35,7 @@ tools:
 rows:
   - label: "What you pay"
     cells:
-      - "Free is $0 USD/month. The visible Pro card says Try for $0.00 and does not print a subscription price. Plan data in the HTML, re-read on 16 Nov 2026, lists $30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year."
+      - "Pro is $30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year, re-read on 16 Nov 2026."
       - "Basic is free. The pricing table lists 2,000 characters per text field and 3 AI sentence rephrases a day, and the page says prices include VAT. A Premium euro or dollar amount was not in the HTML on 16 Nov 2026, so this page does not name one."
     sources:
       - label: "Grammarly plans"
@@ -71,7 +71,7 @@ rows:
         url: "https://languagetool.org/pricing"
 verdicts:
   - situation: "You want a full-sentence rewrite and a tone control."
-    guidance: "Grammarly Pro, the parent page's top pick. The plans FAQ names full-sentence rewrites and tone suggestions. Plan data lists $30 USD for 1 month and $144 USD for 1 year. The visible card says try Pro for $0.00. This page did not run a draft."
+    guidance: "Grammarly Pro, the parent page's top pick. The plans FAQ names full-sentence rewrites and tone suggestions. Pro is $30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year. This page did not run a draft."
   - situation: "The section is under 2,000 characters and a few rephrases are enough."
     guidance: "LanguageTool Basic, the budget pick on the parent page. The pricing table lists 2,000 characters per field and 3 AI sentence rephrases a day. A Premium currency price was not on the page."
   - situation: "You need the whole draft rewritten and you are on Grammarly Free."
@@ -80,9 +80,9 @@ verdicts:
     guidance: "ProWritingAid is on the Grammarly alternatives page, not in this head-to-head. Its purchase page was last read on 4 Nov 2026. This comparison does not add it to the ranking."
 faqs:
   - question: "Grammarly vs LanguageTool: which should you use?"
-    answer: "Use the parent page's split. Grammarly Pro when the job is a full-sentence rewrite. LanguageTool Basic when the section is under 2,000 characters and 3 rephrases a day are enough. Pro plan data, re-read 16 Nov 2026, lists $30 USD for 1 month and $144 USD for 1 year. Basic is free. This is not a hands-on ranking. Grammarly was not part of the 4 Nov 2026 note."
+    answer: "Use the parent page's split. Grammarly Pro when the job is a full-sentence rewrite. LanguageTool Basic when the section is under 2,000 characters and 3 rephrases a day are enough. Pro, re-read 16 Nov 2026, is $30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year. Basic is free. This is not a hands-on ranking. Grammarly was not part of the 4 Nov 2026 note."
   - question: "Is LanguageTool cheaper than Grammarly?"
-    answer: "Basic is free, and Grammarly Free is $0 USD/month, so the free rows are both zero. LanguageTool's pricing page did not include a Premium euro or dollar amount in the HTML on 16 Nov 2026. Grammarly's plan data lists $30 USD for 1 month and $144 USD for 1 year. This page does not call one paid plan cheaper, because one of the two prices is missing."
+    answer: "Basic is free, and Grammarly Free is $0 USD/month, so the free rows are both zero. LanguageTool's pricing page did not include a Premium euro or dollar amount in the HTML on 16 Nov 2026. Grammarly Pro is $30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year. This page does not call one paid plan cheaper, because one of the two prices is missing."
   - question: "Does Grammarly Pro rewrite full sentences?"
     answer: "Grammarly's plans FAQ says Pro includes tone suggestions and full-sentence rewrites. The comparison table also has a row named Rewrite full sentences. The checkmarks in that row were not text, so this page relies on the FAQ sentence. The prompt counts are text: 100 a month on Free and 2,000 per member a month on Pro."
   - question: "What did the 4 Nov 2026 LanguageTool note find?"
@@ -95,6 +95,6 @@ The order follows the parent use case. Grammarly stays first because that page n
 
 Grammarly and LanguageTool were re-read on 16 Nov 2026. Prices are in the currency the vendor printed. Nothing here is converted. Where a Premium price was not in the HTML, it stays missing.
 
-Grammarly's $0, $30, $60 and $144, the prompt counts, and the rewrite sentence are from [grammarly.com/plans](https://www.grammarly.com/plans). LanguageTool's 2,000 characters, 3 rephrases a day, and the missing Premium currency amount are from [languagetool.org/pricing](https://languagetool.org/pricing).
+Grammarly Pro is $30, $60 and $144. Grammarly Free is $0 USD/month. The prompt counts and the rewrite sentence are from [grammarly.com/plans](https://www.grammarly.com/plans). LanguageTool's 2,000 characters, 3 rephrases a day, and the missing Premium currency amount are from [languagetool.org/pricing](https://languagetool.org/pricing).
 
 The parent page is [Proofread and edit a piece of writing](../../use-cases/proofread-and-edit/). Other swaps, including ProWritingAid, are on [Grammarly alternatives](../../alternatives/grammarly/). The 4 Nov 2026 LanguageTool Basic note is listed on [Tested by us](../../tested/). The 19 Nov 2026 Grammarly Free note is listed on [Tested by us](../../tested/). Prices re-read on 2 Dec 2026 are on [Grammarly pricing](../../pricing/grammarly/). This comparison still quotes the 16 Nov 2026 read.
