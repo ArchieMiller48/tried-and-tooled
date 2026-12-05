@@ -517,6 +517,9 @@ if (existsSync(llms) && existsSync(full)) {
   if (!index.includes('Tested 4 Dec 2026: Phanera Free, after an email magic link with no password, card or SMS')) {
     fail('llms.txt is missing the Phanera Free quotable line');
   }
+  if (!index.includes('Tested 5 Dec 2026: Trotta Mail Free, an unclaimed agent signup with no password, card, captcha or Google sign-in')) {
+    fail('llms.txt is missing the Trotta Mail Free quotable line');
+  }
   if (!index.includes(`${origin}${base}/sitemap-index.xml`)) fail('llms.txt does not advertise the sitemap');
   if (!expanded.includes(`${origin}${base}/sitemap-index.xml`)) fail('llms-full.txt does not advertise the sitemap');
   for (const needle of ['/compare/', '/best/', '/alternatives/', '/pricing/', '/about/', '/newsletter/']) {
@@ -1807,7 +1810,30 @@ for (const phrase of [
   'signing an account is needed to generate images',
   '20 CREDITS ON US',
   'Those claims were not verified',
-  'Thirty-one notes exist',
+  'Thirty-two notes exist',
+  'Trotta Mail Free on 5 Dec 2026 is only on this page',
+  '5 Dec 2026',
+  'Trotta Mail Free',
+  'eager-condor-546@trotta.email',
+  'vivid-heron-942@trotta.email',
+  'message_withheld',
+  'inbox_limit_reached',
+  'HIDDEN-MARKER-7731',
+  'keys-collector@example.com',
+  '209,715,200',
+  '524,288,000',
+  'error code: 1010',
+  'TT Tester A',
+  'deceptive_url',
+  'executable_attachment',
+  'content.parts_differ',
+  'guard:release',
+  'recipient_not_allowed',
+  'openapi.json',
+  '3,000 agent emails a month',
+  'messages_per_month',
+  'royalmail-redelivery.example.com',
+  'flag, not hold',
   '4 Dec 2026',
   'Phanera Free',
   'www.phanera.com',
@@ -2162,6 +2188,12 @@ if (!tested.includes('Tested 4 Dec 2026: Phanera Free, after an email magic link
 if (!tested.includes('Phanera Free on 4 Dec 2026 is on the vibe-code page')) {
   fail('tested page does not file the Phanera Free note on the vibe-code page');
 }
+if (!tested.includes('Tested 5 Dec 2026: Trotta Mail Free, an unclaimed agent signup with no password, card, captcha or Google sign-in') || !tested.includes('flagged a .zip named .pdf')) {
+  fail('tested page is missing the Trotta Mail Free quotable line');
+}
+if (!tested.includes('Trotta Mail Free on 5 Dec 2026 is only on this page')) {
+  fail('tested page does not keep the Trotta Mail Free note only on this page');
+}
 if (!tested.includes('Tested 16 Nov 2026: Anki desktop 26.09.4 imported 10 of 10 cards')) {
   fail('tested page is missing the Anki quotable line');
 }
@@ -2239,6 +2271,9 @@ if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 3 Dec 2026:
 }
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 4 Dec 2026: Phanera Free, after an email magic link with no password, card or SMS')) {
   fail('llms-full.txt is missing the Phanera Free quotable line');
+}
+if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 5 Dec 2026: Trotta Mail Free, an unclaimed agent signup with no password, card, captcha or Google sign-in')) {
+  fail('llms-full.txt is missing the Trotta Mail Free quotable line');
 }
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes(`${base}/tested/`)) fail('llms.txt is missing /tested/');
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('LanguageTool Basic (4 Nov 2026)')) {
@@ -2349,6 +2384,12 @@ if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Phanera Free (4 De
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Phanera Free is on the vibe-code page')) {
   fail('llms.txt does not file the Phanera Free note on the vibe-code page');
 }
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Trotta Mail Free (5 Dec 2026)')) {
+  fail('llms.txt omits the Trotta Mail Free note');
+}
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Scam Link Check and Trotta Mail Free are only on the tested page')) {
+  fail('llms.txt does not keep the Trotta Mail Free note only on the tested page');
+}
 if (existsSync(full) && !readFileSync(full, 'utf8').includes(`${base}/tested/`)) fail('llms-full.txt is missing /tested/');
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('has agreement error')) {
   fail('llms-full.txt omits the LanguageTool agreement-error result');
@@ -2403,6 +2444,9 @@ if (existsSync(full) && (!readFileSync(full, 'utf8').includes('Stop checking') |
 }
 if (existsSync(full) && (!readFileSync(full, 'utf8').includes('royalmaiI-redelivery-uk.com') || !readFileSync(full, 'utf8').includes('only on the tested page'))) {
   fail('llms-full.txt omits the Scam Link Check note or files it under a use case');
+}
+if (existsSync(full) && (!readFileSync(full, 'utf8').includes('message_withheld') || !readFileSync(full, 'utf8').includes('### Trotta Mail Free\nDate: 5 Dec 2026\nUse case: none. This note is only on the tested page.'))) {
+  fail('llms-full.txt omits the Trotta Mail Free note or files it under a use case');
 }
 if (existsSync(full) && (!readFileSync(full, 'utf8').includes('Sally Lunn bun') || !readFileSync(full, 'utf8').includes('The AI-writing check page\'s standard task'))) {
   fail('llms-full.txt omits the GPTZero Free note or its unrun standard task');
