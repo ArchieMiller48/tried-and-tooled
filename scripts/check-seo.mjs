@@ -520,6 +520,9 @@ if (existsSync(llms) && existsSync(full)) {
   if (!index.includes('Tested 5 Dec 2026: Trotta Mail Free, an unclaimed agent signup with no password, card, captcha or Google sign-in')) {
     fail('llms.txt is missing the Trotta Mail Free quotable line');
   }
+  if (!index.includes('Tested 6 Dec 2026: the free Wellows AI Search Technical Audit, with no account or card, scored this site 71/100, labelled')) {
+    fail('llms.txt is missing the Wellows AI Search Technical Audit quotable line');
+  }
   if (!index.includes(`${origin}${base}/sitemap-index.xml`)) fail('llms.txt does not advertise the sitemap');
   if (!expanded.includes(`${origin}${base}/sitemap-index.xml`)) fail('llms-full.txt does not advertise the sitemap');
   for (const needle of ['/compare/', '/best/', '/alternatives/', '/pricing/', '/about/', '/newsletter/']) {
@@ -1810,10 +1813,30 @@ for (const phrase of [
   'signing an account is needed to generate images',
   '20 CREDITS ON US',
   'Those claims were not verified',
-  'Thirty-two notes exist',
+  'Thirty-three notes exist',
   'Trotta Mail Free on 5 Dec 2026 is only on this page',
+  'Wellows AI Search Technical Audit on 6 Dec 2026 is only on this page',
   '5 Dec 2026',
+  '6 Dec 2026',
   'Trotta Mail Free',
+  'Wellows AI Search Technical Audit',
+  'Up to 5 audits a day per network',
+  '71/100',
+  'Needs work',
+  'about 8 minutes',
+  'Black Friday discount banner',
+  '8 pages were sampled',
+  '3 checks were marked not testable',
+  'labelled an estimate',
+  'performance not scored',
+  'sitemap-index.xml',
+  'an HTML page served as text/plain',
+  'from $30/user/month',
+  'Content Freshness',
+  'Last-Modified header="[object Object]"',
+  'sameAs',
+  'twice its stated time',
+  'Check its findings by hand',
   'eager-condor-546@trotta.email',
   'vivid-heron-942@trotta.email',
   'message_withheld',
@@ -2194,6 +2217,12 @@ if (!tested.includes('Tested 5 Dec 2026: Trotta Mail Free, an unclaimed agent si
 if (!tested.includes('Trotta Mail Free on 5 Dec 2026 is only on this page')) {
   fail('tested page does not keep the Trotta Mail Free note only on this page');
 }
+if (!tested.includes('Tested 6 Dec 2026: the free Wellows AI Search Technical Audit, with no account or card, scored this site 71/100, labelled') || !tested.includes('wrongly reported robots.txt, llms.txt and the sitemap missing because it looked only at the domain root')) {
+  fail('tested page is missing the Wellows AI Search Technical Audit quotable line');
+}
+if (!tested.includes('Wellows AI Search Technical Audit on 6 Dec 2026 is only on this page')) {
+  fail('tested page does not keep the Wellows AI Search Technical Audit note only on this page');
+}
 if (!tested.includes('Tested 16 Nov 2026: Anki desktop 26.09.4 imported 10 of 10 cards')) {
   fail('tested page is missing the Anki quotable line');
 }
@@ -2274,6 +2303,9 @@ if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 4 Dec 2026:
 }
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 5 Dec 2026: Trotta Mail Free, an unclaimed agent signup with no password, card, captcha or Google sign-in')) {
   fail('llms-full.txt is missing the Trotta Mail Free quotable line');
+}
+if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 6 Dec 2026: the free Wellows AI Search Technical Audit, with no account or card, scored this site 71/100, labelled')) {
+  fail('llms-full.txt is missing the Wellows AI Search Technical Audit quotable line');
 }
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes(`${base}/tested/`)) fail('llms.txt is missing /tested/');
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('LanguageTool Basic (4 Nov 2026)')) {
@@ -2387,7 +2419,10 @@ if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Phanera Free is on
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Trotta Mail Free (5 Dec 2026)')) {
   fail('llms.txt omits the Trotta Mail Free note');
 }
-if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Scam Link Check and Trotta Mail Free are only on the tested page')) {
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Wellows AI Search Technical Audit (6 Dec 2026)')) {
+  fail('llms.txt omits the Wellows AI Search Technical Audit note');
+}
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Scam Link Check, Trotta Mail Free and Wellows AI Search Technical Audit are only on the tested page')) {
   fail('llms.txt does not keep the Trotta Mail Free note only on the tested page');
 }
 if (existsSync(full) && !readFileSync(full, 'utf8').includes(`${base}/tested/`)) fail('llms-full.txt is missing /tested/');
@@ -2447,6 +2482,9 @@ if (existsSync(full) && (!readFileSync(full, 'utf8').includes('royalmaiI-redeliv
 }
 if (existsSync(full) && (!readFileSync(full, 'utf8').includes('message_withheld') || !readFileSync(full, 'utf8').includes('### Trotta Mail Free\nDate: 5 Dec 2026\nUse case: none. This note is only on the tested page.'))) {
   fail('llms-full.txt omits the Trotta Mail Free note or files it under a use case');
+}
+if (existsSync(full) && (!readFileSync(full, 'utf8').includes('Up to 5 audits a day per network') || !readFileSync(full, 'utf8').includes('### Wellows AI Search Technical Audit\nDate: 6 Dec 2026\nUse case: none. This note is only on the tested page.'))) {
+  fail('llms-full.txt omits the Wellows AI Search Technical Audit note or files it under a use case');
 }
 if (existsSync(full) && (!readFileSync(full, 'utf8').includes('Sally Lunn bun') || !readFileSync(full, 'utf8').includes('The AI-writing check page\'s standard task'))) {
   fail('llms-full.txt omits the GPTZero Free note or its unrun standard task');
