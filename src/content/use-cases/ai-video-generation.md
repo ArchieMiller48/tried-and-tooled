@@ -7,11 +7,11 @@ category: "Create content"
 topPick:
   name: "Runway"
   url: "https://runway.com"
-  why: "One subscription gives you several video models, so you can switch models per shot without paying for separate tools. On 9 November 2026 the plan cards list Gen-4.5, Nano Banana Pro and Kling 4.0 on Standard, with Kling 4.0 generations 25% off until 30 November 2026, and add Seedance 2.5 on Pro and Max. It also includes image and audio models in the same credit pool. Runway stays the top pick because that one plan still lists more than one video model. Omni 1.2 is a single model, listed below."
+  why: "One subscription gives you several video models, so you can switch models per shot without paying for separate tools. On 7 Dec 2026 the plan cards list Gen-4.5, Nano Banana Pro and Kling 4.0 on Standard, and Seedance 2.5 on Pro and Max. A 25% Kling discount was not on the page. It also includes image and audio models in the same credit pool. Runway stays the top pick because that one plan still lists more than one video model. Omni 1.2 is a single model, listed below."
   pricing:
-    summary: "Free: a one-time 125 credits. Standard shows $12/mo billed annually and $8.40/mo labelled Extra 30% off the first year, 625 credits/mo (about 52s of Gen-4.5). The card says Save $79/year. An enterprise line says sign by 12/31 for up to 2 months of usage free. That date is not on the Standard card. Pro was not in the HTML read today."
+    summary: "Free: a one-time 125 credits. Standard is $15/mo struck through to $12/mo billed annually, 625 credits/mo. The yearly table says 20% off. Pro is $35 struck through to $28/mo billed annually, 2,250 credits, and the card says Save $84/year. Max is $95 struck through to $76/mo billed annually, 9,500 credits. The FAQ says Gen-4.5 uses 12 credits per second. An $8.40 first-year price and an enterprise sign-by-12/31 line were not in the text."
     sourceUrl: "https://runway.com/pricing"
-    checked: 2026-11-30
+    checked: 2026-12-07
   affiliateUrl: null
 budgetPick:
   name: "Google Flow (Veo 3.1)"
@@ -42,7 +42,7 @@ stack:
 alsoConsidered:
   - name: "Kling AI (direct)"
     url: "https://kling.ai"
-    note: "Go direct for Kling 4.0, which launched on 15 October with native clips up to 30 seconds and up to 15 reference assets. Runway's plan cards, re-read on 9 November 2026, now list Kling 4.0 as well, at 25% off until 30 November 2026."
+    note: "Go direct for Kling 4.0, which launched on 15 October with native clips up to 30 seconds and up to 15 reference assets. Runway's plan cards on 7 Dec 2026 still list Kling 4.0. They did not show the 25% off that the 9 November read had dated to 30 November 2026."
     pricing:
       summary: "Basic free (not for commercial use). Standard $6.99/month ($10 shown); the next renewal is printed as $8.8, 660 credits/mo. Pro $25.99/month ($37 shown); the next renewal is printed as $32.56, 3,000 credits/mo. The plan guide was re-read on 23 Nov 2026."
       sourceUrl: "https://kling.ai/blog/kling-video-3-0-credit-cost-guide"
@@ -56,7 +56,7 @@ alsoConsidered:
       checked: 2026-11-23
 testStatus: "pending"
 lastTested: null
-lastVerified: 2026-11-30
+lastVerified: 2026-12-07
 testNotes: "Pending hands-on test. Planned standard task: generate the same 3-shot product B-roll sequence (one prompt per shot plus one reference image of the product) in each tool, then score prompt adherence, product consistency across shots and visible artefacts, and record the credits and cost per usable second."
 ---
 

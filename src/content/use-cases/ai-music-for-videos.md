@@ -9,18 +9,18 @@ topPick:
   url: "https://suno.com"
   why: "Generates full songs, with vocals or instrumental, from a text prompt on its v6 models. Pro adds commercial use rights, 20 song downloads a month and stem separation, so you can pull out an instrumental bed to sit under your voice."
   pricing:
-    summary: "Free: 50 credits/day, no monthly song downloads, no commercial rights. Pro $10/mo, or $8/mo billed annually ($96/year), 2,500 credits/mo and 20 downloads/mo. Premier $30/mo, or $24/mo billed annually ($288/year), 10,000 credits/mo and 60 downloads/mo. The yearly toggle says Save 20%. Platinum, badged Top Tier, is $120/mo or $100/mo billed annually ($1,200/year), with 15,000 song credits, 120 downloads and 20,000 visual credits a month. A banner says Extra 30% off annual plans, Black Friday Sale, and Sale ends: 1d 10h 00m 00s. That extra 30% was not printed as a new card price."
+    summary: "Free: 50 credits/day, no monthly song downloads, no commercial rights. Pro $10/mo, or $8/mo billed annually ($96/year), 2,500 credits/mo and 20 downloads/mo. Premier $30/mo, or $24/mo billed annually ($288/year), 10,000 credits/mo and 60 downloads/mo. The yearly toggle says Save 20%. Platinum, badged Top Tier, is $120/mo or $100/mo billed annually ($1,200/year), with 15,000 song credits, 120 downloads and 20,000 visual credits a month. On 7 Dec 2026 the extra 30% Black Friday banner was not on the page. The card prices were unchanged."
     sourceUrl: "https://suno.com/pricing"
-    checked: 2026-11-30
+    checked: 2026-12-07
   affiliateUrl: null
 budgetPick:
   name: "ElevenLabs (Eleven Music)"
   url: "https://elevenlabs.io"
   why: "If you already pay for ElevenLabs for voiceover, music comes out of the same credit pool. Eleven Music costs about 900 credits a minute, and commercial use of music is listed from Starter, so Starter's 30k credits would cover roughly 33 minutes of music if you spent them on nothing else."
   pricing:
-    summary: "Free 10k credits/mo (no commercial licence). Starter monthly still shows $1 the first month, then $6, with 30k credits and music commercial use. The yearly Starter card says regular price $6, now $5/mo, $60 a year, 2 months free. A Black Friday banner says up to 55% off and Ends December 1. Creator yearly is labelled Black Friday Until Dec 1: $99 the first year, then $220 a year ($8.25/mo the first year; then regular $22, now $18.33/mo). The $1 first-month countdown read 00h 00m 00s."
+    summary: "Free 10k credits/mo (no commercial licence). Starter monthly is $1 the first month, then $6, with 30k credits and music commercial use. The FAQ says annual billing is two months free, so Starter is $60 a year ($5/mo) and Creator is $220 a year ($18.33/mo). On 7 Dec 2026 the fetched text had no Black Friday banner and no first-year Creator price of $99."
     sourceUrl: "https://elevenlabs.io/pricing"
-    checked: 2026-11-30
+    checked: 2026-12-07
   affiliateUrl: null
 avoid:
   name: "Suno Free, for anything you'll publish"
@@ -49,7 +49,7 @@ alsoConsidered:
       checked: 2026-11-30
 testStatus: "pending"
 lastTested: null
-lastVerified: 2026-11-30
+lastVerified: 2026-12-07
 testNotes: "Pending hands-on test. Planned standard task: generate a 60-second lo-fi instrumental bed and a 15-second jingle with lyrics from identical prompts in each tool, then score prompt adherence, audible artefacts and how well the bed sits under speech. We'll record the credits used and the licence terms that apply on each plan."
 ---
 

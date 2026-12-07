@@ -41,9 +41,9 @@ alsoConsidered:
     url: "https://github.com/features/copilot/plans"
     note: "Convenient if you already pay for Copilot; PR review is part of the plans and consumes AI credits."
     pricing:
-      summary: "Free (limited); Pro $10/mo; Pro+ $39/mo; Max $100/mo. GitHub lists total monthly AI credits of $15 (Pro), $70 (Pro+) and $200 (Max), including a variable flex allotment. A banner says 30% off Copilot Fusion usage until Dec 31. That discount is not a new plan price."
+      summary: "Free (limited); Pro $10/mo; Pro+ $39/mo; Max $100/mo. GitHub lists total monthly AI credits of $15 (Pro), $70 (Pro+) and $200 (Max), including a variable flex allotment. On 7 Dec 2026 a banner for 30% off Copilot Fusion usage until Dec 31 was not in the text. Plan prices were unchanged."
       sourceUrl: "https://github.com/features/copilot/plans"
-      checked: 2026-11-30
+      checked: 2026-12-07
   - name: "Cursor Bugbot"
     url: "https://cursor.com/pricing"
     note: "If you already pay for Cursor Premium or above, AI code reviews via Bugbot are included in the plan, so try it before adding another tool."

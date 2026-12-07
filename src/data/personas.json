@@ -60,7 +60,10 @@
     { "id": "headshots", "label": "Headshots" },
     { "id": "dubbing", "label": "Dubbing" },
     { "id": "object-removal", "label": "Object removal" },
-    { "id": "copy-text", "label": "Copying text" }
+    { "id": "copy-text", "label": "Copying text" },
+    { "id": "diagrams", "label": "Diagrams" },
+    { "id": "presenter-video", "label": "Presenter videos" },
+    { "id": "privacy-policy", "label": "Privacy policies" }
   ],
   "budgets": [
     {
@@ -253,6 +256,21 @@
       "roles": ["student", "researcher", "small-business", "everyday"],
       "skills": ["none", "some", "comfortable"],
       "goals": ["copy-text"]
+    },
+    "turn-text-into-a-diagram": {
+      "roles": ["student", "researcher", "everyday"],
+      "skills": ["none", "some", "comfortable"],
+      "goals": ["diagrams"]
+    },
+    "make-a-presenter-video": {
+      "roles": ["creator", "marketer", "small-business"],
+      "skills": ["none", "some", "comfortable"],
+      "goals": ["presenter-video"]
+    },
+    "write-a-privacy-policy": {
+      "roles": ["small-business", "founder"],
+      "skills": ["none", "some", "comfortable"],
+      "goals": ["privacy-policy"]
     }
   }
 }

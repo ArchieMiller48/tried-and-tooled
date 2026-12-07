@@ -46,9 +46,9 @@ alsoConsidered:
     url: "https://elevenlabs.io/pricing"
     note: "The Starter card lists Dubbing Studio. This page does not make it the pick, because the HeyGen table states a translation length. Starter is the voice plan on the voiceover page."
     pricing:
-      summary: "Starter monthly still shows $1 the first month, then $6. The yearly card says regular price $6, now $5/mo, $60 a year. Dubbing Studio is listed on the Starter card. A Black Friday banner says up to 55% off and Ends December 1."
+      summary: "Starter monthly is $1 the first month, then $6. The FAQ says annual Starter is $60 a year ($5/mo), two months free. Dubbing Studio is listed on the Starter card. On 7 Dec 2026 a Black Friday banner and an Ends December 1 line were not in the text."
       sourceUrl: "https://elevenlabs.io/pricing"
-      checked: 2026-11-30
+      checked: 2026-12-07
 testStatus: "pending"
 lastTested: null
 lastVerified: 2026-11-30

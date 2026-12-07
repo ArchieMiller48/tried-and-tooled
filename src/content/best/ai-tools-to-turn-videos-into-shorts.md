@@ -1,6 +1,6 @@
 ---
 title: "Best AI tools to turn videos into shorts (2026)"
-summary: "AI tools to turn long videos into shorts: OpusClip, or Descript if you also edit the long video. OpusClip's price was re-read on 9 Nov 2026. The other prices were last checked 3 Nov 2026. Not a hands-on test."
+summary: "AI tools to turn long videos into shorts: OpusClip, or Descript if you also edit the long video. Submagic was re-read on 7 Dec 2026. Not a hands-on test."
 targetQuery: "ai tool to turn long videos into shorts"
 secondaryQueries:
   - "best ai video clipping tool"
@@ -8,7 +8,7 @@ secondaryQueries:
 parent: "clip-long-videos-into-shorts"
 testStatus: "pending"
 lastTested: null
-lastVerified: 2026-11-09
+lastVerified: 2026-12-07
 picks:
   - name: "OpusClip"
     url: "https://www.opus.pro"
@@ -61,12 +61,12 @@ picks:
   - name: "Submagic"
     url: "https://www.submagic.co"
     fit: "The file is already short, and you want captions, B-roll and a watermark-free export on a per-member plan."
-    why: "Submagic describes itself as an editor for short-form video, and its structured data names Magic Clips as the feature that cuts a long video into clips. On 30 Nov 2026 the monthly prices were struck through at $19, $39 and $69. The yearly cards were labelled Black Friday: $12, $19 and $27 a month. The Starter yearly card listed 45 credits a month and 15 captioned videos."
-    caveat: "Starter and Pro are the wrong plans for a long video. The page caps them at 2 minutes and 5 minutes. Business is the first plan that says 30 minutes, at $69 per member per month. A source longer than 30 minutes does not fit a duration printed on this page. Structured data on the page lists a free trial at $0 and says no card is required. It does not list an ongoing free quota. Figures of $40/month beside Pro and $120/month beside Business are not labelled as the yearly price, so they are not quoted as one."
+    why: "Submagic describes itself as an editor for short-form video, and its structured data names Magic Clips as the feature that cuts a long video into clips. On 7 Dec 2026 the yearly cards were not labelled Black Friday. Starter showed $12, billed $144 a year. Pro showed $23/month, billed $276 a year, beside $39. Business showed $41/month, billed $492 a year, beside $69."
+    caveat: "Starter and Pro are the wrong plans for a long video. On 7 Dec 2026 the page capped them at 2 minutes and 5 minutes. Business is the card that says 30 minutes, shown at $41/month billed $492 a year beside $69. A source longer than 30 minutes does not fit a duration printed on this page. The 7 Dec text did not repeat a free-trial dollar amount."
     pricing:
-      summary: "Monthly prices shown struck through: Starter $19, Pro $39, Business $69. Yearly cards are labelled Black Friday: Starter $12/mo billed $144 a year (−35%), Pro $19/mo billed $228 (−50%), Business $27/mo billed $324 (−60%). Each says the price is locked while you stay subscribed. No end date was printed."
+      summary: "Yearly view, 7 Dec 2026, with no Black Friday label in the text. Starter $12, billed $144 a year. Pro $23/month, billed $276 a year, beside $39. Business $41/month, billed $492 a year, beside $69. The old yearly figures of $19 and $27 were not on the page."
       sourceUrl: "https://www.submagic.co/pricing"
-      checked: 2026-11-30
+      checked: 2026-12-07
     sources: []
     affiliateUrl: null
 verdicts:
@@ -79,10 +79,10 @@ verdicts:
   - situation: "You want YouTube in and Shorts out."
     guidance: "OpusClip lists auto import from a verified YouTube account from Starter up. The Free pricing row says local video, and the help doc says Free can import YouTube and local files. Vizard's Free and Creator cards do not name YouTube as an import source on the lines read today. Klap's tools page says you can paste links, including YouTube, and that posting the result needs a paid plan. None of those import buttons has been clicked for this page."
   - situation: "The video is already under a few minutes."
-    guidance: "Submagic Starter at $19/mo covers a file of up to 2 minutes with no watermark. A long YouTube video or a podcast does not belong on Starter or Pro. Business, at $69/mo and 30 minutes, is the first Submagic plan that states a long-video duration, and it still stops at 30 minutes."
+    guidance: "On 7 Dec 2026 Submagic's yearly view showed Starter at $12, billed $144 a year, for a file of up to 2 minutes. A long YouTube video or a podcast does not belong on Starter or Pro. Business says 30 minutes, at $41/month billed $492 a year beside $69, and it still stops at 30 minutes."
 faqs:
   - question: "What AI tool turns long videos into shorts?"
-    answer: "For clipping as the whole job, the parent use case names OpusClip. Starter is $15/mo for 150 processing minutes, with watermark-free 9:16 export. Pro is $29/mo and adds a scheduler. If you also edit the long video, the same page names Descript Hobbyist at $16 per person per month billed annually. Vizard, Klap and Submagic are on this page because their prices could be read on the vendor's site on 3 Nov 2026. This is not a hands-on ranking."
+    answer: "For clipping as the whole job, the parent use case names OpusClip. Starter is $15/mo for 150 processing minutes, with watermark-free 9:16 export. Pro is $29/mo and adds a scheduler. If you also edit the long video, the same page names Descript Hobbyist at $16 per person per month billed annually. Vizard and Klap prices on this page were read on 3 Nov 2026. Submagic was re-read on 7 Dec 2026. This is not a hands-on ranking."
   - question: "What is the best free AI video clipping tool?"
     answer: "There is no tested answer for the free plans. The free plans that could be read today are OpusClip Free (60 processing minutes, no watermark-free export, 3-day export window), Vizard Free (60 credits, 720p, 10-minute exports, 3-day storage) and Descript Free (60 media minutes, 720p, Create Clips marked Limited). Klap's pricing page lists no free plan. The 27 Nov 2026 note on the parent page ran on a 7-day trial, not the plain Free plan. 'Best' would require the standard task on the parent page, which has not been run."
   - question: "Can these tools turn a YouTube video into Shorts?"
@@ -97,6 +97,6 @@ The order above follows the parent use case, then the other clippers whose price
 
 Prices checked 3 Nov 2026. Prices are in US dollars, as the vendors publish them. Nothing here is converted to pounds. Where a page shows a monthly price and a yearly price, both are named. Where a card and the page's own structured data disagree, both are quoted and neither is silently preferred. Where a yearly discount is described and no dollar amount is printed, the missing figure stays missing.
 
-OpusClip's $0, $15/mo and $29/mo are from opus.pro/pricing. The minute allowances are from the help doc. Descript's $16 annual and $24 monthly figures are the annualAmount and monthlyAmount in the pricing page data. Vizard's card prices were read on vizard.ai/pricing. Klap's card prices and structured-data prices were both on klap.app/pricing. Submagic's $19, $39 and $69 were on submagic.co/pricing and in its structured data.
+OpusClip's $0, $15/mo and $29/mo are from opus.pro/pricing. The minute allowances are from the help doc. Descript's $16 annual and $24 monthly figures are the annualAmount and monthlyAmount in the pricing page data. Vizard's card prices were read on vizard.ai/pricing. Klap's card prices and structured-data prices were both on klap.app/pricing. Submagic's 7 Dec 2026 yearly cards showed Starter at $12 billed $144 a year, Pro at $23/month billed $276 beside $39, and Business at $41/month billed $492 beside $69.
 
 Swaps aimed at OpusClip in particular are on [OpusClip alternatives](../../alternatives/opusclip/). The parent page is [Turn long videos into short-form clips](../../use-cases/clip-long-videos-into-shorts/). The 27 Nov 2026 OpusClip note is listed on [Tested by us](../../tested/).
