@@ -81,6 +81,9 @@ const auditedForLength = new Set([
   `${base}/use-cases/dub-a-video/`,
   `${base}/use-cases/remove-an-object-from-a-photo/`,
   `${base}/use-cases/copy-text-from-a-photo/`,
+  `${base}/use-cases/turn-text-into-a-diagram/`,
+  `${base}/use-cases/make-a-presenter-video/`,
+  `${base}/use-cases/write-a-privacy-policy/`,
   `${base}/use-cases/ai-thumbnails-and-images/`,
   `${base}/use-cases/write-posts-and-emails/`,
   `${base}/use-cases/design-logos-and-graphics/`,
@@ -1284,7 +1287,7 @@ if (!upscaleBudget.includes('Tested 25 Nov 2026: Upscayl 2.15.0, with no account
 if (!upscaleAvoid.includes('Magnific Plus')) fail('upscale avoid card lost Magnific Plus');
 if (upscaleAvoid.includes('Hands-on test')) fail('Magnific Plus was marked as hands-on tested');
 if (upscale.includes('>Tested 25 Nov 2026<')) fail('upscale page was marked as a completed test');
-if (!upscale.includes('$7.25/month') || !upscale.includes('$174/year') || !upscale.includes('$33.75/month') || !upscale.includes('$82.50/month')) {
+if (!upscale.includes('$14.50/month') || !upscale.includes('$174/year') || !upscale.includes('$33.75/month') || !upscale.includes('$82.50/month')) {
   fail('upscale page dropped a Magnific price');
 }
 
@@ -3100,7 +3103,7 @@ for (const phrase of [
   'ElevenLabs and Descript were not part of this check',
   'has not been run',
   `${base}/tested/`,
-  'datetime="2026-11-30"',
+  'datetime="2026-12-07"',
 ]) {
   if (!voiceover.includes(phrase)) fail(`voiceover page is missing: ${phrase}`);
 }

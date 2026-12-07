@@ -44,9 +44,9 @@ alsoConsidered:
     url: "https://otter.ai"
     note: "Also joins Zoom, Meet and Teams. The free Basic plan is a hard minute cap rather than a storage pool, which is easier to reason about and smaller."
     pricing:
-      summary: "Basic free: 300 transcription minutes/month and 3 lifetime audio/video imports. Pro $16.99/user/month, or $8.49/user/month on the annual card (save 50%). A comparison strip lists $8.33/user/month. A banner says Black Friday, 50% off Pro annual with code BANBF26PROA50OFF, and 50% off Business annual with code BANBF26BIZA50OFF. Those codes are the sale, not a new list price."
+      summary: "Basic free: 300 transcription minutes/month and 3 lifetime audio/video imports. Pro $16.99/user/month, or $8.49 on the annual card. The annual toggle says save 51%. A comparison strip lists $8.33. On 7 Dec 2026 a Black Friday banner and the codes BANBF26PROA50OFF and BANBF26BIZA50OFF were not in the text."
       sourceUrl: "https://otter.ai/pricing"
-      checked: 2026-11-30
+      checked: 2026-12-07
 testStatus: "pending"
 lastTested: null
 lastVerified: 2026-11-30

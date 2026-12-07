@@ -1,13 +1,13 @@
 ---
 title: "Best AI voiceover for YouTube (2026)"
-summary: "Best AI voiceover for YouTube from vendor pages: ElevenLabs Starter when the video is monetised. Prices checked 10 Nov 2026. Not a hands-on test."
+summary: "Best AI voiceover for YouTube from vendor pages: ElevenLabs Starter when the video is monetised. ElevenLabs re-read 7 Dec 2026. Not a hands-on test."
 targetQuery: "best ai voiceover for youtube"
 secondaryQueries:
   - "ai voice generator for youtube videos"
 parent: "ai-voiceover"
 testStatus: "pending"
 lastTested: null
-lastVerified: 2026-11-30
+lastVerified: 2026-12-07
 picks:
   - name: "ElevenLabs"
     url: "https://elevenlabs.io"
@@ -15,9 +15,9 @@ picks:
     why: "This is the top pick on the parent use case, read from ElevenLabs' own pages, not from a listen. The pricing page lists Free at $0 with 10k credits a month. Starter is $6 per month, and the card on 10 Nov 2026 still showed a first month at $1, with a countdown that read 0 days. Starter includes 30k credits, and Commercial License is in the Starter list, along with Instant Voice Cloning. Creator is $22 per month, the card and the FAQ still showed a first month at $11, and it includes 121k credits and Professional Voice Cloning. The FAQ says annual billing is the monthly price times 10, so Starter's equivalent monthly price is $5. The Text to Speech row prints ~10, ~30, ~121, ~600, ~1,800 and ~6,000 under Minutes included, in that order, under the plan columns."
     caveat: "Do not use Free for a monetised video. Commercial License is not on the Free card. The billing docs say paid plans get commercial rights to the content, and the free plan is non-commercial with attribution. The FAQ's per-character credit line is for V2 Multilingual models. This page does not turn 30k credits into a minute count of its own. The ~30 figure is the number printed in that minutes row."
     pricing:
-      summary: "Free $0, 10k credits/mo. On 30 Nov 2026 a Black Friday banner said up to 55% off and Ends December 1. Starter monthly: $1 the first month, then $6, 30k credits, commercial licence. Starter yearly: regular $6, now $5/mo, $60 a year. Creator monthly: $11 the first month, then $22, 121k credits. Creator yearly, labelled Black Friday Until Dec 1: $99 the first year, then $220 ($8.25/mo the first year; then regular $22, now $18.33/mo). Pro monthly $99. Pro yearly, same label: $445.50 the first year, then $990 ($37.13/mo the first year; then regular $99, now $82.50/mo). Scale monthly $299; yearly regular $299, now $249.17/mo ($2,990 a year). Business monthly $990; yearly regular $990, now $825/mo ($9,900 a year). The $1 countdown read 00h 00m 00s."
+      summary: "Free $0, 10k credits/mo. Starter monthly is $1 the first month, then $6, 30k credits, commercial licence. Creator monthly is $11 the first month, then $22, 121k credits. The FAQ says annual billing is two months free: Starter $60 a year ($5/mo), Creator $220 ($18.33/mo), Pro $990 a year ($82.50/mo) from a $99 monthly card, Scale $2,990 ($249.17/mo) from $299, Business $9,900 ($825/mo) from $990. On 7 Dec 2026 the fetched text had no Black Friday title, no Ends December 1 line, and no first-year Creator price of $99."
       sourceUrl: "https://elevenlabs.io/pricing"
-      checked: 2026-11-30
+      checked: 2026-12-07
     sources:
       - label: "Paid plans get commercial rights; the free plan is non-commercial with attribution"
         url: "https://elevenlabs.io/docs/overview/administration/billing"

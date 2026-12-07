@@ -8,15 +8,15 @@ secondaryQueries:
 parent: "ai-voiceover"
 testStatus: "pending"
 lastTested: null
-lastVerified: 2026-11-30
+lastVerified: 2026-12-07
 subject:
   name: "ElevenLabs"
   url: "https://elevenlabs.io"
   blurb: "This is the top pick on the parent use case for a video voiceover. The pricing page lists Free at $0 with 10k credits a month. Starter is $6 per month after a card that still showed a first month at $1, with 30k credits, and Commercial License is in the Starter list. Creator is $22 per month, and both the card and the FAQ still showed a first month at $11, with 121k credits. A countdown beside the $1 offer read 0 days. The billing docs say paid plans get commercial rights and the free plan is non-commercial with attribution."
   pricing:
-    summary: "Free $0, 10k credits/mo. On 30 Nov 2026 a Black Friday banner said up to 55% off and Ends December 1. Starter monthly: $1 the first month, then $6, 30k credits, commercial licence. Starter yearly: regular $6, now $5/mo, $60 a year. Creator monthly: $11 the first month, then $22, 121k credits. Creator yearly, labelled Black Friday Until Dec 1: $99 the first year, then $220 ($8.25/mo the first year; then regular $22, now $18.33/mo). Pro monthly $99. Pro yearly, same label: $445.50 the first year, then $990 ($37.13/mo the first year; then regular $99, now $82.50/mo). Scale monthly $299; yearly regular $299, now $249.17/mo ($2,990 a year). Business monthly $990; yearly regular $990, now $825/mo ($9,900 a year). The $1 countdown read 00h 00m 00s."
+    summary: "Free $0, 10k credits/mo. Starter monthly is $1 the first month, then $6, 30k credits, commercial licence. Creator monthly is $11 the first month, then $22, 121k credits. The FAQ says annual billing is two months free: Starter $60 a year ($5/mo), Creator $220 ($18.33/mo), Pro $990 a year ($82.50/mo) from a $99 monthly card, Scale $2,990 ($249.17/mo) from $299, Business $9,900 ($825/mo) from $990. On 7 Dec 2026 the fetched text had no Black Friday title, no Ends December 1 line, and no first-year Creator price of $99."
     sourceUrl: "https://elevenlabs.io/pricing"
-    checked: 2026-11-30
+    checked: 2026-12-07
   sources:
     - label: "Paid plans get commercial rights; the free plan is non-commercial with attribution"
       url: "https://elevenlabs.io/docs/overview/administration/billing"

@@ -118,6 +118,9 @@ const SEARCH_TITLES: Record<string, (year: number) => string> = {
   'dub-a-video': (year) => `Best AI tools to dub a video (${year})`,
   'remove-an-object-from-a-photo': (year) => `Best AI tools to erase an object (${year})`,
   'copy-text-from-a-photo': (year) => `Best AI tools to copy a page (${year})`,
+  'turn-text-into-a-diagram': (year) => `Best AI tools for a diagram (${year})`,
+  'make-a-presenter-video': (year) => `Best AI presenter-video tools (${year})`,
+  'write-a-privacy-policy': (year) => `Best AI tools for a privacy policy (${year})`,
 };
 
 /** Fact sentences for the meta description. The checked date and test status are appended from frontmatter. */
@@ -155,11 +158,14 @@ const SEARCH_BLURBS: Record<string, string> = {
   'add-captions-to-a-video': 'Kapwing Pro is $16 on the annual view and drops the watermark. Free exports keep one.',
   'check-if-writing-is-ai': 'Grammarly Pro lists AI-text detection. GPTZero Free scans 10,000 words a month.',
   'clean-up-a-noisy-recording': 'Adobe Enhance Speech is free for one voice file. Auphonic Free covers 2 hours and adds a jingle.',
-  'upscale-a-low-resolution-image': 'Magnific Premium is $7.25/mo the first year, then $174/year. Upscayl is free.',
+  'upscale-a-low-resolution-image': 'Magnific Premium is $14.50/mo billed annually ($174/year). Upscayl is free.',
   'make-a-headshot': 'HeadshotPro Professional is $39 once for 50 pictures. Basic is $29 once.',
   'dub-a-video': 'HeyGen Creator is $29/mo and drops the watermark. Free dubs are 1 minute.',
   'remove-an-object-from-a-photo': 'Cleanup.pictures Pro is $5/mo or $36/year. The free export is 720px wide.',
   'copy-text-from-a-photo': 'Mathpix Pro is $4.99/mo for equations and pages. Free covers 10 images a month.',
+  'turn-text-into-a-diagram': 'Napkin Plus is $9 a person a month on the yearly view and drops the logo. Free is $0.',
+  'make-a-presenter-video': 'Colossyan Professional is $59/mo yearly and drops the watermark. Starter is free.',
+  'write-a-privacy-policy': 'Termly Starter is $10/mo billed annually for two policies. One basic policy is free.',
 };
 
 export function textMentionsFree(text: string): boolean {
