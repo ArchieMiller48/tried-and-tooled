@@ -50,7 +50,7 @@ verdicts:
   - situation: "You want the Pro price."
     guidance: "Pro is $30 USD for 1 month, $60 USD for 3 months and $144 USD for 1 year, checked 2 Dec 2026. The plans card also shows $12 USD with a line through it, and does not print a billing period next to the $12. The button is a 14-day trial. This page does not treat that trial as the subscription price, and it does not divide $144 by 12 to explain the $12."
   - situation: "The job is a detector score, not a rewrite."
-    guidance: "Use the writing-check page. Detection is listed on Pro, not on Free. Pro has not been scanned here. GPTZero Free is the text tool with a hands-on note, and that note did not include Grammarly."
+    guidance: "Use the writing-check page. Detection is listed on Pro, not on Free. Pro has not been scanned here. GPTZero Free has a hands-on note from 24 Nov 2026, and that note did not include Grammarly. Pangram Free, under Also considered on the same page, has a note from 7 Dec 2026, and that note did not include Grammarly."
 faqs:
   - question: "Is Grammarly free?"
     answer: "Yes. On 2 Dec 2026 the rendered Free card on grammarly.com/plans says $0 USD / month. The button says Create account. AI-text detection and plagiarism are marked unavailable on Free and available on Pro. The 19 Nov note used the signed-out grammar check, not this plans page, and it did not buy Pro. This is not a hands-on test of the paid plans."

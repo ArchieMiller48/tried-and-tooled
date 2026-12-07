@@ -490,6 +490,9 @@ if (existsSync(llms) && existsSync(full)) {
   if (!index.includes('Tested 24 Nov 2026: GPTZero Free, signed out, scored a 2018 Wikipedia passage 100% human')) {
     fail('llms.txt is missing the GPTZero Free quotable line');
   }
+  if (!index.includes('Tested 7 Dec 2026: Pangram Free, after an email code, with signed-out scans refused')) {
+    fail('llms.txt is missing the Pangram Free quotable line');
+  }
   if (!index.includes('Tested 25 Nov 2026: Upscayl 2.15.0, with no account, upscaled a 320×240 sourdough photo 4×')) {
     fail('llms.txt is missing the Upscayl quotable line');
   }
@@ -1233,6 +1236,32 @@ if (!writingCheckBudget.includes('Tested 24 Nov 2026: GPTZero Free, signed out, 
 if (!writingCheckAvoid.includes('Grammarly Free')) fail('AI-writing avoid card lost Grammarly Free');
 if (writingCheckAvoid.includes('Hands-on test')) fail('Grammarly Free on the AI-writing check page was marked as hands-on tested');
 if (writingCheck.includes('>Tested 24 Nov 2026<')) fail('AI-writing check page was marked as a completed test');
+if (writingCheck.includes('>Tested 7 Dec 2026<')) fail('AI-writing check page was marked as a completed test on 7 Dec');
+for (const phrase of [
+  'Hands-on test (7 Dec 2026)',
+  'Pangram Free',
+  'Pangram 4.1',
+  'Free scans are not available. Create a free account to continue.',
+  '1 Credit/100 Words',
+  '20 free AI checks a day',
+  '32% AI',
+  '68% Human',
+  'We believe that this text is a mix of AI and human-written content.',
+  'AI-generated content appears in the later part',
+  'Upgrade required',
+  'about 4.3 seconds',
+  '20 to 17, then 15, then 12',
+]) {
+  if (!writingCheck.includes(phrase)) fail(`AI-writing check page is missing the Pangram Free note phrase: ${phrase}`);
+}
+const writingCheckConsidered = writingCheck.split('<h2>Also considered</h2>')[1]?.split('<h2>Test notes</h2>')[0] ?? '';
+if (!writingCheckConsidered.includes('Pangram Free') || !writingCheckConsidered.includes('https://www.pangram.com/')) {
+  fail('Pangram Free is missing from Also considered');
+}
+if (!writingCheckConsidered.includes('32% AI') || !writingCheckConsidered.includes('Signed out')) {
+  fail('Pangram Free is missing the hands-on result');
+}
+if (writingCheckConsidered.includes('Pending hands-on test')) fail('Pangram Free is labelled as a pending pick');
 
 const upscale = decode(readFileSync(pathToFile(`${base}/use-cases/upscale-a-low-resolution-image/`), 'utf8'));
 for (const phrase of [
@@ -1816,7 +1845,7 @@ for (const phrase of [
   'signing an account is needed to generate images',
   '20 CREDITS ON US',
   'Those claims were not verified',
-  'Thirty-three notes exist',
+  'Thirty-four notes exist',
   'Trotta Mail Free on 5 Dec 2026 is only on this page',
   'Wellows AI Search Technical Audit on 6 Dec 2026 is only on this page',
   '5 Dec 2026',
@@ -2178,6 +2207,12 @@ if (!tested.includes('returned 4 verdicts in about 1.0–1.2 seconds, marked Goo
 if (!tested.includes('Tested 24 Nov 2026: GPTZero Free, signed out, scored a 2018 Wikipedia passage 100% human')) {
   fail('tested page is missing the GPTZero Free quotable line');
 }
+if (!tested.includes('Tested 7 Dec 2026: Pangram Free, after an email code, with signed-out scans refused') || !tested.includes('scored the mixed text 32% AI and located the AI paragraph')) {
+  fail('tested page is missing the Pangram Free quotable line');
+}
+if (!tested.includes('Pangram Free on 7 Dec 2026 is on the AI-writing check page')) {
+  fail('tested page does not file the Pangram Free note on the AI-writing check page');
+}
 if (!tested.includes('Tested 25 Nov 2026: Upscayl 2.15.0, with no account, upscaled a 320×240 sourdough photo 4×')) {
   fail('tested page is missing the Upscayl quotable line');
 }
@@ -2274,6 +2309,9 @@ if (existsSync(full) && !readFileSync(full, 'utf8').includes('found 3 claims on 
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 24 Nov 2026: GPTZero Free, signed out, scored a 2018 Wikipedia passage 100% human')) {
   fail('llms-full.txt is missing the GPTZero Free quotable line');
 }
+if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 7 Dec 2026: Pangram Free, after an email code, with signed-out scans refused')) {
+  fail('llms-full.txt is missing the Pangram Free quotable line');
+}
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 25 Nov 2026: Upscayl 2.15.0, with no account, upscaled a 320×240 sourdough photo 4×')) {
   fail('llms-full.txt is missing the Upscayl quotable line');
 }
@@ -2364,6 +2402,12 @@ if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Scam Link Check (2
 }
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('GPTZero Free (24 Nov 2026)')) {
   fail('llms.txt omits the GPTZero Free note');
+}
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Pangram Free (7 Dec 2026)')) {
+  fail('llms.txt omits the Pangram Free note');
+}
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Pangram Free is on the AI-writing check page')) {
+  fail('llms.txt does not file the Pangram Free note on the AI-writing check page');
 }
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Upscayl (25 Nov 2026)')) {
   fail('llms.txt omits the Upscayl note');
@@ -2491,6 +2535,9 @@ if (existsSync(full) && (!readFileSync(full, 'utf8').includes('Up to 5 audits a 
 }
 if (existsSync(full) && (!readFileSync(full, 'utf8').includes('Sally Lunn bun') || !readFileSync(full, 'utf8').includes('The AI-writing check page\'s standard task'))) {
   fail('llms-full.txt omits the GPTZero Free note or its unrun standard task');
+}
+if (existsSync(full) && (!readFileSync(full, 'utf8').includes('Pangram 4.1') || !readFileSync(full, 'utf8').includes('### Pangram Free\nDate: 7 Dec 2026\nUse case: Check if a piece of writing is AI'))) {
+  fail('llms-full.txt omits the Pangram Free note or files it off the AI-writing check page');
 }
 if (existsSync(full) && (!readFileSync(full, 'utf8').includes('Invalid GPU Device') || !readFileSync(full, 'utf8').includes('The upscale page\'s standard task'))) {
   fail('llms-full.txt omits the Upscayl note or its unrun standard task');
