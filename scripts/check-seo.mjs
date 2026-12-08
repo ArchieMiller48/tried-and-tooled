@@ -493,6 +493,9 @@ if (existsSync(llms) && existsSync(full)) {
   if (!index.includes('Tested 7 Dec 2026: Pangram Free, after an email code, with signed-out scans refused')) {
     fail('llms.txt is missing the Pangram Free quotable line');
   }
+  if (!index.includes('Tested 8 Dec 2026: Cohere Transcribe 2 Nano, free and Apache 2.0, with no account')) {
+    fail('llms.txt is missing the Cohere Transcribe 2 Nano quotable line');
+  }
   if (!index.includes('Tested 25 Nov 2026: Upscayl 2.15.0, with no account, upscaled a 320×240 sourdough photo 4×')) {
     fail('llms.txt is missing the Upscayl quotable line');
   }
@@ -1846,7 +1849,7 @@ for (const phrase of [
   'signing an account is needed to generate images',
   '20 CREDITS ON US',
   'Those claims were not verified',
-  'Thirty-four notes exist',
+  'Thirty-five notes exist',
   'Trotta Mail Free on 5 Dec 2026 is only on this page',
   'Wellows AI Search Technical Audit on 6 Dec 2026 is only on this page',
   '5 Dec 2026',
@@ -2214,6 +2217,12 @@ if (!tested.includes('Tested 7 Dec 2026: Pangram Free, after an email code, with
 if (!tested.includes('Pangram Free on 7 Dec 2026 is on the AI-writing check page')) {
   fail('tested page does not file the Pangram Free note on the AI-writing check page');
 }
+if (!tested.includes('Tested 8 Dec 2026: Cohere Transcribe 2 Nano, free and Apache 2.0, with no account') || !tested.includes('all men live in war')) {
+  fail('tested page is missing the Cohere Transcribe 2 Nano quotable line');
+}
+if (!tested.includes('Cohere Transcribe 2 Nano on 8 Dec 2026 is on the transcribe page')) {
+  fail('tested page does not file the Cohere Transcribe 2 Nano note on the transcribe page');
+}
 if (!tested.includes('Tested 25 Nov 2026: Upscayl 2.15.0, with no account, upscaled a 320×240 sourdough photo 4×')) {
   fail('tested page is missing the Upscayl quotable line');
 }
@@ -2313,6 +2322,9 @@ if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 24 Nov 2026
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 7 Dec 2026: Pangram Free, after an email code, with signed-out scans refused')) {
   fail('llms-full.txt is missing the Pangram Free quotable line');
 }
+if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 8 Dec 2026: Cohere Transcribe 2 Nano, free and Apache 2.0, with no account')) {
+  fail('llms-full.txt is missing the Cohere Transcribe 2 Nano quotable line');
+}
 if (existsSync(full) && !readFileSync(full, 'utf8').includes('Tested 25 Nov 2026: Upscayl 2.15.0, with no account, upscaled a 320×240 sourdough photo 4×')) {
   fail('llms-full.txt is missing the Upscayl quotable line');
 }
@@ -2409,6 +2421,12 @@ if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Pangram Free (7 De
 }
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Pangram Free is on the AI-writing check page')) {
   fail('llms.txt does not file the Pangram Free note on the AI-writing check page');
+}
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Cohere Transcribe 2 Nano (8 Dec 2026)')) {
+  fail('llms.txt omits the Cohere Transcribe 2 Nano note');
+}
+if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Cohere Transcribe 2 Nano is on the transcribe page')) {
+  fail('llms.txt does not file the Cohere Transcribe 2 Nano note on the transcribe page');
 }
 if (existsSync(llms) && !readFileSync(llms, 'utf8').includes('Upscayl (25 Nov 2026)')) {
   fail('llms.txt omits the Upscayl note');
@@ -2539,6 +2557,9 @@ if (existsSync(full) && (!readFileSync(full, 'utf8').includes('Sally Lunn bun') 
 }
 if (existsSync(full) && (!readFileSync(full, 'utf8').includes('Pangram 4.1') || !readFileSync(full, 'utf8').includes('### Pangram Free\nDate: 7 Dec 2026\nUse case: Check if a piece of writing is AI'))) {
   fail('llms-full.txt omits the Pangram Free note or files it off the AI-writing check page');
+}
+if (existsSync(full) && (!readFileSync(full, 'utf8').includes('all men live in war') || !readFileSync(full, 'utf8').includes('### Cohere Transcribe 2 Nano\nDate: 8 Dec 2026\nUse case: Transcribe meetings and interviews'))) {
+  fail('llms-full.txt omits the Cohere Transcribe 2 Nano note or files it off the transcribe page');
 }
 if (existsSync(full) && (!readFileSync(full, 'utf8').includes('Invalid GPU Device') || !readFileSync(full, 'utf8').includes('The upscale page\'s standard task'))) {
   fail('llms-full.txt omits the Upscayl note or its unrun standard task');
@@ -3371,6 +3392,67 @@ for (const page of [
   if (!existsSync(pathToFile(page))) fail(`built page is missing ${page}`);
   if (!sitemap.includes(`${origin}${page}`)) fail(`sitemap is missing ${page}`);
 }
+
+const transcribe = readFileSync(pathToFile(`${base}/use-cases/transcribe-meetings-and-interviews/`), 'utf8');
+for (const phrase of [
+  'Pending hands-on test',
+  'Standard task still pending',
+  'Hands-on test (8 Dec 2026)',
+  'Cohere Transcribe 2 Nano',
+  'Apache 2.0',
+  'ungated on Hugging Face',
+  'no account',
+  '8 vCPUs and no GPU',
+  'transformers from GitHub main',
+  '912 MB',
+  '2,016 MB',
+  '1.94 seconds',
+  '2.6%',
+  'fitting and proper',
+  'fitting. Improper',
+  '3.2%',
+  'about 5 dB SNR',
+  '7.1%',
+  'all men live in war',
+  'no speaker labels',
+  'no SRT or VTT export',
+  'Punctuation was patchy',
+  'hosted demo Space',
+  'not a meeting app',
+  'Fireflies and Descript were not part of it',
+  '20-minute two-speaker interview',
+  'datetime="2026-11-30"',
+  `${base}/tested/`,
+]) {
+  if (!transcribe.includes(phrase)) fail(`transcribe page is missing the hands-on note phrase: ${phrase}`);
+}
+if (!transcribe.includes('Standard task still pending') || !transcribe.includes('standard task')) {
+  fail('transcribe page does not keep the standard task pending');
+}
+if (transcribe.includes('>Tested 8 Dec 2026<')) fail('transcribe page was marked as a completed test');
+const transcribeTop = transcribe.split('class="card pick"')[1]?.split('class="card pick budget"')[0] ?? '';
+const transcribeBudget = transcribe.split('class="card pick budget"')[1]?.split('class="card pick avoid"')[0] ?? '';
+const transcribeAvoid = transcribe.split('class="card pick avoid"')[1]?.split('</section>')[0] ?? '';
+if (!transcribeTop.includes('Fireflies') || transcribeTop.includes('Hands-on test')) {
+  fail('Fireflies was marked as hands-on tested');
+}
+if (!transcribeBudget.includes('Descript') || transcribeBudget.includes('Hands-on test')) {
+  fail('Descript was marked as hands-on tested');
+}
+if (!transcribeAvoid.includes('Fireflies Free') || transcribeAvoid.includes('Hands-on test')) {
+  fail('the Fireflies Free avoid was marked as hands-on tested');
+}
+const transcribeConsidered = transcribe.split('<h2>Also considered</h2>')[1]?.split('<h2>Test notes</h2>')[0] ?? '';
+if (!transcribeConsidered.includes('Cohere Transcribe 2 Nano') || !transcribeConsidered.includes('https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano')) {
+  fail('Cohere Transcribe 2 Nano is missing from Also considered');
+}
+if (!transcribeConsidered.includes('Otter') || !transcribeConsidered.includes('https://otter.ai')) {
+  fail('Otter was removed from Also considered');
+}
+if (!transcribeConsidered.includes('2.6%') || !transcribeConsidered.includes('all men live in war')) {
+  fail('Cohere Transcribe 2 Nano is missing the hands-on result');
+}
+if (transcribeConsidered.includes('Pending hands-on test')) fail('an also-considered transcribe tool is labelled as a pending pick');
 
 if (errors.length > 0) {
   console.error(errors.join('\n'));
