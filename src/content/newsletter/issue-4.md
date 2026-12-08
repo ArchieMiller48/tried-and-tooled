@@ -3,7 +3,8 @@ issue: 4
 title: "Issue 4: four dated hands-on notes"
 subtitle: "Four dated notes on what we actually tested this week, new use-case pages, and a proofread stack that starts free"
 date: 2026-11-05
-beehiivUrl: https://archies-newsletter-77bb75.beehiiv.com/p/tried-tooled-4-what-we-actually-tested-this-week
+# The Beehiiv post URL is not published yet, so this links to the publication home.
+beehiivUrl: https://archies-newsletter-77bb75.beehiiv.com/
 summary: "Covers what we actually tested this week: four dated hands-on notes, new pages and shortlists. The proofread stack starts on free LanguageTool Basic."
 ---
 
