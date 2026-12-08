@@ -33,7 +33,10 @@ test('content dates cover published guides and fall back only where a page has n
   assert.equal(dates.get('/tried-and-tooled/compare/lovable-vs-replit/'), '2026-12-01');
   assert.equal(dates.get('/tried-and-tooled/compare/opusclip-vs-descript/'), '2026-12-01');
   assert.equal(dates.get('/tried-and-tooled/best/ai-product-background-removers/'), '2026-11-30');
-  assert.equal(dates.get('/tried-and-tooled/compare/'), '2026-12-07');
+  assert.equal(dates.get('/tried-and-tooled/compare/'), '2026-12-08');
+  assert.equal(dates.get('/tried-and-tooled/compare/copilot-code-review-vs-coderabbit/'), '2026-12-08');
+  assert.equal(dates.get('/tried-and-tooled/alternatives/midjourney/'), '2026-12-08');
+  assert.equal(dates.get('/tried-and-tooled/alternatives/'), '2026-12-08');
   assert.equal(dates.get('/tried-and-tooled/compare/ideogram-vs-midjourney/'), '2026-11-17');
   assert.equal(dates.get('/tried-and-tooled/compare/grammarly-vs-languagetool/'), '2026-11-23');
   assert.equal(dates.get('/tried-and-tooled/best/ai-thumbnail-makers/'), '2026-11-17');

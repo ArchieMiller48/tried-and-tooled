@@ -67,4 +67,5 @@ AI agents write plausible code quickly, and that includes plausible bugs. An aut
 - **Solo, private repos, £0 budget:** Greptile Starter.
 - **Small team that ships daily:** CodeRabbit Essentials or Team.
 - **You want the head-to-head:** [CodeRabbit vs Greptile](../../compare/coderabbit-vs-greptile/) lines up free limits, the first paid plan and what a review costs.
+- **You want Copilot code review next to CodeRabbit:** [GitHub Copilot code review vs CodeRabbit](../../compare/copilot-code-review-vs-coderabbit/) lines up the free path, the first paid plan and what one review costs. Prices there were checked 8 Dec 2026. It does not change the picks above.
 - **You want the wider shortlist:** [Best AI code review tools](../../best/ai-code-review-tools/) covers CodeRabbit, Greptile, GitHub Copilot code review, Cursor Bugbot and the other reviewers whose prices could be read on the vendor's own page.
