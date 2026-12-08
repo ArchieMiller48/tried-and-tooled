@@ -129,4 +129,4 @@ Prices are in US dollars, as the vendors publish them. Nothing here is converted
 
 CodeRabbit's $24, $48 and $72 cards, and the $30 and $60 month-to-month FAQ lines, are from coderabbit.ai/pricing. Advanced at $90 month-to-month is from the plans doc only. Greptile's credit prices are from greptile.com/pricing. Copilot's individual prices and the $15, $70 and $200 credit totals are from the Copilot plans page. Business at $19 and Enterprise at $39 are from GitHub's plans doc. Graphite's $20 and $40 were read from graphite.com/pricing with annual billing selected. The monthly Graphite prices were not in that HTML. Macroscope's per-KB rates are from its pricing doc.
 
-The head-to-head for the two tools the parent use case already picks is [CodeRabbit vs Greptile](../../compare/coderabbit-vs-greptile/).
+The head-to-head for the two tools the parent use case already picks is [CodeRabbit vs Greptile](../../compare/coderabbit-vs-greptile/). Copilot code review against CodeRabbit, re-read on 8 Dec 2026, is [GitHub Copilot code review vs CodeRabbit](../../compare/copilot-code-review-vs-coderabbit/). This shortlist still quotes the earlier read.

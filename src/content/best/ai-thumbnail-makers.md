@@ -101,4 +101,4 @@ canva.com/pricing returned an error when it was requested on 17 Nov 2026, so no 
 </table>
 </div>
 
-The head-to-head on text, styles, the free tier and the first paid plan is [Ideogram vs Midjourney](../../compare/ideogram-vs-midjourney/). The parent page is [AI thumbnails and social images](../../use-cases/ai-thumbnails-and-images/).
+The head-to-head on text, styles, the free tier and the first paid plan is [Ideogram vs Midjourney](../../compare/ideogram-vs-midjourney/). Swaps aimed at Midjourney in particular are on [Midjourney alternatives](../../alternatives/midjourney/). Prices on that page were checked 8 Dec 2026. This shortlist still quotes the 17 Nov 2026 read, except where a later check is named on a card. The parent page is [AI thumbnails and social images](../../use-cases/ai-thumbnails-and-images/).
