@@ -576,7 +576,7 @@ if (!issue4) fail('built page is missing issue 4');
 else for (const phrase of [
   'what we actually tested this week',
   'datetime="2026-11-05"',
-  'tried-tooled-4-what-we-actually-tested-this-week',
+  'href="https://archies-newsletter-77bb75.beehiiv.com/"',
   '8 planted errors',
   'Me and the team has',
   '1 arguable false positive',
@@ -603,6 +603,7 @@ else for (const phrase of [
 ]) {
   if (!issue4.includes(phrase)) fail(`issue 4 is missing ${phrase}`);
 }
+if (issue4.includes('beehiiv.com/p/')) fail('issue 4 links to a guessed Beehiiv post URL');
 if (issue4.includes('rel="sponsored"') || issue4.includes('{{') || issue4.includes('first_name')) {
   fail('issue 4 has a sponsored link or a Beehiiv merge tag');
 }
